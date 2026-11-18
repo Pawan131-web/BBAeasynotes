@@ -1,533 +1,792 @@
 "use client";
 
-import { useState, useMemo, Suspense } from "react";
-import { useSearchParams } from "next/navigation";
-import Image from "next/image";
+import { useState, useMemo } from "react";
+import Link from "next/link";
+import { isSafeHttpUrl } from "@/lib/api";
 
-function UniversalNotesReaderInner({ curriculum }) {
-  const searchParams = useSearchParams();
-  const { subject, units, courseCode, academicYear } = curriculum;
+const RESOURCE_GROUPS = [
+  { key: "syllabus", label: "Syllabus" },
+  { key: "past_paper", label: "Past papers" },
+  { key: "model_paper", label: "Model papers" },
+  { key: "student_note", label: "Student notes" },
+];
 
-  // Initial unit from query params (defaults to unit 1)
-  const initialUnitId = parseInt(searchParams.get("unit") || "1", 10);
-  const initialTopicIdx = parseInt(searchParams.get("topic") || "1", 10) - 1;
+const THEME_VARS = {
+  light: {
+    "--reader-bg": "#ffffff",
+    "--reader-surface": "#f8fafc",
+    "--reader-surface-hover": "#f1f5f9",
+    "--reader-border": "#e2e8f0",
+    "--reader-text": "#202122",
+    "--reader-heading": "#12264f",
+    "--reader-muted": "#54595d",
+    "--reader-link": "#1d5fd1",
+    "--reader-active-bg": "#eaf1ff",
+    "--reader-active-text": "#12264f",
+    "--reader-code-bg": "#f1f5f9",
+    "--reader-code-text": "#0f172a",
+    "--reader-pre-bg": "#0f172a",
+    "--reader-pre-text": "#e2e8f0",
+    "--reader-quote-bg": "#f8fafc",
+    "--reader-quote-border": "#1d5fd1",
+    "--reader-table-head": "#f1f5f9",
+    "--reader-table-stripe": "#f8fafc",
+  },
+  dark: {
+    "--reader-bg": "#101418",
+    "--reader-surface": "#171c22",
+    "--reader-surface-hover": "#1f262e",
+    "--reader-border": "#2a323c",
+    "--reader-text": "#e1e3e5",
+    "--reader-heading": "#f8fafc",
+    "--reader-muted": "#9aa4b2",
+    "--reader-link": "#7ab3ff",
+    "--reader-active-bg": "#1e2a3b",
+    "--reader-active-text": "#ffffff",
+    "--reader-code-bg": "#1e2630",
+    "--reader-code-text": "#f1f5f9",
+    "--reader-pre-bg": "#090c10",
+    "--reader-pre-text": "#e2e8f0",
+    "--reader-quote-bg": "#151b22",
+    "--reader-quote-border": "#7ab3ff",
+    "--reader-table-head": "#1c232b",
+    "--reader-table-stripe": "#141920",
+  },
+  sepia: {
+    "--reader-bg": "#f5efe0",
+    "--reader-surface": "#ede4cf",
+    "--reader-surface-hover": "#e4d8bd",
+    "--reader-border": "#d6c8aa",
+    "--reader-text": "#3b2f22",
+    "--reader-heading": "#261c12",
+    "--reader-muted": "#6e5d4b",
+    "--reader-link": "#8a4b08",
+    "--reader-active-bg": "#e4d5b7",
+    "--reader-active-text": "#261c12",
+    "--reader-code-bg": "#e8dec6",
+    "--reader-code-text": "#2f2419",
+    "--reader-pre-bg": "#2b2219",
+    "--reader-pre-text": "#f3ead8",
+    "--reader-quote-bg": "#ede4cf",
+    "--reader-quote-border": "#9a6324",
+    "--reader-table-head": "#e6dac0",
+    "--reader-table-stripe": "#efe7d4",
+  },
+};
 
-  const [activeUnitId, setActiveUnitId] = useState(
-    units.some((u) => u.id === initialUnitId) ? initialUnitId : units[0]?.id || 1
+const FONT_SIZE_CLASSES = {
+  small: "text-[14px] sm:text-[14.5px] leading-relaxed",
+  standard: "text-[15.5px] sm:text-[16.5px] leading-[1.75]",
+  large: "text-[17.5px] sm:text-[18.5px] leading-[1.85]",
+};
+
+function buildUnitHref(slug, unitNumber) {
+  return `/notes/${encodeURIComponent(slug)}/read?unit=${encodeURIComponent(String(unitNumber))}`;
+}
+
+function ResourceListPanel({ groupedResources, hasAnyResources, subjectSlug }) {
+  return (
+    <div
+      className="rounded-xl border p-4"
+      style={{
+        backgroundColor: "var(--reader-surface)",
+        borderColor: "var(--reader-border)",
+      }}
+    >
+      <h2
+        className="text-[13.5px] font-bold pb-2 mb-3 border-b"
+        style={{
+          color: "var(--reader-heading)",
+          borderColor: "var(--reader-border)",
+        }}
+      >
+        More for this subject
+      </h2>
+
+      {!hasAnyResources ? (
+        <div className="space-y-2 text-[12.5px]" style={{ color: "var(--reader-muted)" }}>
+          <p>No additional resources have been published for this subject yet.</p>
+          <Link
+            href={`/notes/${encodeURIComponent(subjectSlug)}`}
+            className="inline-block font-semibold hover:underline"
+            style={{ color: "var(--reader-link)" }}
+          >
+            View subject overview →
+          </Link>
+        </div>
+      ) : (
+        <div className="space-y-4">
+          {RESOURCE_GROUPS.map((group) => {
+            const items = groupedResources[group.key] || [];
+            if (items.length === 0) return null;
+
+            return (
+              <div key={group.key}>
+                <h3
+                  className="text-[11px] font-bold uppercase tracking-wider mb-1.5"
+                  style={{ color: "var(--reader-muted)" }}
+                >
+                  {group.label} ({items.length})
+                </h3>
+                <ul className="space-y-1.5">
+                  {items.map((res) => (
+                    <li key={res.id}>
+                      <a
+                        href={res.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group block rounded-lg px-2.5 py-2 border transition-colors hover:opacity-90"
+                        style={{
+                          backgroundColor: "var(--reader-bg)",
+                          borderColor: "var(--reader-border)",
+                        }}
+                      >
+                        <div
+                          className="text-[12.5px] font-semibold leading-snug group-hover:underline flex items-start justify-between gap-2"
+                          style={{ color: "var(--reader-link)" }}
+                        >
+                          <span className="break-words">{res.title}</span>
+                          <span className="shrink-0 text-[11px]" aria-hidden="true">
+                            ↗
+                          </span>
+                        </div>
+                        {(res.year || res.sharedBy) && (
+                          <div
+                            className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px]"
+                            style={{ color: "var(--reader-muted)" }}
+                          >
+                            {res.year ? <span>{res.year}</span> : null}
+                            {res.year && res.sharedBy ? <span aria-hidden="true">•</span> : null}
+                            {res.sharedBy ? <span>Shared by {res.sharedBy}</span> : null}
+                          </div>
+                        )}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            );
+          })}
+        </div>
+      )}
+    </div>
   );
-  const [activeTopicIndex, setActiveTopicIndex] = useState(
-    Math.max(0, initialTopicIdx)
+}
+
+function AppearanceControls({
+  fontSize,
+  setFontSize,
+  contentWidth,
+  setContentWidth,
+  colorMode,
+  setColorMode,
+  namePrefix,
+}) {
+  return (
+    <div className="space-y-4">
+      {/* Text Size Control */}
+      <div>
+        <span
+          className="font-semibold text-[11.5px] uppercase tracking-wider block mb-1.5"
+          style={{ color: "var(--reader-muted)" }}
+        >
+          Text
+        </span>
+        <div className="space-y-1.5">
+          {[
+            { value: "small", label: "Small" },
+            { value: "standard", label: "Standard" },
+            { value: "large", label: "Large" },
+          ].map((opt) => (
+            <label
+              key={opt.value}
+              className="flex items-center gap-2 cursor-pointer text-[13px]"
+              style={{ color: "var(--reader-text)" }}
+            >
+              <input
+                type="radio"
+                name={`${namePrefix}-fontSize`}
+                checked={fontSize === opt.value}
+                onChange={() => setFontSize(opt.value)}
+                className="cursor-pointer accent-blue-600"
+              />
+              <span>{opt.label}</span>
+            </label>
+          ))}
+        </div>
+      </div>
+
+      {/* Width Control */}
+      <div>
+        <span
+          className="font-semibold text-[11.5px] uppercase tracking-wider block mb-1.5"
+          style={{ color: "var(--reader-muted)" }}
+        >
+          Width
+        </span>
+        <div className="space-y-1.5">
+          {[
+            { value: "standard", label: "Standard" },
+            { value: "wide", label: "Wide" },
+          ].map((opt) => (
+            <label
+              key={opt.value}
+              className="flex items-center gap-2 cursor-pointer text-[13px]"
+              style={{ color: "var(--reader-text)" }}
+            >
+              <input
+                type="radio"
+                name={`${namePrefix}-contentWidth`}
+                checked={contentWidth === opt.value}
+                onChange={() => setContentWidth(opt.value)}
+                className="cursor-pointer accent-blue-600"
+              />
+              <span>{opt.label}</span>
+            </label>
+          ))}
+        </div>
+      </div>
+
+      {/* Color Mode Control */}
+      <div>
+        <span
+          className="font-semibold text-[11.5px] uppercase tracking-wider block mb-1.5"
+          style={{ color: "var(--reader-muted)" }}
+        >
+          Color
+        </span>
+        <div className="space-y-1.5">
+          {[
+            { value: "light", label: "Light" },
+            { value: "sepia", label: "Sepia" },
+            { value: "dark", label: "Dark" },
+          ].map((opt) => (
+            <label
+              key={opt.value}
+              className="flex items-center gap-2 cursor-pointer text-[13px]"
+              style={{ color: "var(--reader-text)" }}
+            >
+              <input
+                type="radio"
+                name={`${namePrefix}-colorMode`}
+                checked={colorMode === opt.value}
+                onChange={() => setColorMode(opt.value)}
+                className="cursor-pointer accent-blue-600"
+              />
+              <span>{opt.label}</span>
+            </label>
+          ))}
+        </div>
+      </div>
+    </div>
   );
+}
 
-  // 3D Book Peek State
-  const [book3dOpen, setBook3dOpen] = useState(false);
-
-  // Notes View Mode: "normal" (normal notes) | "visual" (visual & user shared notes)
-  const [notesMode, setNotesMode] = useState("normal");
-
-  // Mobile sidebar toggle
-  const [mobileTocOpen, setMobileTocOpen] = useState(false);
-
-  // Wikipedia Right Appearance Panel State (Small | Standard | Large)
+export default function UniversalNotesReader({
+  subject,
+  unit,
+  toc = [],
+  readingTimeMinutes = 1,
+  children,
+}) {
+  const [mobileDrawerOpen, setMobileDrawerOpen] = useState(false);
   const [fontSize, setFontSize] = useState("standard"); // 'small' | 'standard' | 'large'
   const [contentWidth, setContentWidth] = useState("standard"); // 'standard' | 'wide'
-  const [colorMode, setColorMode] = useState("light"); // 'light' | 'dark'
+  const [colorMode, setColorMode] = useState("light"); // 'light' | 'sepia' | 'dark'
   const [isAppearanceOpen, setIsAppearanceOpen] = useState(true);
 
-  // Active unit object
-  const activeUnit = useMemo(() => {
-    return units.find((u) => u.id === activeUnitId) || units[0];
-  }, [units, activeUnitId]);
+  const sortedUnits = useMemo(() => {
+    const raw = Array.isArray(subject?.units) ? subject.units : [];
+    return [...raw].sort((a, b) => a.unitNumber - b.unitNumber);
+  }, [subject]);
 
-  // Active unit topics
-  const unitTopics = activeUnit?.topics || [];
-  const safeTopicIndex = Math.min(
-    Math.max(0, activeTopicIndex),
-    Math.max(0, unitTopics.length - 1)
-  );
-  const activeTopicTitle = unitTopics[safeTopicIndex] || "Overview of Chapter";
+  const unitByNumber = useMemo(() => {
+    const map = new Map();
+    for (const u of sortedUnits) {
+      map.set(u.unitNumber, u);
+    }
+    return map;
+  }, [sortedUnits]);
 
-  // Book cover image mapping
-  const bookCoverImage =
-    subject.id === "fa"
-      ? "/subjects/fa-double-exposure-v1.jpg"
-      : subject.id === "mm"
-      ? "/subjects/mm-dark-v1.jpg"
-      : subject.id === "bl"
-      ? "/subjects/bl-editorial-cover.jpg"
-      : subject.id === "e-com"
-      ? "/subjects/ecom-cover-v1.jpg"
-      : subject.image || `/subjects/${subject.id}.jpg`;
+  const { groupedResources, hasAnyResources } = useMemo(() => {
+    const map = {
+      syllabus: [],
+      past_paper: [],
+      model_paper: [],
+      student_note: [],
+    };
+    const raw = Array.isArray(subject?.resources) ? subject.resources : [];
+    let count = 0;
+    for (const res of raw) {
+      if (map[res.type] && isSafeHttpUrl(res.url)) {
+        map[res.type].push(res);
+        count += 1;
+      }
+    }
+    return { groupedResources: map, hasAnyResources: count > 0 };
+  }, [subject]);
+
+  const prevUnitNumber =
+    typeof unit?.previousUnitNumber === "number" ? unit.previousUnitNumber : null;
+  const nextUnitNumber =
+    typeof unit?.nextUnitNumber === "number" ? unit.nextUnitNumber : null;
+
+  const prevUnitMeta = prevUnitNumber !== null ? unitByNumber.get(prevUnitNumber) : null;
+  const nextUnitMeta = nextUnitNumber !== null ? unitByNumber.get(nextUnitNumber) : null;
+
+  const themeStyle = THEME_VARS[colorMode] || THEME_VARS.light;
+  const subjectHref = `/notes/${encodeURIComponent(subject.slug)}`;
 
   return (
     <div
-      className={`min-h-screen font-sans selection:bg-amber-200 selection:text-navy flex flex-col transition-colors ${
-        colorMode === "dark" ? "bg-[#101418] text-[#e1e3e5]" : "bg-white text-[#202122]"
-      }`}
+      data-reader-theme={colorMode}
+      style={{
+        ...themeStyle,
+        backgroundColor: "var(--reader-bg)",
+        color: "var(--reader-text)",
+      }}
+      className="min-h-screen font-sans selection:bg-amber-200 selection:text-navy flex flex-col transition-colors duration-200"
     >
-      {/* ============================================================= */}
-      {/* FULL WHITE CONTINUOUS CANVAS (WITHOUT ANY CARD DIVIDES)       */}
-      {/* ============================================================= */}
-      <div className="flex-1 w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col lg:flex-row items-start gap-8 lg:gap-10">
-        
+      <div className="flex-1 w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 flex flex-col lg:flex-row items-start gap-8 lg:gap-10">
         {/* =========================================================== */}
-        {/* LEFT COLUMN: WIKIPEDIA TOPIC CONTENTS (CLEAN & ALIGNED)     */}
-        {/* (Pure white background, no card box wrapper)                */}
+        {/* LEFT COLUMN: UNITS NAVIGATION & ON-THIS-PAGE TOC            */}
         {/* =========================================================== */}
         <aside
-          className={`w-full lg:w-[240px] xl:w-[260px] shrink-0 transition-all ${
-            mobileTocOpen
-              ? "fixed inset-0 z-50 bg-white p-6 overflow-y-auto block shadow-2xl"
-              : "hidden lg:block lg:sticky lg:top-8 max-h-[calc(100vh-4rem)] overflow-y-auto pr-3"
+          aria-label="Units and table of contents"
+          style={{
+            backgroundColor: mobileDrawerOpen ? "var(--reader-bg)" : "transparent",
+            borderColor: "var(--reader-border)",
+          }}
+          className={`w-full lg:w-[250px] xl:w-[265px] shrink-0 transition-all ${
+            mobileDrawerOpen
+              ? "fixed inset-0 z-50 p-6 overflow-y-auto block shadow-2xl"
+              : "hidden lg:block lg:sticky lg:top-8 max-h-[calc(100vh-4rem)] overflow-y-auto pr-2"
           }`}
         >
-          {/* Mobile Close Button */}
-          {mobileTocOpen && (
-            <div className="lg:hidden flex items-center justify-between pb-3 border-b border-slate-200 mb-4">
-              <span className="font-sans font-bold text-base text-slate-900">Contents</span>
+          {/* Mobile Drawer Close Header */}
+          {mobileDrawerOpen && (
+            <div
+              className="lg:hidden flex items-center justify-between pb-3 border-b mb-4"
+              style={{ borderColor: "var(--reader-border)" }}
+            >
+              <span
+                className="font-sans font-bold text-base"
+                style={{ color: "var(--reader-heading)" }}
+              >
+                Contents &amp; Settings
+              </span>
               <button
-                onClick={() => setMobileTocOpen(false)}
-                className="text-slate-500 hover:text-navy text-sm font-bold p-1 cursor-pointer"
+                type="button"
+                onClick={() => setMobileDrawerOpen(false)}
+                className="text-sm font-bold px-2 py-1 rounded cursor-pointer"
+                style={{ color: "var(--reader-muted)" }}
               >
                 ✕ Close
               </button>
             </div>
           )}
 
-          {/* Wikipedia Table of Contents Header */}
-          <div className="flex items-center justify-between pb-2 mb-3 border-b border-slate-200">
-            <span className="font-sans font-bold text-[14px] text-slate-900 tracking-tight">
-              Contents
-            </span>
-            <span className="text-[12px] text-[#36c] cursor-pointer hover:underline">
-              [hide]
-            </span>
+          {/* Back to Subject Study Room */}
+          <div
+            className="pb-3 mb-4 border-b space-y-1.5"
+            style={{ borderColor: "var(--reader-border)" }}
+          >
+            <Link
+              href={subjectHref}
+              onClick={() => setMobileDrawerOpen(false)}
+              className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold hover:underline"
+              style={{ color: "var(--reader-link)" }}
+            >
+              <span aria-hidden="true">←</span>
+              <span className="truncate">{subject.name}</span>
+            </Link>
+            <div>
+              <Link
+                href="/notes"
+                onClick={() => setMobileDrawerOpen(false)}
+                className="text-[11.5px] hover:underline"
+                style={{ color: "var(--reader-muted)" }}
+              >
+                All BBA Notes
+              </Link>
+            </div>
           </div>
 
-          {/* Wikipedia Tree View */}
-          <nav className="space-y-3.5 text-[13px]">
-            {/* (Top) Link */}
-            <div>
-              <button
-                onClick={() => {
-                  setActiveTopicIndex(0);
-                  window.scrollTo({ top: 0, behavior: "smooth" });
-                }}
-                className="text-[13px] text-[#36c] hover:underline cursor-pointer"
-              >
-                (Top)
-              </button>
+          {/* All Units of the Subject */}
+          <nav aria-label="Subject units" className="mb-6">
+            <div
+              className="text-[11.5px] font-bold uppercase tracking-wider pb-2 mb-2 border-b"
+              style={{
+                color: "var(--reader-muted)",
+                borderColor: "var(--reader-border)",
+              }}
+            >
+              Units ({sortedUnits.length})
             </div>
 
-            {units.map((unit) => {
-              const isCurrentUnit = unit.id === activeUnitId;
-              const topics = unit.topics || [];
-
-              return (
-                <div key={unit.id} className="space-y-1.5">
-                  {/* Chapter Header (Level 1) */}
-                  <button
-                    onClick={() => {
-                      setActiveUnitId(unit.id);
-                      setActiveTopicIndex(0);
-                      setMobileTocOpen(false);
-                    }}
-                    className={`w-full text-left transition-colors flex items-start gap-2 cursor-pointer leading-snug ${
-                      isCurrentUnit
-                        ? "font-bold text-slate-950 font-serif text-[14px]"
-                        : "text-[#36c] hover:underline font-serif text-[13.5px]"
-                    }`}
-                  >
-                    <span className="font-mono text-[12px] shrink-0 text-slate-400 font-bold">
-                      {unit.id}
-                    </span>
-                    <span>{unit.shortTitle || unit.title}</span>
-                  </button>
-
-                  {/* Subtopics (Level 2 - Wikipedia Indent) */}
-                  <div className="pl-4 ml-1.5 border-l border-slate-200 space-y-1.5 pt-0.5">
-                    {topics.map((topic, tIdx) => {
-                      const isTopicSelected =
-                        isCurrentUnit && tIdx === safeTopicIndex;
-                      const topicNumber = `${unit.id}.${tIdx + 1}`;
-
-                      return (
-                        <button
-                          key={tIdx}
-                          onClick={() => {
-                            setActiveUnitId(unit.id);
-                            setActiveTopicIndex(tIdx);
-                            setMobileTocOpen(false);
-                          }}
-                          className={`w-full text-left text-[12.5px] sm:text-[13px] transition-colors flex items-start gap-1.5 py-0.5 cursor-pointer leading-snug ${
-                            isTopicSelected
-                              ? "text-slate-950 font-bold"
-                              : "text-[#36c] hover:underline"
-                          }`}
-                        >
-                          <span className="font-mono text-[11px] text-slate-400 shrink-0 font-medium">
-                            {topicNumber}
-                          </span>
-                          <span className={isTopicSelected ? "font-bold" : ""}>
-                            {topic}
-                          </span>
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-              );
-            })}
+            <ul className="space-y-1 text-[13px]">
+              {sortedUnits.map((u) => {
+                const isCurrent = u.unitNumber === unit.unitNumber;
+                return (
+                  <li key={u.id ?? u.unitNumber}>
+                    <Link
+                      href={buildUnitHref(subject.slug, u.unitNumber)}
+                      onClick={() => setMobileDrawerOpen(false)}
+                      aria-current={isCurrent ? "page" : undefined}
+                      style={{
+                        backgroundColor: isCurrent
+                          ? "var(--reader-active-bg)"
+                          : "transparent",
+                        color: isCurrent
+                          ? "var(--reader-active-text)"
+                          : "var(--reader-link)",
+                      }}
+                      className={`flex items-start gap-2 rounded-lg px-2.5 py-2 leading-snug transition-colors ${
+                        isCurrent ? "font-bold" : "hover:underline"
+                      }`}
+                    >
+                      <span
+                        className="font-mono text-[11.5px] shrink-0 mt-0.5 opacity-75"
+                        style={{
+                          color: isCurrent
+                            ? "var(--reader-active-text)"
+                            : "var(--reader-muted)",
+                        }}
+                      >
+                        {u.unitNumber}.
+                      </span>
+                      <span className="break-words">{u.title}</span>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
           </nav>
+
+          {/* Table of Contents (H2 & H3 headings of the current unit) */}
+          {toc.length > 0 && (
+            <nav aria-label="On this page" className="mb-6">
+              <div
+                className="text-[11.5px] font-bold uppercase tracking-wider pb-2 mb-2 border-b"
+                style={{
+                  color: "var(--reader-muted)",
+                  borderColor: "var(--reader-border)",
+                }}
+              >
+                On this page
+              </div>
+
+              <ul
+                className="space-y-1 text-[12.5px] border-l pl-3"
+                style={{ borderColor: "var(--reader-border)" }}
+              >
+                {toc.map((entry) => (
+                  <li
+                    key={entry.id}
+                    className={entry.level === 3 ? "pl-3" : ""}
+                  >
+                    <a
+                      href={`#${entry.id}`}
+                      onClick={() => setMobileDrawerOpen(false)}
+                      className="block py-1 leading-snug hover:underline break-words"
+                      style={{
+                        color:
+                          entry.level === 3
+                            ? "var(--reader-muted)"
+                            : "var(--reader-link)",
+                      }}
+                    >
+                      {entry.text}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
+
+          {/* Mobile/Tablet Reading Settings inside drawer */}
+          <div
+            className="xl:hidden pt-4 border-t"
+            style={{ borderColor: "var(--reader-border)" }}
+          >
+            <div
+              className="text-[12px] font-bold uppercase tracking-wider mb-3"
+              style={{ color: "var(--reader-heading)" }}
+            >
+              Appearance
+            </div>
+            <AppearanceControls
+              fontSize={fontSize}
+              setFontSize={setFontSize}
+              contentWidth={contentWidth}
+              setContentWidth={setContentWidth}
+              colorMode={colorMode}
+              setColorMode={setColorMode}
+              namePrefix="mobile"
+            />
+          </div>
         </aside>
 
         {/* =========================================================== */}
-        {/* CENTER COLUMN: WIKIPEDIA ARTICLE AREA (FULL WHITE, NO CARD) */}
+        {/* CENTER COLUMN: UNIT ARTICLE CANVAS                          */}
         {/* =========================================================== */}
         <main
-          className={`flex-1 min-w-0 transition-all ${
-            contentWidth === "wide" ? "max-w-full" : "max-w-3xl xl:max-w-4xl"
+          className={`flex-1 min-w-0 w-full mx-auto transition-all ${
+            contentWidth === "wide" ? "max-w-5xl" : "max-w-3xl"
           }`}
         >
-          {/* Wikipedia Title Header */}
-          <div className="pb-2">
-            <h1 className="font-serif text-3xl sm:text-[40px] lg:text-[44px] text-[#202122] font-normal tracking-tight leading-tight">
-              {activeTopicTitle}
-            </h1>
-
-            {/* Wikipedia Tabs Line: Article / Talk ... Read / View history */}
-            <div className="flex items-center justify-between text-[13px] sm:text-[13.5px] text-[#36c] border-b border-[#a2a9b1] mt-3 pb-1.5">
-              {/* Left Tabs */}
-              <div className="flex items-center gap-4">
-                <span className="text-[#202122] font-bold border-b-2 border-[#202122] pb-1.5 -mb-[7px] cursor-pointer">
-                  Notes
-                </span>
-                <span className="hover:underline cursor-pointer text-slate-600">
-                  Discussion
-                </span>
-              </div>
-
-              {/* Right Utility Tabs */}
-              <div className="flex items-center gap-3 sm:gap-4 text-[12.5px]">
-                <span className="text-[#202122] font-semibold cursor-pointer">
-                  Read
-                </span>
-                <span className="hover:underline cursor-pointer text-[#36c] hidden sm:inline">
-                  View syllabus
-                </span>
-                <span className="hover:underline cursor-pointer text-[#36c] hidden sm:inline">
-                  Tools
-                </span>
-                <span className="text-slate-400">★</span>
-              </div>
-            </div>
-
-            {/* Subtitle taglines */}
-            <div className="text-[13px] text-[#54595d] italic mt-2">
-              From BBA Easy Notes, the verified curriculum repository
-            </div>
-            <div className="text-[12.5px] text-slate-500 italic mt-0.5">
-              Part of <strong>{subject.title}</strong> &bull; Unit {activeUnit.id}: {activeUnit.title} ({academicYear || "2026 Academic Syllabus"})
-            </div>
+          {/* Compact Top Navigation for Mobile/Tablet */}
+          <div className="lg:hidden flex items-center justify-between gap-2 mb-4">
+            <Link
+              href={subjectHref}
+              className="inline-flex items-center gap-1.5 text-xs font-semibold hover:underline truncate"
+              style={{ color: "var(--reader-link)" }}
+            >
+              <span aria-hidden="true">←</span>
+              <span className="truncate">{subject.name}</span>
+            </Link>
+            <button
+              type="button"
+              onClick={() => setMobileDrawerOpen(true)}
+              className="shrink-0 px-2.5 py-1 rounded-lg border text-xs font-semibold cursor-pointer"
+              style={{
+                backgroundColor: "var(--reader-surface)",
+                borderColor: "var(--reader-border)",
+                color: "var(--reader-heading)",
+              }}
+            >
+              Units &amp; Settings
+            </button>
           </div>
 
-          {/* --------------------------------------------------------- */}
-          {/* CLEAN WHITE ARTICLE CANVAS (NO TOPIC NOTES POPULATED YET) */}
-          {/* --------------------------------------------------------- */}
-          <div
-            className={`pt-8 pb-16 ${
-              fontSize === "small"
-                ? "text-[13.5px] sm:text-[14px] leading-relaxed"
-                : fontSize === "large"
-                ? "text-[17.5px] sm:text-[18.5px] leading-loose"
-                : "text-[15.5px] sm:text-[16.5px] leading-relaxed"
+          {/* Unit Header */}
+          <header
+            className="pb-5 border-b"
+            style={{ borderColor: "var(--reader-border)" }}
+          >
+            <div
+              className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 text-[12.5px] font-medium mb-3"
+              style={{ color: "var(--reader-muted)" }}
+            >
+              <span
+                className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11.5px] font-bold"
+                style={{
+                  backgroundColor: "var(--reader-active-bg)",
+                  color: "var(--reader-active-text)",
+                }}
+              >
+                Unit {unit.unitNumber}
+              </span>
+              {subject.university?.shortName && (
+                <>
+                  <span aria-hidden="true">•</span>
+                  <span>{subject.university.shortName}</span>
+                </>
+              )}
+              {subject.semester ? (
+                <>
+                  <span aria-hidden="true">•</span>
+                  <span>Semester {subject.semester}</span>
+                </>
+              ) : null}
+              {subject.courseCode ? (
+                <>
+                  <span aria-hidden="true">•</span>
+                  <span className="font-mono text-[12px]">{subject.courseCode}</span>
+                </>
+              ) : null}
+              <span aria-hidden="true">•</span>
+              <span>{readingTimeMinutes} min read</span>
+            </div>
+
+            <h1
+              className="font-serif text-3xl sm:text-[38px] lg:text-[42px] font-normal tracking-tight leading-tight"
+              style={{ color: "var(--reader-heading)" }}
+            >
+              {unit.title}
+            </h1>
+
+            {unit.summary ? (
+              <p
+                className="mt-3 text-[15px] sm:text-[16px] leading-relaxed"
+                style={{ color: "var(--reader-muted)" }}
+              >
+                {unit.summary}
+              </p>
+            ) : null}
+          </header>
+
+          {/* Server-Rendered Markdown Content */}
+          <article
+            className={`pt-7 pb-12 ${
+              FONT_SIZE_CLASSES[fontSize] || FONT_SIZE_CLASSES.standard
             }`}
           >
-            {/* Wikipedia-styled Lead Section Indicator */}
-            <div className="border-l-2 border-slate-300 pl-4 py-2.5 my-4 text-sm sm:text-[14.5px] text-slate-700 italic">
-              {notesMode === "normal"
-                ? `This section corresponds to Chapter ${activeUnit.id}.${safeTopicIndex + 1} (${activeTopicTitle}) in the standard Tribhuvan University, Pokhara University, and Kathmandu University BBA curriculum.`
-                : `Visual notes, concept diagrams, and peer-contributed study sheets for Chapter ${activeUnit.id}.${safeTopicIndex + 1} (${activeTopicTitle}).`}
+            {children}
+          </article>
+
+          {/* Previous / Next Unit Navigation */}
+          <nav
+            aria-label="Unit pagination"
+            className="pt-6 pb-8 border-t grid grid-cols-1 sm:grid-cols-2 gap-3"
+            style={{ borderColor: "var(--reader-border)" }}
+          >
+            <div>
+              {prevUnitNumber !== null ? (
+                <Link
+                  href={buildUnitHref(subject.slug, prevUnitNumber)}
+                  className="group block h-full rounded-xl border p-4 transition-colors"
+                  style={{
+                    backgroundColor: "var(--reader-surface)",
+                    borderColor: "var(--reader-border)",
+                  }}
+                >
+                  <span
+                    className="block text-[11.5px] font-bold uppercase tracking-wider mb-1"
+                    style={{ color: "var(--reader-muted)" }}
+                  >
+                    ← Previous unit
+                  </span>
+                  <span
+                    className="block text-[14px] font-semibold group-hover:underline"
+                    style={{ color: "var(--reader-link)" }}
+                  >
+                    Unit {prevUnitNumber}
+                    {prevUnitMeta?.title ? `: ${prevUnitMeta.title}` : ""}
+                  </span>
+                </Link>
+              ) : (
+                <Link
+                  href={subjectHref}
+                  className="group block h-full rounded-xl border p-4 transition-colors"
+                  style={{
+                    backgroundColor: "var(--reader-surface)",
+                    borderColor: "var(--reader-border)",
+                  }}
+                >
+                  <span
+                    className="block text-[11.5px] font-bold uppercase tracking-wider mb-1"
+                    style={{ color: "var(--reader-muted)" }}
+                  >
+                    ← Subject overview
+                  </span>
+                  <span
+                    className="block text-[14px] font-semibold group-hover:underline"
+                    style={{ color: "var(--reader-link)" }}
+                  >
+                    Back to {subject.name}
+                  </span>
+                </Link>
+              )}
             </div>
 
-            {/* Seamless White Workspace Notice */}
-            <div className="py-16 text-center">
-              <div className="w-14 h-14 rounded-full border border-slate-200 flex items-center justify-center mx-auto text-slate-400 mb-3 text-lg">
-                {notesMode === "normal" ? "✎" : "🖼"}
-              </div>
-
-              <h2 className="font-serif text-xl sm:text-2xl font-normal text-slate-800">
-                {notesMode === "normal" ? "Normal Notes Workspace" : "Visual Notes Workspace"}
-              </h2>
-
-              <p className="text-[13.5px] sm:text-[14px] text-slate-500 max-w-md mx-auto mt-1.5 leading-relaxed">
-                Full white Wikipedia canvas is active. Awaiting your styling guidelines and notes reference to design the reading layout.
-              </p>
+            <div>
+              {nextUnitNumber !== null ? (
+                <Link
+                  href={buildUnitHref(subject.slug, nextUnitNumber)}
+                  className="group block h-full rounded-xl border p-4 sm:text-right transition-colors"
+                  style={{
+                    backgroundColor: "var(--reader-surface)",
+                    borderColor: "var(--reader-border)",
+                  }}
+                >
+                  <span
+                    className="block text-[11.5px] font-bold uppercase tracking-wider mb-1"
+                    style={{ color: "var(--reader-muted)" }}
+                  >
+                    Next unit →
+                  </span>
+                  <span
+                    className="block text-[14px] font-semibold group-hover:underline"
+                    style={{ color: "var(--reader-link)" }}
+                  >
+                    Unit {nextUnitNumber}
+                    {nextUnitMeta?.title ? `: ${nextUnitMeta.title}` : ""}
+                  </span>
+                </Link>
+              ) : null}
             </div>
+          </nav>
+
+          {/* More for this subject (Mobile/Tablet fallback below article) */}
+          <div className="xl:hidden pb-12">
+            <ResourceListPanel
+              groupedResources={groupedResources}
+              hasAnyResources={hasAnyResources}
+              subjectSlug={subject.slug}
+            />
           </div>
         </main>
 
         {/* =========================================================== */}
-        {/* RIGHT COLUMN: 3D BOOK ON TOP OF APPEARANCE PANEL            */}
+        {/* RIGHT COLUMN: READING SETTINGS & MORE FOR THIS SUBJECT      */}
         {/* =========================================================== */}
-        <aside className="hidden xl:flex flex-col w-[240px] xl:w-[260px] 2xl:w-[280px] shrink-0 sticky top-8 text-xs text-slate-700 select-none space-y-6">
-          
-          {/* 1. The 3D Book on Top of Right Column */}
-          <div className="flex flex-col items-center justify-center pb-2">
+        <aside
+          aria-label="Reading settings and subject resources"
+          className="hidden xl:flex flex-col w-[260px] 2xl:w-[280px] shrink-0 sticky top-8 max-h-[calc(100vh-4rem)] overflow-y-auto space-y-6 pr-1"
+        >
+          {/* Appearance / Reading Settings Panel */}
+          <div
+            className="rounded-xl border p-4"
+            style={{
+              backgroundColor: "var(--reader-surface)",
+              borderColor: "var(--reader-border)",
+            }}
+          >
             <div
-              onClick={() => setBook3dOpen(!book3dOpen)}
-              className="group relative cursor-pointer select-none transition-transform duration-500 hover:scale-[1.02]"
-              title="Click to peek inside the 3D book"
+              className="flex items-center justify-between pb-2 border-b mb-3"
+              style={{ borderColor: "var(--reader-border)" }}
             >
-              <div className="book-3d-wrapper relative h-[320px] w-[215px] sm:w-[230px] rounded-r-xl shadow-2xl">
-                
-                {/* Left Hardcover Spine */}
-                <div className="absolute left-0 top-0 bottom-0 w-3.5 bg-gradient-to-r from-[#1A1C23] via-[#2D313E] to-[#1E212B] border-y border-l border-slate-700 rounded-l-[4px] z-30 flex flex-col justify-between py-5 shadow-[inset_-2px_0_5px_rgba(0,0,0,0.5)]">
-                  <div className="h-4 w-full border-y border-amber-500/40" />
-                  <div className="h-4 w-full border-y border-amber-500/40" />
-                </div>
-
-                {/* Back Cover Foundation & Page Thickness */}
-                <div className="absolute top-0 bottom-0 left-[12px] right-0 rounded-r-xl bg-[#0B0F19] border-y border-r border-slate-800 shadow-md overflow-hidden z-0">
-                  <div className="absolute top-[2px] bottom-[2px] right-[2px] w-4 bg-[#FAF8F5] border-y border-r border-slate-300 rounded-r-[2px] flex flex-row items-stretch justify-around px-[1.5px] shadow-inner overflow-hidden">
-                    <div className="absolute -top-[2px] right-0 w-full h-[2px] bg-[#F0EEE8] border-t border-slate-300" />
-                    <div className="absolute -bottom-[2px] right-0 w-full h-[2px] bg-[#E8E5DF] border-b border-slate-300" />
-                    <span className="w-[1px] h-full bg-slate-300/80" />
-                    <span className="w-[1px] h-full bg-slate-200/90" />
-                    <span className="w-[1px] h-full bg-slate-300/80" />
-                  </div>
-                </div>
-
-                {/* Interior First Page */}
-                <div className="book-3d-inside-page absolute top-[2px] bottom-[2px] left-[12px] right-[10px] bg-[#FDFBF7] rounded-r-lg border-y border-r border-slate-200 overflow-hidden z-10">
-                  <div className="absolute inset-0 p-4 flex flex-col justify-between bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] [background-size:10px_10px]">
-                    <div className="border-b border-slate-200 pb-1.5 flex items-center justify-between">
-                      <span className="text-[8px] font-bold uppercase tracking-[0.18em] text-slate-400">
-                        BBA STUDY HUB
-                      </span>
-                      <span className="text-[8px] font-semibold text-slate-400">
-                        {courseCode || "2026"}
-                      </span>
-                    </div>
-                    <div className="space-y-2 my-auto max-w-[90%] select-none">
-                      <div className="h-1.5 w-3/4 bg-slate-200 rounded-full" />
-                      <div className="h-1.5 w-full bg-slate-200/60 rounded-full" />
-                      <div className="py-1">
-                        <span className="block font-serif italic text-xs text-slate-700 font-bold line-clamp-2">
-                          {subject.title}
-                        </span>
-                        <span className="text-[9.5px] text-slate-400 font-medium">
-                          {units.length} Modules &bull; Complete Notes
-                        </span>
-                      </div>
-                      <div className="h-1.5 w-2/3 bg-slate-200/60 rounded-full" />
-                    </div>
-                    <div className="border-t border-slate-200 pt-1.5 flex items-center justify-between text-[8px] font-semibold text-slate-400">
-                      <span>TU &bull; PU &bull; KU</span>
-                      <span className="text-emerald-700 font-bold">VERIFIED</span>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Front Cover Board (Interactive Hinge) */}
-                <div
-                  className={`book-3d-cover-hinge absolute top-0 bottom-0 left-[12px] right-[4px] rounded-r-xl border-y border-slate-800 z-20 flex flex-col justify-between overflow-hidden shadow-xl transition-all duration-700 ${
-                    book3dOpen ? "book-cover-peek-open" : ""
-                  }`}
-                >
-                  <Image
-                    src={bookCoverImage}
-                    alt={subject.title}
-                    fill
-                    sizes="260px"
-                    className="object-cover object-center"
-                    priority
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/45 to-transparent pointer-events-none" />
-                  <div className="absolute left-0 top-0 bottom-0 w-2.5 bg-gradient-to-r from-black/60 to-transparent pointer-events-none z-20" />
-
-                  {/* Header Title on Cover */}
-                  <div className="relative z-10 pt-4 px-3 text-center">
-                    <span className="inline-block font-sans text-[10px] font-bold text-white/95 uppercase tracking-[0.2em] drop-shadow-md">
-                      {subject.semester?.toUpperCase() || "SEMESTER 1"}
-                    </span>
-                    <span className="block text-[8px] font-bold text-amber-300 uppercase tracking-[0.2em] mt-0.5">
-                      BBA Academic Series
-                    </span>
-                  </div>
-
-                  {/* Subject Details on Cover */}
-                  <div className="relative z-10 p-3.5 pb-4 text-center">
-                    <h2 className="font-serif font-bold text-base sm:text-lg text-white tracking-tight drop-shadow-lg leading-tight">
-                      {subject.title}
-                    </h2>
-                    <p className="text-[9.5px] text-slate-300 mt-1 line-clamp-2 drop-shadow-sm font-medium">
-                      {subject.description}
-                    </p>
-                    <div className="mt-2 inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[8.5px] font-bold bg-white/20 text-white backdrop-blur-md border border-white/20">
-                      <span>{units.length} Modules</span>
-                    </div>
-                  </div>
-                </div>
-
-              </div>
-              <div className="h-3 w-[80%] mx-auto bg-slate-900/25 rounded-full blur-[6px] mt-2.5" />
-            </div>
-          </div>
-
-          {/* 2. Two Options Directly Down of the Book (Normal Notes vs Visual Notes) */}
-          <div className="pb-3 border-b border-slate-200">
-            <span className="text-[11px] uppercase font-bold tracking-wider text-slate-400 block mb-2 text-center">
-              Study Reading Mode
-            </span>
-
-            <div className="grid grid-cols-2 gap-1.5 bg-slate-100 p-1 rounded-lg">
-              {/* Option 1: Normal Notes */}
-              <button
-                onClick={() => setNotesMode("normal")}
-                className={`py-2 px-2 rounded text-[12.5px] sm:text-[13px] font-semibold transition-all cursor-pointer text-center ${
-                  notesMode === "normal"
-                    ? "bg-white text-navy shadow-xs font-bold"
-                    : "text-slate-600 hover:text-navy"
-                }`}
-                title="Normal written lecture notes"
+              <span
+                className="font-bold text-[13.5px]"
+                style={{ color: "var(--reader-heading)" }}
               >
-                <span>Normal Notes</span>
-              </button>
-
-              {/* Option 2: Visual Notes */}
+                Appearance
+              </span>
               <button
-                onClick={() => setNotesMode("visual")}
-                className={`py-2 px-2 rounded text-[12.5px] sm:text-[13px] font-semibold transition-all cursor-pointer text-center ${
-                  notesMode === "visual"
-                    ? "bg-white text-navy shadow-xs font-bold"
-                    : "text-slate-600 hover:text-navy"
-                }`}
-                title="Visual notes & notes shared by users"
-              >
-                <span>Visual Notes</span>
-              </button>
-            </div>
-          </div>
-
-          {/* 3. Wikipedia Appearance Controls (Below the Book & Options) */}
-          <div className="text-[13px] text-slate-700">
-            <div className="flex items-center justify-between pb-2 border-b border-slate-200 mb-3">
-              <span className="font-bold text-slate-900 text-[13.5px]">Appearance</span>
-              <button
-                onClick={() => setIsAppearanceOpen(!isAppearanceOpen)}
-                className="text-[#36c] hover:underline text-[12px] cursor-pointer"
+                type="button"
+                onClick={() => setIsAppearanceOpen((open) => !open)}
+                className="hover:underline text-[12px] cursor-pointer"
+                style={{ color: "var(--reader-link)" }}
               >
                 {isAppearanceOpen ? "hide" : "show"}
               </button>
             </div>
 
             {isAppearanceOpen && (
-              <div className="space-y-4">
-                {/* Text Size Control */}
-                <div>
-                  <span className="font-semibold text-slate-500 text-[12px] block mb-1">
-                    Text
-                  </span>
-                  <div className="space-y-1.5">
-                    {["small", "standard", "large"].map((s) => (
-                      <label
-                        key={s}
-                        onClick={() => setFontSize(s)}
-                        className="flex items-center gap-2 cursor-pointer capitalize text-[13px] hover:text-slate-900"
-                      >
-                        <input
-                          type="radio"
-                          name="fontSize"
-                          checked={fontSize === s}
-                          onChange={() => setFontSize(s)}
-                          className="cursor-pointer text-blue-600"
-                        />
-                        <span>{s}</span>
-                      </label>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Width Control */}
-                <div>
-                  <span className="font-semibold text-slate-500 text-[12px] block mb-1">
-                    Width
-                  </span>
-                  <div className="space-y-1.5">
-                    {["standard", "wide"].map((w) => (
-                      <label
-                        key={w}
-                        onClick={() => setContentWidth(w)}
-                        className="flex items-center gap-2 cursor-pointer capitalize text-[13px] hover:text-slate-900"
-                      >
-                        <input
-                          type="radio"
-                          name="contentWidth"
-                          checked={contentWidth === w}
-                          onChange={() => setContentWidth(w)}
-                          className="cursor-pointer text-blue-600"
-                        />
-                        <span>{w}</span>
-                      </label>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Color Mode Control */}
-                <div>
-                  <span className="font-semibold text-slate-500 text-[12px] block mb-1">
-                    Color
-                  </span>
-                  <div className="space-y-1.5">
-                    {["light", "dark"].map((c) => (
-                      <label
-                        key={c}
-                        onClick={() => setColorMode(c)}
-                        className="flex items-center gap-2 cursor-pointer capitalize text-[13px] hover:text-slate-900"
-                      >
-                        <input
-                          type="radio"
-                          name="colorMode"
-                          checked={colorMode === c}
-                          onChange={() => setColorMode(c)}
-                          className="cursor-pointer text-blue-600"
-                        />
-                        <span>{c}</span>
-                      </label>
-                    ))}
-                  </div>
-                </div>
-              </div>
+              <AppearanceControls
+                fontSize={fontSize}
+                setFontSize={setFontSize}
+                contentWidth={contentWidth}
+                setContentWidth={setContentWidth}
+                colorMode={colorMode}
+                setColorMode={setColorMode}
+                namePrefix="desktop"
+              />
             )}
           </div>
-        </aside>
 
+          {/* More for this subject */}
+          <ResourceListPanel
+            groupedResources={groupedResources}
+            hasAnyResources={hasAnyResources}
+            subjectSlug={subject.slug}
+          />
+        </aside>
       </div>
 
-      {/* Floating Mobile Contents Button (Only on mobile, keeping page completely headerless) */}
+      {/* Floating Mobile Contents Button */}
       <button
-        onClick={() => setMobileTocOpen(true)}
+        type="button"
+        onClick={() => setMobileDrawerOpen(true)}
         className="lg:hidden fixed bottom-5 right-5 z-40 bg-navy text-white px-3.5 py-2.5 rounded-full shadow-xl text-xs font-bold flex items-center gap-2 cursor-pointer active:scale-95 border border-white/20"
-        aria-label="Open Table of Contents"
+        aria-label="Open Contents and Reading Settings"
       >
-        <span className="text-sm">≡</span>
+        <span className="text-sm" aria-hidden="true">
+          ≡
+        </span>
         <span>Contents</span>
       </button>
     </div>
-  );
-}
-
-export default function UniversalNotesReader({ curriculum }) {
-  return (
-    <Suspense
-      fallback={
-        <div className="min-h-screen bg-white flex items-center justify-center text-slate-500 font-sans text-xs">
-          Loading Notes Reader...
-        </div>
-      }
-    >
-      <UniversalNotesReaderInner curriculum={curriculum} />
-    </Suspense>
   );
 }

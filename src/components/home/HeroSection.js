@@ -4,15 +4,20 @@ import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
-import { POPULAR_SUBJECTS } from "@/data/homeData";
 
-const UNIVERSITIES = [
-  { id: "", label: "All Universities", short: "All Universities", badge: "ALL" },
-  { id: "tu", label: "Tribhuvan University (TU)", short: "TU (Tribhuvan)", badge: "TU" },
-  { id: "pu", label: "Pokhara University (PU)", short: "PU (Pokhara)", badge: "PU" },
-  { id: "ku", label: "Kathmandu University (KU)", short: "KU (Kathmandu)", badge: "KU" },
-  { id: "pu-east", label: "Purbanchal University", short: "Purbanchal", badge: "PuU" },
+const POPULAR_SUBJECTS = [
+  { label: "Financial Accounting", href: "/notes?search=Financial+Accounting" },
+  { label: "Principles of Management", href: "/notes?search=Principles+of+Management" },
+  { label: "Business Statistics", href: "/notes?search=Business+Statistics" },
+  { label: "Marketing", href: "/notes?search=Marketing" },
 ];
+
+const ALL_UNIVERSITIES_OPTION = {
+  id: "",
+  label: "All Universities",
+  short: "All Universities",
+  badge: "ALL",
+};
 
 const SEMESTERS = [
   { id: "", label: "All Semesters" },
@@ -75,13 +80,23 @@ const HERO_CARDS = [
 // 3-set circular buffer for seamless, infinite looping without rewinding
 const EXTENDED_CARDS = [...HERO_CARDS, ...HERO_CARDS, ...HERO_CARDS];
 
-export default function HeroSection() {
+export default function HeroSection({ universities = [], universitiesError = null }) {
   const router = useRouter();
   const [university, setUniversity] = useState("");
   const [semester, setSemester] = useState("");
   const [query, setQuery] = useState("");
   const [openDropdown, setOpenDropdown] = useState(null); // 'uni' | 'sem' | 'subject' | null
   const [isSearchActive, setIsSearchActive] = useState(false);
+
+  const universityOptions = [
+    ALL_UNIVERSITIES_OPTION,
+    ...(Array.isArray(universities) ? universities : []).map((u) => ({
+      id: u.slug,
+      label: u.shortName ? `${u.name} (${u.shortName})` : u.name,
+      short: u.shortName || u.name,
+      badge: (u.shortName || u.name.slice(0, 3)).toUpperCase(),
+    })),
+  ];
   
   // Continuous circular loop carousel state (starts at middle set index = HERO_CARDS.length)
   const [currentIndex, setCurrentIndex] = useState(HERO_CARDS.length);
@@ -289,7 +304,7 @@ export default function HeroSection() {
                 >
                   <span className="truncate">
                     {university
-                      ? UNIVERSITIES.find((u) => u.id === university)?.short || "University"
+                      ? universityOptions.find((u) => u.id === university)?.short || "University"
                       : "Search university"}
                   </span>
                   <svg
@@ -311,10 +326,10 @@ export default function HeroSection() {
                     <div className="px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-white/50 border-b border-white/10 mb-1">
                       Select University
                     </div>
-                    <div className="space-y-1">
-                      {UNIVERSITIES.map((u) => (
+                    <div className="space-y-1 max-h-64 overflow-y-auto pr-0.5">
+                      {universityOptions.map((u) => (
                         <button
-                          key={u.id}
+                          key={u.id || "all"}
                           type="button"
                           onClick={() => selectUniversity(u.id)}
                           className={`w-full px-3 py-2 rounded-xl text-xs sm:text-sm text-left flex items-center justify-between transition-colors ${
@@ -324,7 +339,7 @@ export default function HeroSection() {
                           }`}
                         >
                           <div className="flex items-center gap-2.5 min-w-0">
-                            <span className="w-8 h-7 rounded-lg bg-white/10 border border-white/20 flex items-center justify-center text-[10.5px] font-extrabold text-white shrink-0 tracking-wide">
+                            <span className="w-9 h-7 px-1 rounded-lg bg-white/10 border border-white/20 flex items-center justify-center text-[10px] font-extrabold text-white shrink-0 tracking-wide truncate">
                               {u.badge}
                             </span>
                             <span className="truncate">{u.label}</span>
@@ -332,6 +347,16 @@ export default function HeroSection() {
                           {university === u.id && <span className="text-white text-xs font-bold shrink-0">✓</span>}
                         </button>
                       ))}
+                      {universitiesError && (
+                        <p className="px-3 py-2 text-[11px] text-rose-300 leading-snug">
+                          Could not load universities right now.
+                        </p>
+                      )}
+                      {!universitiesError && universityOptions.length === 1 && (
+                        <p className="px-3 py-2 text-[11px] text-white/55 leading-snug">
+                          No universities available yet.
+                        </p>
+                      )}
                     </div>
                   </div>
                 )}

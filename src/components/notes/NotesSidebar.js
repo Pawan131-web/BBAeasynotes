@@ -1,6 +1,17 @@
 "use client";
 
-import { SEMESTERS_LIST, SUBJECT_CATEGORIES } from "@/data/notesData";
+import { SUBJECT_DOMAINS } from "@/constants/domains";
+
+const SEMESTERS_LIST = [
+  "Semester 1",
+  "Semester 2",
+  "Semester 3",
+  "Semester 4",
+  "Semester 5",
+  "Semester 6",
+  "Semester 7",
+  "Semester 8",
+];
 
 export default function NotesSidebar({
   selectedSemesters,
@@ -74,7 +85,7 @@ export default function NotesSidebar({
             Subjects
           </h3>
           <div className="space-y-2 max-h-72 overflow-y-auto pr-1">
-            {SUBJECT_CATEGORIES.map((cat) => {
+            {SUBJECT_DOMAINS.map((cat) => {
               const isChecked = selectedCategories.includes(cat);
               return (
                 <label

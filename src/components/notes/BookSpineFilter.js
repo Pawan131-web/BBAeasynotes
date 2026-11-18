@@ -1,147 +1,116 @@
 "use client";
 
 import { useState } from "react";
-import {
-  UNIVERSITIES_LIST,
-  SEMESTERS_LIST,
-  RESOURCE_TYPES,
-  SUBJECT_CATEGORIES,
-  NOTES_CATALOG,
-} from "@/data/notesData";
+import { SUBJECT_DOMAINS } from "@/constants/domains";
+
+const SEMESTERS = [1, 2, 3, 4, 5, 6, 7, 8];
 
 export default function BookSpineFilter({
-  searchQuery = "",
-  setSearchQuery,
+  universities = [],
+  universitiesError = null,
+  searchInput = "",
+  onSearchChange,
   sortBy = "recommended",
-  setSortBy,
+  onSortChange,
   totalResultsCount,
-  selectedUniversity = "all",
-  setSelectedUniversity,
-  selectedSemester = "all",
-  setSelectedSemester,
-  selectedResourceType = "all",
-  setSelectedResourceType,
-  selectedCategory = "all",
-  setSelectedCategory,
+  isLoadingResults = false,
+  selectedUniversity = "",
+  onSelectUniversity,
+  selectedSemester = "",
+  onSelectSemester,
+  onSelectUniversityAndSemester,
+  selectedDomain = "",
+  onSelectDomain,
   onResetFilters,
 }) {
-  // Master accordion toggles - derived naturally from props, with user override support
+  const safeUniversities = Array.isArray(universities) ? universities : [];
+  const totalUniversitySubjects = safeUniversities.reduce(
+    (sum, uni) => sum + (typeof uni.subjectCount === "number" ? uni.subjectCount : 0),
+    0,
+  );
+
+  // Accordion state derived from selected filters with manual override support
   const [allUnisOpenOverride, setAllUnisOpenOverride] = useState(null);
   const [expandedUniOverride, setExpandedUniOverride] = useState(undefined);
+  const [semesterOpenOverride, setSemesterOpenOverride] = useState(null);
   const [domainOpenOverride, setDomainOpenOverride] = useState(null);
 
-  const isAllUnisOpen = allUnisOpenOverride ?? (selectedUniversity !== "all");
-  const expandedUni = expandedUniOverride !== undefined ? expandedUniOverride : (selectedUniversity !== "all" ? selectedUniversity : null);
-  const isDomainOpen = domainOpenOverride ?? (selectedCategory !== "all");
+  const isAllUnisOpen = allUnisOpenOverride ?? Boolean(selectedUniversity);
+  const expandedUni =
+    expandedUniOverride !== undefined
+      ? expandedUniOverride
+      : selectedUniversity || null;
+  const isSemesterOpen =
+    semesterOpenOverride ?? (Boolean(selectedSemester) && !selectedUniversity);
+  const isDomainOpen = domainOpenOverride ?? Boolean(selectedDomain);
+
+  const isFiltered =
+    Boolean(searchInput && searchInput.trim() !== "") ||
+    Boolean(selectedUniversity) ||
+    Boolean(selectedSemester) ||
+    Boolean(selectedDomain) ||
+    sortBy !== "recommended";
 
   const handleReset = () => {
     setAllUnisOpenOverride(false);
     setExpandedUniOverride(null);
+    setSemesterOpenOverride(false);
     setDomainOpenOverride(false);
     if (onResetFilters) onResetFilters();
-  };
-
-  const isFiltered =
-    Boolean(searchQuery && searchQuery.trim() !== "") ||
-    selectedUniversity !== "all" ||
-    selectedSemester !== "all" ||
-    selectedResourceType !== "all" ||
-    selectedCategory !== "all";
-
-  // Dynamic note count calculation for Universities & Semesters
-  const getNoteCount = (uniId, sem = "all") => {
-    return NOTES_CATALOG.filter((note) => {
-      const matchUni = uniId === "all" || note.universities.includes(uniId);
-      const matchSem = sem === "all" || note.semester === sem;
-      return matchUni && matchSem;
-    }).length;
-  };
-
-  // Dynamic count for Resource Types
-  const getResourceTypeCount = (typeId) => {
-    return NOTES_CATALOG.filter((note) => {
-      return typeId === "all" || (note.resourceTypes && note.resourceTypes.includes(typeId));
-    }).length;
-  };
-
-  // Dynamic count for Subject Categories
-  const getCategoryCount = (categoryName) => {
-    return NOTES_CATALOG.filter((note) => {
-      return categoryName === "all" || note.category.toLowerCase() === categoryName.toLowerCase();
-    }).length;
   };
 
   // Master "All Universities" spine click handler
   const handleAllUniversitiesSpineClick = () => {
     if (!isAllUnisOpen) {
-      // If closed, open it and select "all"
       setAllUnisOpenOverride(true);
-      setSelectedUniversity("all");
-      setSelectedSemester("all");
-      setExpandedUniOverride(null);
-    } else {
-      // If already open:
-      if (selectedUniversity !== "all") {
-        // Switch back to "All Universities" overview
-        setSelectedUniversity("all");
-        setSelectedSemester("all");
-        setExpandedUniOverride(null);
-      } else {
-        // Toggle closed
-        setAllUnisOpenOverride(false);
+      if (selectedUniversity) {
+        onSelectUniversityAndSemester("", "");
         setExpandedUniOverride(null);
       }
+    } else if (selectedUniversity) {
+      onSelectUniversityAndSemester("", "");
+      setExpandedUniOverride(null);
+    } else {
+      setAllUnisOpenOverride(false);
+      setExpandedUniOverride(null);
     }
   };
 
   // Click on a specific university inside "All Universities"
-  const handleUniversityClick = (e, uniId) => {
+  const handleUniversityClick = (e, uniSlug) => {
     e.stopPropagation();
-    if (uniId === "all") {
-      setSelectedUniversity("all");
-      setSelectedSemester("all");
+    if (!uniSlug) {
+      onSelectUniversityAndSemester("", "");
       setExpandedUniOverride(null);
       return;
     }
 
-    if (uniId === selectedUniversity && expandedUni === uniId) {
-      // If already open, clicking it contracts its semesters
+    if (uniSlug === selectedUniversity && expandedUni === uniSlug) {
       setExpandedUniOverride(null);
       return;
     }
 
-    // Select university and expand its 8 semesters, previous one contracts
-    setSelectedUniversity(uniId);
-    setSelectedSemester("all");
-    setExpandedUniOverride(uniId);
+    onSelectUniversityAndSemester(uniSlug, "");
+    setExpandedUniOverride(uniSlug);
   };
 
-  // Click on a semester
-  const handleSemesterClick = (e, uniId, sem) => {
+  // Click on a semester nested under a university
+  const handleUniSemesterClick = (e, uniSlug, semValue) => {
     e.stopPropagation();
-    setSelectedUniversity(uniId);
-    setSelectedSemester(sem);
+    onSelectUniversityAndSemester(uniSlug, semValue);
   };
-
-  // Individual universities (excluding "all" since "all" is the master spine)
-  const individualUniversities = UNIVERSITIES_LIST.filter((u) => u.id !== "all");
-
-  // Active labels for headers
-  const currentResourceLabel =
-    RESOURCE_TYPES.find((r) => r.id === selectedResourceType)?.label || "All Formats";
 
   return (
     <aside className="w-full lg:w-[350px] xl:w-[370px] shrink-0 lg:sticky lg:top-20 self-start">
       {/* UNIFIED FILTER CARD: UNIVERSITIES, SEMESTERS & SUBJECT DOMAINS */}
       <div className="bg-white rounded-3xl border border-slate-200/90 p-5 sm:p-6 shadow-xs transition-all duration-300">
-        
         {/* Card Header */}
         <div className="pb-3.5 mb-3.5 border-b border-slate-100 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <h3 className="text-[17px] sm:text-lg font-bold text-slate-900 tracking-tight leading-tight">
               Select Filters
             </h3>
-            {totalResultsCount !== undefined && (
+            {typeof totalResultsCount === "number" && !isLoadingResults && (
               <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 font-semibold text-[11px] border border-slate-200/80">
                 {totalResultsCount}
               </span>
@@ -149,6 +118,7 @@ export default function BookSpineFilter({
           </div>
           {isFiltered && (
             <button
+              type="button"
               onClick={handleReset}
               className="text-xs font-semibold text-syllabus hover:underline cursor-pointer transition-colors px-2 py-1 rounded-md hover:bg-syllabus-light"
             >
@@ -159,73 +129,90 @@ export default function BookSpineFilter({
 
         {/* Search Bar & Clean Inline Sort */}
         <div className="mb-4 space-y-2">
-          {/* Search Input */}
-          {setSearchQuery && (
-            <div className="relative group">
-              <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400 group-focus-within:text-slate-600 transition-colors">
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="2">
-                  <circle cx="11" cy="11" r="8" />
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-4.35-4.35" />
+          <div className="relative group">
+            <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400 group-focus-within:text-slate-600 transition-colors">
+              <svg
+                className="w-4 h-4"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                strokeWidth="2"
+              >
+                <circle cx="11" cy="11" r="8" />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M21 21l-4.35-4.35"
+                />
+              </svg>
+            </div>
+            <input
+              type="text"
+              value={searchInput}
+              onChange={(e) => onSearchChange(e.target.value)}
+              maxLength={100}
+              placeholder="Search subjects, topics, codes..."
+              aria-label="Search subjects"
+              className="w-full pl-9.5 pr-8 py-2 bg-slate-50/90 hover:bg-slate-50 border border-slate-200 rounded-xl text-xs sm:text-[13px] text-slate-800 placeholder-slate-400 focus:outline-none focus:bg-white focus:border-slate-400 focus:ring-2 focus:ring-slate-100 transition-all font-normal"
+            />
+            {searchInput && (
+              <button
+                type="button"
+                onClick={() => onSearchChange("")}
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 text-xs font-semibold p-1 cursor-pointer"
+                title="Clear search"
+                aria-label="Clear search"
+              >
+                ✕
+              </button>
+            )}
+          </div>
+
+          {/* Inline Total & Sort Control */}
+          <div className="flex items-center justify-between px-1 text-xs text-slate-500 pt-0.5">
+            <span className="text-[11.5px] text-slate-500 font-medium">
+              {isLoadingResults
+                ? "Loading subjects..."
+                : typeof totalResultsCount === "number"
+                ? `${totalResultsCount} subjects`
+                : "All subjects"}
+            </span>
+
+            <div className="flex items-center gap-1.5">
+              <span className="text-[11.5px] text-slate-400 font-normal">Sort:</span>
+              <div className="relative">
+                <select
+                  value={sortBy}
+                  onChange={(e) => onSortChange(e.target.value)}
+                  aria-label="Sort subjects"
+                  className="appearance-none bg-slate-100/80 hover:bg-slate-200/60 text-slate-700 text-[11.5px] font-semibold py-1 pl-2.5 pr-6 rounded-lg border border-slate-200/60 focus:outline-none cursor-pointer transition-colors"
+                >
+                  <option value="recommended">Recommended</option>
+                  <option value="files">Most Files</option>
+                  <option value="title">Title (A-Z)</option>
+                </select>
+                <svg
+                  className="w-3 h-3 text-slate-400 absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  strokeWidth="2.5"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
                 </svg>
               </div>
-              <input
-                type="text"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search notes, topics, codes..."
-                className="w-full pl-9.5 pr-8 py-2 bg-slate-50/90 hover:bg-slate-50 border border-slate-200 rounded-xl text-xs sm:text-[13px] text-slate-800 placeholder-slate-400 focus:outline-none focus:bg-white focus:border-slate-400 focus:ring-2 focus:ring-slate-100 transition-all font-normal"
-              />
-              {searchQuery && (
-                <button
-                  onClick={() => setSearchQuery("")}
-                  className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 text-xs font-semibold p-1 cursor-pointer"
-                  title="Clear search"
-                >
-                  ✕
-                </button>
-              )}
             </div>
-          )}
-
-          {/* Clean Inline Sort Control */}
-          {setSortBy && (
-            <div className="flex items-center justify-between px-1 text-xs text-slate-500 pt-0.5">
-              <span className="text-[11.5px] text-slate-500 font-medium">
-                {totalResultsCount !== undefined ? `${totalResultsCount} Subjects Available` : "All Subjects"}
-              </span>
-
-              <div className="flex items-center gap-1.5">
-                <span className="text-[11.5px] text-slate-400 font-normal">Sort:</span>
-                <div className="relative">
-                  <select
-                    value={sortBy}
-                    onChange={(e) => setSortBy(e.target.value)}
-                    className="appearance-none bg-slate-100/80 hover:bg-slate-200/60 text-slate-700 text-[11.5px] font-semibold py-1 pl-2.5 pr-6 rounded-lg border border-slate-200/60 focus:outline-none cursor-pointer transition-colors"
-                  >
-                    <option value="recommended">Recommended</option>
-                    <option value="popular">Most Files</option>
-                    <option value="az">Title (A-Z)</option>
-                  </select>
-                  <svg
-                    className="w-3 h-3 text-slate-400 absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                    strokeWidth="2.5"
-                  >
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-                  </svg>
-                </div>
-              </div>
-            </div>
-          )}
+          </div>
         </div>
 
         {/* Stacked Book Spines on Shelf */}
         <div className="space-y-3.5">
-
           {/* ============================================================== */}
-          {/* SECTION 1: ALL UNIVERSITIES (MASTER SPINE WITH NESTED BRANCHES) */}
+          {/* SECTION 1: ALL UNIVERSITIES (LIVE API DATA)                    */}
           {/* ============================================================== */}
           <div className="relative">
             {/* Level 0: Master "All Universities" Book Spine */}
@@ -234,52 +221,48 @@ export default function BookSpineFilter({
               className={`
                 relative group flex items-center justify-between px-4 py-3.5 sm:py-4 rounded-r-xl border transition-all duration-300 ease-out cursor-pointer select-none
                 ${
-                  selectedUniversity === "all"
+                  !selectedUniversity
                     ? "translate-x-3 sm:translate-x-3.5 bg-yellow border-slate-900 shadow-md z-10"
                     : "translate-x-0 bg-white border-slate-800/80 hover:translate-x-2.5 hover:bg-yellow hover:border-slate-900 hover:shadow-sm"
                 }
               `}
             >
-              {/* Left Orange Bookmark Stripe */}
               <div
                 className={`
                   absolute left-0 top-0 bottom-0 w-1.5 rounded-l transition-colors duration-200
                   ${
-                    selectedUniversity === "all"
+                    !selectedUniversity
                       ? "bg-[#D97706]"
                       : "bg-transparent group-hover:bg-[#D97706]"
                   }
                 `}
               />
 
-              {/* Title */}
-              <div className="pl-1.5 flex-1 pr-2">
+              <div className="pl-1.5 flex-1 pr-2 min-w-0">
                 <span
                   className={`
-                    block text-[13.5px] sm:text-sm font-bold tracking-tight leading-tight transition-colors duration-200 whitespace-nowrap
-                    ${selectedUniversity === "all" ? "text-navy" : "text-slate-900 group-hover:text-navy"}
+                    block text-[13.5px] sm:text-sm font-bold tracking-tight leading-tight transition-colors duration-200 whitespace-nowrap truncate
+                    ${!selectedUniversity ? "text-navy" : "text-slate-900 group-hover:text-navy"}
                   `}
                 >
                   All Universities
                 </span>
               </div>
 
-              {/* Right: Count, Dropdown Chevron & Ribbed Lines */}
               <div className="flex items-center gap-2 shrink-0">
                 <span
                   className={`
                     text-xs font-semibold transition-colors duration-200 whitespace-nowrap
                     ${
-                      selectedUniversity === "all"
+                      !selectedUniversity
                         ? "text-navy/80 font-bold"
                         : "text-slate-500 group-hover:text-navy/80"
                     }
                   `}
                 >
-                  {selectedUniversity === "all" ? `${getNoteCount("all")} Notes` : "Nepal"}
+                  {totalUniversitySubjects} Subjects
                 </span>
 
-                {/* Chevron that rotates 90 deg when open */}
                 <svg
                   className={`
                     w-3.5 h-3.5 transition-transform duration-300 shrink-0
@@ -290,10 +273,13 @@ export default function BookSpineFilter({
                   viewBox="0 0 24 24"
                   strokeWidth="2.5"
                 >
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M9 5l7 7-7 7"
+                  />
                 </svg>
 
-                {/* Ribbed Page Lines */}
                 <div className="flex items-center gap-[2px] pr-0.5 opacity-60 group-hover:opacity-100 transition-opacity shrink-0">
                   <span className="w-[1px] h-4 bg-slate-900 rounded-full" />
                   <span className="w-[1px] h-4 bg-slate-900 rounded-full" />
@@ -304,23 +290,22 @@ export default function BookSpineFilter({
               </div>
             </div>
 
-            {/* LEVEL 1: UNIVERSITIES LIST INSIDE "ALL UNIVERSITIES" */}
+            {/* LEVEL 1: UNIVERSITIES LIST */}
             <div
               className={`overflow-hidden transition-all duration-300 ease-in-out ${
                 isAllUnisOpen
-                  ? "max-h-[1600px] opacity-100 my-2.5"
+                  ? "max-h-[2000px] opacity-100 my-2.5"
                   : "max-h-0 opacity-0 my-0 pointer-events-none"
               }`}
             >
               <div className="ml-3 sm:ml-4 pl-3 sm:pl-3.5 border-l-2 border-slate-300/90 space-y-2.5 py-1">
-                
-                {/* Child Option: View All Universities Overview */}
+                {/* Child Option: All Universities Overview */}
                 <div
-                  onClick={(e) => handleUniversityClick(e, "all")}
+                  onClick={(e) => handleUniversityClick(e, "")}
                   className={`
                     relative group/sub flex items-center justify-between px-3.5 py-2.5 rounded-r-xl border transition-all duration-200 cursor-pointer select-none text-xs
                     ${
-                      selectedUniversity === "all"
+                      !selectedUniversity
                         ? "translate-x-2 bg-yellow border-slate-900 text-navy font-bold shadow-2xs z-10"
                         : "bg-slate-50/90 border-slate-200/90 text-slate-700 hover:bg-yellow hover:border-slate-800 hover:translate-x-1.5 hover:text-navy"
                     }
@@ -330,18 +315,18 @@ export default function BookSpineFilter({
                     className={`
                       absolute left-0 top-0 bottom-0 w-1.5 rounded-l transition-colors
                       ${
-                        selectedUniversity === "all"
+                        !selectedUniversity
                           ? "bg-[#D97706]"
                           : "bg-transparent group-hover/sub:bg-[#D97706]"
                       }
                     `}
                   />
                   <span className="pl-1 font-semibold text-xs sm:text-[13px] whitespace-nowrap">
-                    All Universities (Overview)
+                    All Universities
                   </span>
                   <div className="flex items-center gap-1.5 shrink-0">
                     <span className="text-[11px] font-semibold opacity-85 whitespace-nowrap">
-                      {getNoteCount("all")} Notes
+                      {totalUniversitySubjects} Subjects
                     </span>
                     <div className="flex items-center gap-[1.5px] pr-0.5 shrink-0">
                       <span className="w-[1px] h-3 bg-slate-800 rounded-full" />
@@ -351,246 +336,375 @@ export default function BookSpineFilter({
                   </div>
                 </div>
 
-                {/* Individual Universities: TU, PU, KU, PU-East */}
-                {individualUniversities.map((uni) => {
-                  const isUniSelected = selectedUniversity === uni.id;
-                  const isUniExpanded = expandedUni === uni.id;
-                  const uniNoteCount = getNoteCount(uni.id, "all");
+                {universitiesError ? (
+                  <p className="px-3 py-2 text-xs text-rose-600 bg-rose-50 border border-rose-200/80 rounded-xl">
+                    Could not load universities right now.
+                  </p>
+                ) : safeUniversities.length === 0 ? (
+                  <p className="px-3 py-2 text-xs text-slate-500 bg-slate-50 border border-slate-200/80 rounded-xl">
+                    No universities listed yet.
+                  </p>
+                ) : (
+                  safeUniversities.map((uni) => {
+                    const isUniSelected = selectedUniversity === uni.slug;
+                    const isUniExpanded = expandedUni === uni.slug;
+                    const uniSubjectCount =
+                      typeof uni.subjectCount === "number" ? uni.subjectCount : 0;
 
-                  return (
-                    <div key={uni.id} className="transition-all duration-200">
-                      
-                      {/* University Book Spine Item */}
-                      <div
-                        onClick={(e) => handleUniversityClick(e, uni.id)}
-                        className={`
-                          relative group/uni flex items-center justify-between px-3.5 py-2.5 sm:py-3 rounded-r-xl border transition-all duration-200 cursor-pointer select-none text-xs
-                          ${
-                            isUniSelected
-                              ? "translate-x-2.5 bg-yellow border-slate-900 text-navy font-bold shadow-2xs z-10"
-                              : "bg-white border-slate-800/70 text-slate-800 hover:bg-yellow hover:border-slate-900 hover:translate-x-2 hover:text-navy"
-                          }
-                        `}
-                      >
-                        {/* Orange Bookmark Stripe */}
+                    return (
+                      <div key={uni.id ?? uni.slug} className="transition-all duration-200">
+                        {/* University Book Spine Item */}
                         <div
+                          onClick={(e) => handleUniversityClick(e, uni.slug)}
                           className={`
-                            absolute left-0 top-0 bottom-0 w-1.5 rounded-l transition-colors
+                            relative group/uni flex items-center justify-between px-3.5 py-2.5 sm:py-3 rounded-r-xl border transition-all duration-200 cursor-pointer select-none text-xs
                             ${
                               isUniSelected
-                                ? "bg-[#D97706]"
-                                : "bg-transparent group-hover/uni:bg-[#D97706]"
+                                ? "translate-x-2.5 bg-yellow border-slate-900 text-navy font-bold shadow-2xs z-10"
+                                : "bg-white border-slate-800/70 text-slate-800 hover:bg-yellow hover:border-slate-900 hover:translate-x-2 hover:text-navy"
                             }
                           `}
-                        />
-
-                        {/* University Name */}
-                        <div className="pl-1 pr-2 flex-1 min-w-0">
-                          <span className="font-bold text-[12.5px] sm:text-[13px] block leading-snug whitespace-nowrap">
-                            {uni.name}
-                          </span>
-                        </div>
-
-                        {/* Count, Chevron & Ribbed Lines */}
-                        <div className="flex items-center gap-1.5 shrink-0">
-                          <span className="text-[11px] font-semibold opacity-80 whitespace-nowrap">
-                            {uniNoteCount} Notes
-                          </span>
-
-                          <svg
-                            className={`
-                              w-3 h-3 transition-transform duration-300 shrink-0
-                              ${
-                                isUniExpanded
-                                  ? "rotate-90 text-navy font-bold"
-                                  : "text-slate-400 group-hover/uni:text-navy"
-                              }
-                            `}
-                            fill="none"
-                            stroke="currentColor"
-                            viewBox="0 0 24 24"
-                            strokeWidth="2.5"
-                          >
-                            <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-                          </svg>
-
-                          <div className="flex items-center gap-[1.5px] pr-0.5 opacity-60 group-hover/uni:opacity-100 shrink-0">
-                            <span className="w-[1px] h-3.5 bg-slate-900 rounded-full" />
-                            <span className="w-[1px] h-3.5 bg-slate-900 rounded-full" />
-                            <span className="w-[1px] h-3.5 bg-slate-900 rounded-full" />
-                            <span className="w-[1px] h-3.5 bg-slate-900 rounded-full" />
-                          </div>
-                        </div>
-                      </div>
-
-                      {/* LEVEL 2: 8 SEMESTERS INSIDE THIS UNIVERSITY */}
-                      <div
-                        className={`overflow-hidden transition-all duration-300 ease-in-out ${
-                          isUniExpanded
-                            ? "max-h-[600px] opacity-100 my-2"
-                            : "max-h-0 opacity-0 my-0 pointer-events-none"
-                        }`}
-                      >
-                        <div className="ml-3 sm:ml-3.5 pl-3 border-l-2 border-amber-400/80 space-y-1.5 py-1">
-                          
-                          {/* All Semesters Option */}
+                        >
                           <div
-                            onClick={(e) => handleSemesterClick(e, uni.id, "all")}
                             className={`
-                              relative group/sem flex items-center justify-between px-3 py-2 rounded-r-lg border transition-all duration-200 cursor-pointer select-none text-xs
+                              absolute left-0 top-0 bottom-0 w-1.5 rounded-l transition-colors
                               ${
-                                isUniSelected && selectedSemester === "all"
-                                  ? "translate-x-1.5 bg-yellow border-slate-900 text-navy font-bold shadow-2xs z-10"
-                                  : "bg-slate-50/80 border-slate-200/90 text-slate-700 hover:bg-yellow hover:border-slate-800 hover:translate-x-1 hover:text-navy"
+                                isUniSelected
+                                  ? "bg-[#D97706]"
+                                  : "bg-transparent group-hover/uni:bg-[#D97706]"
                               }
                             `}
-                          >
-                            <div
+                          />
+
+                          <div className="pl-1 pr-2 flex-1 min-w-0">
+                            <span className="font-bold text-[12.5px] sm:text-[13px] block leading-snug truncate">
+                              {uni.name}
+                            </span>
+                          </div>
+
+                          <div className="flex items-center gap-1.5 shrink-0">
+                            <span className="text-[11px] font-semibold opacity-80 whitespace-nowrap">
+                              {uniSubjectCount} Subjects
+                            </span>
+
+                            <svg
                               className={`
-                                absolute left-0 top-0 bottom-0 w-1 rounded-l transition-colors
+                                w-3 h-3 transition-transform duration-300 shrink-0
                                 ${
-                                  isUniSelected && selectedSemester === "all"
-                                    ? "bg-[#D97706]"
-                                    : "bg-transparent group-hover/sem:bg-[#D97706]"
+                                  isUniExpanded
+                                    ? "rotate-90 text-navy font-bold"
+                                    : "text-slate-400 group-hover/uni:text-navy"
                                 }
                               `}
-                            />
-                            <span className="pl-1 font-semibold text-[12px] whitespace-nowrap">
-                              All {uni.shortName} Semesters
-                            </span>
-                            <span className="text-[10px] font-semibold opacity-75 whitespace-nowrap">
-                              {uniNoteCount} Notes
-                            </span>
+                              fill="none"
+                              stroke="currentColor"
+                              viewBox="0 0 24 24"
+                              strokeWidth="2.5"
+                            >
+                              <path
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                d="M9 5l7 7-7 7"
+                              />
+                            </svg>
+
+                            <div className="flex items-center gap-[1.5px] pr-0.5 opacity-60 group-hover/uni:opacity-100 shrink-0">
+                              <span className="w-[1px] h-3.5 bg-slate-900 rounded-full" />
+                              <span className="w-[1px] h-3.5 bg-slate-900 rounded-full" />
+                              <span className="w-[1px] h-3.5 bg-slate-900 rounded-full" />
+                              <span className="w-[1px] h-3.5 bg-slate-900 rounded-full" />
+                            </div>
                           </div>
+                        </div>
 
-                          {/* Semesters 1 to 8 */}
-                          {SEMESTERS_LIST.map((sem, idx) => {
-                            const isSemActive = isUniSelected && selectedSemester === sem;
-                            const semCount = getNoteCount(uni.id, sem);
-
-                            return (
+                        {/* LEVEL 2: STATIC SEMESTERS 1 TO 8 INSIDE THIS UNIVERSITY */}
+                        <div
+                          className={`overflow-hidden transition-all duration-300 ease-in-out ${
+                            isUniExpanded
+                              ? "max-h-[600px] opacity-100 my-2"
+                              : "max-h-0 opacity-0 my-0 pointer-events-none"
+                          }`}
+                        >
+                          <div className="ml-3 sm:ml-3.5 pl-3 border-l-2 border-amber-400/80 space-y-1.5 py-1">
+                            {/* All Semesters Option */}
+                            <div
+                              onClick={(e) => handleUniSemesterClick(e, uni.slug, "")}
+                              className={`
+                                relative group/sem flex items-center justify-between px-3 py-2 rounded-r-lg border transition-all duration-200 cursor-pointer select-none text-xs
+                                ${
+                                  isUniSelected && !selectedSemester
+                                    ? "translate-x-1.5 bg-yellow border-slate-900 text-navy font-bold shadow-2xs z-10"
+                                    : "bg-slate-50/80 border-slate-200/90 text-slate-700 hover:bg-yellow hover:border-slate-800 hover:translate-x-1 hover:text-navy"
+                                }
+                              `}
+                            >
                               <div
-                                key={sem}
-                                onClick={(e) => handleSemesterClick(e, uni.id, sem)}
                                 className={`
-                                  relative group/sem flex items-center justify-between px-3 py-2 rounded-r-lg border transition-all duration-200 cursor-pointer select-none text-xs
+                                  absolute left-0 top-0 bottom-0 w-1 rounded-l transition-colors
                                   ${
-                                    isSemActive
-                                      ? "translate-x-1.5 bg-yellow border-slate-900 text-navy font-bold shadow-2xs z-10"
-                                      : "bg-white border-slate-200/80 text-slate-700 hover:bg-yellow hover:border-slate-800 hover:translate-x-1 hover:text-navy"
+                                    isUniSelected && !selectedSemester
+                                      ? "bg-[#D97706]"
+                                      : "bg-transparent group-hover/sem:bg-[#D97706]"
                                   }
                                 `}
-                              >
-                                {/* Left Orange Bookmark Line */}
+                              />
+                              <span className="pl-1 font-semibold text-[12px] whitespace-nowrap">
+                                All {uni.shortName || uni.name} Semesters
+                              </span>
+                              <span className="text-[10px] font-semibold opacity-75 whitespace-nowrap">
+                                {uniSubjectCount} Subjects
+                              </span>
+                            </div>
+
+                            {/* Semesters 1 to 8 */}
+                            {SEMESTERS.map((semNum) => {
+                              const semStr = String(semNum);
+                              const isSemActive =
+                                isUniSelected && selectedSemester === semStr;
+
+                              return (
                                 <div
+                                  key={semNum}
+                                  onClick={(e) =>
+                                    handleUniSemesterClick(e, uni.slug, semStr)
+                                  }
                                   className={`
-                                    absolute left-0 top-0 bottom-0 w-1 rounded-l transition-colors
+                                    relative group/sem flex items-center justify-between px-3 py-2 rounded-r-lg border transition-all duration-200 cursor-pointer select-none text-xs
                                     ${
                                       isSemActive
-                                        ? "bg-[#D97706]"
-                                        : "bg-transparent group-hover/sem:bg-[#D97706]"
+                                        ? "translate-x-1.5 bg-yellow border-slate-900 text-navy font-bold shadow-2xs z-10"
+                                        : "bg-white border-slate-200/80 text-slate-700 hover:bg-yellow hover:border-slate-800 hover:translate-x-1 hover:text-navy"
                                     }
                                   `}
-                                />
-
-                                {/* Number Bubble + Semester Name */}
-                                <div className="pl-1 flex items-center gap-1.5 min-w-0">
-                                  <span
+                                >
+                                  <div
                                     className={`
-                                      w-3.5 h-3.5 rounded-full text-[8.5px] flex items-center justify-center font-bold shrink-0 transition-colors
+                                      absolute left-0 top-0 bottom-0 w-1 rounded-l transition-colors
                                       ${
                                         isSemActive
-                                          ? "bg-navy text-yellow"
-                                          : "bg-slate-200/80 text-slate-600 group-hover/sem:bg-navy group-hover/sem:text-yellow"
+                                          ? "bg-[#D97706]"
+                                          : "bg-transparent group-hover/sem:bg-[#D97706]"
                                       }
                                     `}
-                                  >
-                                    {idx + 1}
-                                  </span>
-                                  <span className="font-semibold tracking-tight text-[12px] whitespace-nowrap">
-                                    {sem}
-                                  </span>
-                                </div>
+                                  />
 
-                                {/* Right: Notes count & Lines */}
-                                <div className="flex items-center gap-1 shrink-0 opacity-80 group-hover/sem:opacity-100">
-                                  <span className="text-[10px] font-semibold whitespace-nowrap">
-                                    {semCount} {semCount === 1 ? "Note" : "Notes"}
-                                  </span>
-                                  <div className="flex items-center gap-[1px] pr-0.5 shrink-0">
+                                  <div className="pl-1 flex items-center gap-1.5 min-w-0">
+                                    <span
+                                      className={`
+                                        w-3.5 h-3.5 rounded-full text-[8.5px] flex items-center justify-center font-bold shrink-0 transition-colors
+                                        ${
+                                          isSemActive
+                                            ? "bg-navy text-yellow"
+                                            : "bg-slate-200/80 text-slate-600 group-hover/sem:bg-navy group-hover/sem:text-yellow"
+                                        }
+                                      `}
+                                    >
+                                      {semNum}
+                                    </span>
+                                    <span className="font-semibold tracking-tight text-[12px] whitespace-nowrap">
+                                      Semester {semNum}
+                                    </span>
+                                  </div>
+
+                                  <div className="flex items-center gap-[1px] pr-0.5 shrink-0 opacity-70 group-hover/sem:opacity-100">
                                     <span className="w-[1px] h-2.5 bg-slate-800 rounded-full" />
                                     <span className="w-[1px] h-2.5 bg-slate-800 rounded-full" />
                                     <span className="w-[1px] h-2.5 bg-slate-800 rounded-full" />
                                   </div>
                                 </div>
-                              </div>
-                            );
-                          })}
-
+                              );
+                            })}
+                          </div>
                         </div>
                       </div>
-
-                    </div>
-                  );
-                })}
-
+                    );
+                  })
+                )}
               </div>
             </div>
           </div>
 
           {/* ============================================================== */}
-          {/* SECTION 2: SUBJECT DOMAIN FILTER (SAME BOOK SPINE STYLE)       */}
+          {/* SECTION 2: SEMESTER FILTER (STATIC 1 TO 8)                     */}
           {/* ============================================================== */}
           <div className="relative">
-            {/* Master Spine: Subject Domain */}
             <div
-              onClick={() => setDomainOpenOverride(!isDomainOpen)}
+              onClick={() => setSemesterOpenOverride(!isSemesterOpen)}
               className={`
                 relative group flex items-center justify-between px-4 py-3.5 sm:py-4 rounded-r-xl border transition-all duration-300 ease-out cursor-pointer select-none
                 ${
-                  selectedCategory !== "all"
+                  selectedSemester
                     ? "translate-x-3 sm:translate-x-3.5 bg-yellow border-slate-900 shadow-md z-10"
                     : "translate-x-0 bg-white border-slate-800/80 hover:translate-x-2.5 hover:bg-yellow hover:border-slate-900 hover:shadow-sm"
                 }
               `}
             >
-              {/* Left Orange Bookmark Stripe */}
               <div
                 className={`
                   absolute left-0 top-0 bottom-0 w-1.5 rounded-l transition-colors duration-200
                   ${
-                    selectedCategory !== "all"
+                    selectedSemester
                       ? "bg-[#D97706]"
                       : "bg-transparent group-hover:bg-[#D97706]"
                   }
                 `}
               />
 
-              {/* Title */}
               <div className="pl-1.5 flex-1 pr-2">
                 <span
                   className={`
                     block text-[13.5px] sm:text-sm font-bold tracking-tight leading-tight transition-colors duration-200 whitespace-nowrap
-                    ${selectedCategory !== "all" ? "text-navy" : "text-slate-900 group-hover:text-navy"}
+                    ${selectedSemester ? "text-navy" : "text-slate-900 group-hover:text-navy"}
+                  `}
+                >
+                  Semester
+                </span>
+              </div>
+
+              <div className="flex items-center gap-2 shrink-0">
+                <span
+                  className={`
+                    text-xs font-semibold transition-colors duration-200 whitespace-nowrap
+                    ${
+                      selectedSemester
+                        ? "text-navy/80 font-bold"
+                        : "text-slate-500 group-hover:text-navy/80"
+                    }
+                  `}
+                >
+                  {selectedSemester ? `Semester ${selectedSemester}` : "All Semesters"}
+                </span>
+
+                <svg
+                  className={`
+                    w-3.5 h-3.5 transition-transform duration-300 shrink-0
+                    ${isSemesterOpen ? "rotate-90 text-navy font-bold" : "text-slate-400 group-hover:text-navy"}
+                  `}
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  strokeWidth="2.5"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M9 5l7 7-7 7"
+                  />
+                </svg>
+
+                <div className="flex items-center gap-[2px] pr-0.5 opacity-60 group-hover:opacity-100 transition-opacity shrink-0">
+                  <span className="w-[1px] h-4 bg-slate-900 rounded-full" />
+                  <span className="w-[1px] h-4 bg-slate-900 rounded-full" />
+                  <span className="w-[1px] h-4 bg-slate-900 rounded-full" />
+                  <span className="w-[1px] h-4 bg-slate-900 rounded-full" />
+                  <span className="w-[1px] h-4 bg-slate-900 rounded-full" />
+                </div>
+              </div>
+            </div>
+
+            <div
+              className={`overflow-hidden transition-all duration-300 ease-in-out ${
+                isSemesterOpen
+                  ? "max-h-[500px] opacity-100 my-2.5"
+                  : "max-h-0 opacity-0 my-0 pointer-events-none"
+              }`}
+            >
+              <div className="ml-3 sm:ml-4 pl-3 sm:pl-3.5 border-l-2 border-slate-300/90 space-y-1.5 py-1">
+                <div
+                  onClick={() => onSelectSemester("")}
+                  className={`
+                    relative group/sem flex items-center justify-between px-3.5 py-2 rounded-r-xl border transition-all duration-200 cursor-pointer select-none text-xs
+                    ${
+                      !selectedSemester
+                        ? "translate-x-2 bg-yellow border-slate-900 text-navy font-bold shadow-2xs z-10"
+                        : "bg-slate-50/90 border-slate-200/90 text-slate-700 hover:bg-yellow hover:border-slate-800 hover:translate-x-1.5 hover:text-navy"
+                    }
+                  `}
+                >
+                  <span className="pl-1 font-semibold">All Semesters</span>
+                </div>
+                <div className="grid grid-cols-2 gap-1.5 pt-0.5">
+                  {SEMESTERS.map((semNum) => {
+                    const semStr = String(semNum);
+                    const isActive = selectedSemester === semStr;
+                    return (
+                      <button
+                        key={semNum}
+                        type="button"
+                        onClick={() => onSelectSemester(semStr)}
+                        className={`px-3 py-2 rounded-xl border text-xs font-semibold transition-all cursor-pointer text-left flex items-center gap-1.5 ${
+                          isActive
+                            ? "bg-yellow border-slate-900 text-navy font-bold shadow-2xs"
+                            : "bg-white border-slate-200/90 text-slate-700 hover:bg-yellow hover:border-slate-800 hover:text-navy"
+                        }`}
+                      >
+                        <span
+                          className={`w-4 h-4 rounded-full text-[9px] flex items-center justify-center font-bold shrink-0 ${
+                            isActive
+                              ? "bg-navy text-yellow"
+                              : "bg-slate-200/80 text-slate-600"
+                          }`}
+                        >
+                          {semNum}
+                        </span>
+                        <span>Sem {semNum}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* ============================================================== */}
+          {/* SECTION 3: SUBJECT DOMAIN FILTER (FROM constants/domains.js)   */}
+          {/* ============================================================== */}
+          <div className="relative">
+            <div
+              onClick={() => setDomainOpenOverride(!isDomainOpen)}
+              className={`
+                relative group flex items-center justify-between px-4 py-3.5 sm:py-4 rounded-r-xl border transition-all duration-300 ease-out cursor-pointer select-none
+                ${
+                  selectedDomain
+                    ? "translate-x-3 sm:translate-x-3.5 bg-yellow border-slate-900 shadow-md z-10"
+                    : "translate-x-0 bg-white border-slate-800/80 hover:translate-x-2.5 hover:bg-yellow hover:border-slate-900 hover:shadow-sm"
+                }
+              `}
+            >
+              <div
+                className={`
+                  absolute left-0 top-0 bottom-0 w-1.5 rounded-l transition-colors duration-200
+                  ${
+                    selectedDomain
+                      ? "bg-[#D97706]"
+                      : "bg-transparent group-hover:bg-[#D97706]"
+                  }
+                `}
+              />
+
+              <div className="pl-1.5 flex-1 pr-2">
+                <span
+                  className={`
+                    block text-[13.5px] sm:text-sm font-bold tracking-tight leading-tight transition-colors duration-200 whitespace-nowrap
+                    ${selectedDomain ? "text-navy" : "text-slate-900 group-hover:text-navy"}
                   `}
                 >
                   Subject Domain
                 </span>
               </div>
 
-              {/* Right: Active Category, Chevron & Ribbed Lines */}
               <div className="flex items-center gap-2 shrink-0">
                 <span
                   className={`
-                    text-xs font-semibold transition-colors duration-200 whitespace-nowrap
+                    text-xs font-semibold transition-colors duration-200 whitespace-nowrap max-w-[110px] truncate
                     ${
-                      selectedCategory !== "all"
+                      selectedDomain
                         ? "text-navy/80 font-bold"
                         : "text-slate-500 group-hover:text-navy/80"
                     }
                   `}
                 >
-                  {selectedCategory === "all" ? "All Domains" : selectedCategory}
+                  {selectedDomain || "All Domains"}
                 </span>
 
                 <svg
@@ -603,7 +717,11 @@ export default function BookSpineFilter({
                   viewBox="0 0 24 24"
                   strokeWidth="2.5"
                 >
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M9 5l7 7-7 7"
+                  />
                 </svg>
 
                 <div className="flex items-center gap-[2px] pr-0.5 opacity-60 group-hover:opacity-100 transition-opacity shrink-0">
@@ -625,14 +743,13 @@ export default function BookSpineFilter({
               }`}
             >
               <div className="ml-3 sm:ml-4 pl-3 sm:pl-3.5 border-l-2 border-slate-300/90 space-y-2 py-1">
-                
                 {/* All Domains */}
                 <div
-                  onClick={() => setSelectedCategory("all")}
+                  onClick={() => onSelectDomain("")}
                   className={`
                     relative group/cat flex items-center justify-between px-3.5 py-2.5 rounded-r-xl border transition-all duration-200 cursor-pointer select-none text-xs
                     ${
-                      selectedCategory === "all"
+                      !selectedDomain
                         ? "translate-x-2 bg-yellow border-slate-900 text-navy font-bold shadow-2xs z-10"
                         : "bg-white border-slate-200/90 text-slate-700 hover:bg-yellow hover:border-slate-800 hover:translate-x-1.5 hover:text-navy"
                     }
@@ -642,7 +759,7 @@ export default function BookSpineFilter({
                     className={`
                       absolute left-0 top-0 bottom-0 w-1.5 rounded-l transition-colors
                       ${
-                        selectedCategory === "all"
+                        !selectedDomain
                           ? "bg-[#D97706]"
                           : "bg-transparent group-hover/cat:bg-[#D97706]"
                       }
@@ -651,42 +768,36 @@ export default function BookSpineFilter({
                   <span className="pl-1 font-semibold text-xs sm:text-[13px] whitespace-nowrap">
                     All Subject Domains
                   </span>
-                  <div className="flex items-center gap-1.5 shrink-0">
-                    <span className="text-[11px] font-semibold opacity-75 whitespace-nowrap">
-                      {getCategoryCount("all")} Notes
-                    </span>
-                    <div className="flex items-center gap-[1.5px] pr-0.5 shrink-0">
-                      <span className="w-[1px] h-3 bg-slate-800 rounded-full" />
-                      <span className="w-[1px] h-3 bg-slate-800 rounded-full" />
-                      <span className="w-[1px] h-3 bg-slate-800 rounded-full" />
-                    </div>
+                  <div className="flex items-center gap-[1.5px] pr-0.5 shrink-0">
+                    <span className="w-[1px] h-3 bg-slate-800 rounded-full" />
+                    <span className="w-[1px] h-3 bg-slate-800 rounded-full" />
+                    <span className="w-[1px] h-3 bg-slate-800 rounded-full" />
                   </div>
                 </div>
 
-                {/* Categories */}
-                {SUBJECT_CATEGORIES.map((cat) => {
-                  const isCatActive = selectedCategory.toLowerCase() === cat.toLowerCase();
-                  const catCount = getCategoryCount(cat);
+                {/* Domain Items from SUBJECT_DOMAINS */}
+                {SUBJECT_DOMAINS.map((domain) => {
+                  const isDomainActive =
+                    selectedDomain.toLowerCase() === domain.toLowerCase();
 
                   return (
                     <div
-                      key={cat}
-                      onClick={() => setSelectedCategory(cat)}
+                      key={domain}
+                      onClick={() => onSelectDomain(domain)}
                       className={`
                         relative group/cat flex items-center justify-between px-3.5 py-2.5 rounded-r-xl border transition-all duration-200 cursor-pointer select-none text-xs
                         ${
-                          isCatActive
+                          isDomainActive
                             ? "translate-x-2 bg-yellow border-slate-900 text-navy font-bold shadow-2xs z-10"
                             : "bg-white border-slate-200/90 text-slate-700 hover:bg-yellow hover:border-slate-800 hover:translate-x-1.5 hover:text-navy"
                         }
                       `}
                     >
-                      {/* Left Orange Stripe */}
                       <div
                         className={`
                           absolute left-0 top-0 bottom-0 w-1.5 rounded-l transition-colors
                           ${
-                            isCatActive
+                            isDomainActive
                               ? "bg-[#D97706]"
                               : "bg-transparent group-hover/cat:bg-[#D97706]"
                           }
@@ -694,32 +805,24 @@ export default function BookSpineFilter({
                       />
 
                       <span className="pl-1 font-semibold text-xs sm:text-[13px] whitespace-nowrap">
-                        {cat}
+                        {domain}
                       </span>
 
-                      <div className="flex items-center gap-1.5 shrink-0">
-                        <span className="text-[11px] font-semibold opacity-75 whitespace-nowrap">
-                          {catCount} {catCount === 1 ? "Subject" : "Subjects"}
-                        </span>
-                        <div className="flex items-center gap-[1.5px] pr-0.5 shrink-0">
-                          <span className="w-[1px] h-3 bg-slate-800 rounded-full" />
-                          <span className="w-[1px] h-3 bg-slate-800 rounded-full" />
-                          <span className="w-[1px] h-3 bg-slate-800 rounded-full" />
-                        </div>
+                      <div className="flex items-center gap-[1.5px] pr-0.5 shrink-0 opacity-75">
+                        <span className="w-[1px] h-3 bg-slate-800 rounded-full" />
+                        <span className="w-[1px] h-3 bg-slate-800 rounded-full" />
+                        <span className="w-[1px] h-3 bg-slate-800 rounded-full" />
                       </div>
                     </div>
                   );
                 })}
-
               </div>
             </div>
           </div>
-
         </div>
 
-        {/* Book Shelf Base Line (Solid grounding black bar) */}
+        {/* Book Shelf Base Line */}
         <div className="h-2.5 w-full bg-[#18181B] rounded-full mt-6 shadow-xs" />
-
       </div>
     </aside>
   );

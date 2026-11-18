@@ -71,7 +71,7 @@ const HERO_SHOWCASE_SLIDES = [
     description: "Curated semester chapter summaries, TU board paper solutions, and syllabus routines without paywalls or subscriptions.",
     stats: [
       { label: "Universities", value: "4 Major Boards" },
-      { label: "Study Files", value: "1,000+ Verified" },
+      { label: "Study Files", value: "Free Access" },
       { label: "Access", value: "100% Free" },
     ],
     accentImage: "/tu-campus.jpg",

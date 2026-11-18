@@ -1,15 +1,10 @@
 "use client";
 
-import { useState } from "react";
-import Link from "next/link";
-
 export default function PracticeTestsSection() {
-  const [selectedOption, setSelectedOption] = useState("A");
-
   const options = [
-    { id: "A", text: "A. Mean", correct: true },
-    { id: "B", text: "B. Median", correct: false },
-    { id: "C", text: "C. Mode", correct: false },
+    { id: "A", text: "A. Mean" },
+    { id: "B", text: "B. Median" },
+    { id: "C", text: "C. Mode" },
   ];
 
   return (
@@ -23,8 +18,8 @@ export default function PracticeTestsSection() {
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight">
                   Practice tests
                 </h2>
-                <span className="bg-yellow text-navy font-bold text-xs px-2.5 py-0.5 rounded-full uppercase tracking-wide">
-                  Beta
+                <span className="bg-yellow/20 text-yellow font-bold text-xs px-2.5 py-0.5 rounded-full uppercase tracking-wide border border-yellow/30">
+                  Coming soon
                 </span>
               </div>
               <p className="text-white/80 text-sm sm:text-base leading-relaxed max-w-xl">
@@ -49,12 +44,12 @@ export default function PracticeTestsSection() {
             </ul>
 
             <div className="pt-2">
-              <Link
-                href="/practice-tests"
-                className="inline-flex items-center justify-center bg-yellow text-navy font-bold text-sm px-6 py-3 rounded-xl hover:brightness-105 active:scale-95 transition-all shadow-md cursor-pointer"
+              <span
+                className="inline-flex items-center justify-center bg-yellow/30 text-yellow/60 font-bold text-sm px-6 py-3 rounded-xl shadow-md cursor-not-allowed select-none"
+                aria-disabled="true"
               >
-                Try a practice test
-              </Link>
+                Coming soon
+              </span>
             </div>
           </div>
 
@@ -82,37 +77,22 @@ export default function PracticeTestsSection() {
                 </p>
               </div>
 
-              {/* Multiple Choice Options */}
+              {/* Multiple Choice Options (inert — no interaction) */}
               <div className="space-y-2.5">
-                {options.map((option) => {
-                  const isSelected = selectedOption === option.id;
-                  return (
-                    <button
-                      key={option.id}
-                      type="button"
-                      onClick={() => setSelectedOption(option.id)}
-                      className={`w-full text-left p-3.5 rounded-xl border text-sm font-medium transition-all flex items-center justify-between cursor-pointer ${
-                        isSelected
-                          ? "border-practice bg-practice-light/40 text-practice font-semibold shadow-xs"
-                          : "border-border hover:bg-bg-light text-text-main"
-                      }`}
-                    >
-                      <span>{option.text}</span>
-                      {isSelected && (
-                        <span className="w-5 h-5 rounded-full bg-practice text-white flex items-center justify-center text-xs font-bold">
-                          ✓
-                        </span>
-                      )}
-                    </button>
-                  );
-                })}
+                {options.map((option) => (
+                  <div
+                    key={option.id}
+                    className="w-full text-left p-3.5 rounded-xl border text-sm font-medium border-border text-text-main bg-bg-light/50 select-none"
+                    aria-hidden="true"
+                  >
+                    <span>{option.text}</span>
+                  </div>
+                ))}
               </div>
 
-              {/* Explanation Box */}
-              <div className="mt-4 p-3.5 rounded-xl bg-notes-light border border-notes/20 text-xs sm:text-sm text-notes leading-relaxed">
-                <p>
-                  <strong className="font-semibold">Correct:</strong> The mean uses every value, so extreme values pull it.
-                </p>
+              {/* Coming soon overlay hint */}
+              <div className="mt-4 p-3.5 rounded-xl bg-practice-light border border-practice/20 text-xs sm:text-sm text-practice leading-relaxed text-center">
+                <p className="font-semibold">Practice tests coming soon</p>
               </div>
             </div>
           </div>

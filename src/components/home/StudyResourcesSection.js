@@ -9,7 +9,7 @@ const STUDY_RESOURCES_DATA = [
     id: "syllabus",
     title: "Syllabus",
     tag: "CURRICULUM & SCHEMES",
-    headline: "120+ Curated Files",
+    headline: "Syllabus & Schemes",
     subhead: "Official University Course Outlines",
     quote:
       "Complete semester-wise course outlines, credit hour distributions, marking schemes, and subject objectives verified for 2026 across TU, PU, KU, and PoU.",
@@ -24,7 +24,7 @@ const STUDY_RESOURCES_DATA = [
     id: "notes",
     title: "Chapter Notes",
     tag: "EXAM PREPARATION",
-    headline: "450+ Exam Notes",
+    headline: "Chapter Notes",
     subhead: "Handcrafted Summaries & Numericals",
     quote:
       "Unit-by-unit concept breakdowns, formula sheets, and numerical step-by-step solutions compiled by top-ranking BBA scholars and verified by faculty.",
@@ -39,7 +39,7 @@ const STUDY_RESOURCES_DATA = [
     id: "questions",
     title: "Past Questions",
     tag: "QUESTION BANK",
-    headline: "300+ Board Papers",
+    headline: "Past Questions",
     subhead: "10-Year Question Archive",
     quote:
       "Authentic board question papers organized by semester and subject, highlighting frequently repeated questions and high-weightage topics.",
@@ -54,7 +54,7 @@ const STUDY_RESOURCES_DATA = [
     id: "papers",
     title: "Model Papers",
     tag: "MOCK TESTING",
-    headline: "85+ Practice Sets",
+    headline: "Model Papers",
     subhead: "Mock Exams & Predictions",
     quote:
       "Full-length mock exam papers modeled on recent board question patterns with strict time allocations and marking schemes for self-assessment.",
