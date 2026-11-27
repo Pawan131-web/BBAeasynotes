@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#ffffff"/>
+  <text x="400" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Venn Architecture of Probability Addition Laws</text>
+  <text x="400" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">Mutually exclusive events vs. non-mutually exclusive joint event intersections</text>
+
+  <!-- Panel 1: Mutually Exclusive (Disjoint) Events -->
+  <g transform="translate(40, 80)">
+    <rect width="330" height="360" rx="8" fill="#F8FAFC" stroke="#0E9F6E" stroke-width="1.5"/>
+    <text x="165" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#065F46">Case 1: Mutually Exclusive Events</text>
+    <text x="165" y="46" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#047857">Events cannot occur simultaneously: P(A ∩ B) = 0</text>
+
+    <!-- Sample Space Box -->
+    <rect x="25" y="65" width="280" height="180" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+    <text x="40" y="85" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#64748B">Sample Space (S)</text>
+
+    <!-- Disjoint Circles -->
+    <!-- Circle A -->
+    <circle cx="105" cy="155" r="55" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+    <text x="105" y="150" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF">Event A</text>
+    <text x="105" y="170" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E3A8A">P(A)</text>
+
+    <!-- Circle B -->
+    <circle cx="225" cy="155" r="55" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+    <text x="225" y="150" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#B45309">Event B</text>
+    <text x="225" y="170" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#92400E">P(B)</text>
+
+    <!-- Formula Box -->
+    <rect x="25" y="265" width="280" height="70" rx="6" fill="#F0FDF4" stroke="#A7F3D0"/>
+    <text x="165" y="290" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#065F46">Special Addition Law:</text>
+    <text x="165" y="315" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#047857">P(A ∪ B) = P(A) + P(B)</text>
+  </g>
+
+  <!-- Panel 2: Non-Mutually Exclusive (Overlapping) Events -->
+  <g transform="translate(410, 80)">
+    <rect width="350" height="360" rx="8" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="1.5"/>
+    <text x="175" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF">Case 2: Non-Mutually Exclusive Events</text>
+    <text x="175" y="46" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E3A8A">Events can occur together: P(A ∩ B) ≠ 0</text>
+
+    <!-- Sample Space Box -->
+    <rect x="25" y="65" width="300" height="180" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+    <text x="40" y="85" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#64748B">Sample Space (S)</text>
+
+    <!-- Overlapping Circles -->
+    <!-- Circle A -->
+    <circle cx="130" cy="155" r="60" fill="#DBEAFE" fill-opacity="0.7" stroke="#1D4ED8" stroke-width="2"/>
+    <text x="95" y="155" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF">Event A</text>
+
+    <!-- Circle B -->
+    <circle cx="215" cy="155" r="60" fill="#FEF3C7" fill-opacity="0.7" stroke="#D9780A" stroke-width="2"/>
+    <text x="250" y="155" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#B45309">Event B</text>
+
+    <!-- Intersection Label -->
+    <text x="172" y="148" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="bold" fill="#DC2626">A ∩ B</text>
+    <text x="172" y="162" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="9" fill="#DC2626">(Overlap)</text>
+
+    <!-- Formula Box -->
+    <rect x="25" y="265" width="300" height="70" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="175" y="290" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF">General Addition Law:</text>
+    <text x="175" y="315" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#1E3A8A">P(A ∪ B) = P(A) + P(B) - P(A ∩ B)</text>
+  </g>
+</svg>

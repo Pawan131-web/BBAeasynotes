@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#FFFFFF"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F">The Organizational Control Process Cycle</text>
+  <rect x="50" y="80" width="310" height="75" rx="8" fill="#12264F"/>
+  <text x="205" y="112" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">Step 1: Establish Standards</text>
+  <text x="205" y="136" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Set targets (revenue, quality, output)</text>
+  <line x1="360" y1="117" x2="430" y2="117" stroke="#0E9F6E" stroke-width="3"/>
+  <polygon points="438,117 426,111 426,123" fill="#0E9F6E"/>
+  <rect x="440" y="80" width="310" height="75" rx="8" fill="#0E9F6E"/>
+  <text x="595" y="112" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">Step 2: Measure Performance</text>
+  <text x="595" y="136" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Capture actual operational data</text>
+  <line x1="595" y1="155" x2="595" y2="220" stroke="#0E9F6E" stroke-width="3"/>
+  <polygon points="595,228 589,216 601,216" fill="#0E9F6E"/>
+  <rect x="440" y="235" width="310" height="75" rx="8" fill="#12264F"/>
+  <text x="595" y="267" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">Step 3: Compare to Standards</text>
+  <text x="595" y="291" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Analyze variance (actual vs target)</text>
+  <line x1="440" y1="272" x2="370" y2="272" stroke="#0E9F6E" stroke-width="3"/>
+  <polygon points="362,272 374,266 374,278" fill="#0E9F6E"/>
+  <rect x="50" y="235" width="310" height="75" rx="8" fill="#D9780A"/>
+  <text x="205" y="267" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">Step 4: Take Corrective Action</text>
+  <text x="205" y="291" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Adjust operations or modify standards</text>
+  <path d="M 205 235 L 205 165" stroke="#D9780A" stroke-width="3" stroke-dasharray="6,4" fill="none"/>
+  <polygon points="205,157 199,169 211,169" fill="#D9780A"/>
+  <text x="235" y="195" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#D9780A">Feedback Loop</text>
+  <text x="400" y="380" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#12264F">Figure 8.1: Continuous cybernetic feedback loop governing organizational control</text>
+</svg>

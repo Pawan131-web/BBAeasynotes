@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Leaders versus Managers: Core Complementary Roles</text>
+  <text x="400" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">John Kotter's model contrasting Coping with Complexity versus Coping with Change</text>
+
+  <!-- Left Box: Management (Order &amp; Consistency) -->
+  <rect x="60" y="90" width="320" height="320" rx="8" fill="#EEF2F6" stroke="#12264F" stroke-width="2"/>
+  <rect x="60" y="90" width="320" height="45" rx="8" fill="#12264F"/>
+  <text x="220" y="120" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Managers: Coping with Complexity</text>
+
+  <text x="80" y="165" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">Planning &amp; Budgeting:</text>
+  <text x="80" y="185" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">Setting detailed operational targets, timetables, resource allocation.</text>
+
+  <text x="80" y="220" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">Organizing &amp; Staffing:</text>
+  <text x="80" y="240" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">Creating formal job structures, assigning personnel, monitoring hierarchy.</text>
+
+  <text x="80" y="275" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">Controlling &amp; Problem Solving:</text>
+  <text x="80" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">Comparing metrics against plans, identifying deviations, corrective action.</text>
+
+  <text x="80" y="335" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">Primary Outcome:</text>
+  <text x="80" y="355" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#065F46">Predictability, order, stability, and operational efficiency.</text>
+
+  <!-- Right Box: Leadership (Change &amp; Movement) -->
+  <rect x="420" y="90" width="320" height="320" rx="8" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="2"/>
+  <rect x="420" y="90" width="320" height="45" rx="8" fill="#0E9F6E"/>
+  <text x="580" y="120" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Leaders: Coping with Change</text>
+
+  <text x="440" y="165" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#065F46">Setting Direction &amp; Vision:</text>
+  <text x="440" y="185" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">Developing futuristic vision and transformative competitive strategies.</text>
+
+  <text x="440" y="220" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#065F46">Aligning People:</text>
+  <text x="440" y="240" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">Communicating vision to build shared coalitions and team commitment.</text>
+
+  <text x="440" y="275" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#065F46">Motivating &amp; Inspiring:</text>
+  <text x="440" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">Appealing to human needs and values to overcome barriers to change.</text>
+
+  <text x="440" y="335" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#065F46">Primary Outcome:</text>
+  <text x="440" y="355" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#12264F">Transformative innovation, adaptability, and strategic growth.</text>
+</svg>

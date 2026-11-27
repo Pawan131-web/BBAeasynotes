@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#ffffff"/>
+  <text x="400" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">The Central Limit Theorem (CLT) Architecture</text>
+  <text x="400" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">Non-normal population of X transforms into a normal sampling distribution of X̄ as n ≥ 30</text>
+
+  <!-- Top Panel: Original Population Distribution (Skewed) -->
+  <g transform="translate(60, 75)">
+    <rect width="680" height="155" rx="6" fill="#F8FAFC" stroke="#D9780A" stroke-width="1.5"/>
+    <text x="340" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#B45309">Original Population Distribution of Individual Values (X)</text>
+    <text x="340" y="42" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#78350F">Arbitrary distribution shape (e.g. heavily right-skewed corporate wealth or claims)</text>
+
+    <!-- Skewed Curve -->
+    <line x1="80" y1="130" x2="600" y2="130" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M 120 130 Q 180 40 240 60 T 360 110 T 540 130" fill="none" stroke="#D9780A" stroke-width="2.5"/>
+    <!-- Mean Line -->
+    <line x1="260" y1="65" x2="260" y2="130" stroke="#12264F" stroke-width="2" stroke-dasharray="3,3"/>
+    <text x="260" y="145" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#12264F">Population Mean (μ)</text>
+    <text x="450" y="85" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#92400E">Wide Dispersion: Standard Deviation (σ)</text>
+  </g>
+
+  <!-- Downward Arrow showing CLT Sampling Process -->
+  <g transform="translate(400, 240)">
+    <line x1="0" y1="0" x2="0" y2="28" stroke="#1D4ED8" stroke-width="3"/>
+    <polygon points="-6,26 6,26 0,36" fill="#1D4ED8"/>
+    <text x="15" y="18" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#1D4ED8">Draw Random Samples of Size n ≥ 30</text>
+  </g>
+
+  <!-- Bottom Panel: Sampling Distribution of Sample Means (X̄) -->
+  <g transform="translate(60, 285)">
+    <rect width="680" height="175" rx="6" fill="#F8FAFC" stroke="#0E9F6E" stroke-width="1.5"/>
+    <text x="340" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#065F46">Sampling Distribution of Sample Means (X̄)</text>
+    <text x="340" y="42" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#047857">Guaranteed normal bell shape regardless of the original population's shape!</text>
+
+    <!-- Normal Bell Curve (Narrower dispersion) -->
+    <line x1="80" y1="145" x2="600" y2="145" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M 160 145 Q 260 142 300 110 Q 340 50 340 50 Q 340 50 380 110 Q 420 142 520 145" fill="none" stroke="#0E9F6E" stroke-width="3"/>
+
+    <!-- Center Line: μ_xbar = μ -->
+    <line x1="340" y1="50" x2="340" y2="145" stroke="#065F46" stroke-width="2.5"/>
+    <circle cx="340" cy="50" r="4" fill="#065F46"/>
+    <text x="340" y="160" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#065F46">μ_x̄ = μ (Mean of Means)</text>
+
+    <!-- Standard Error Callout -->
+    <rect x="440" y="65" width="220" height="60" rx="4" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="550" y="86" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#065F46">Standard Error of Mean:</text>
+    <text x="550" y="108" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#047857">σ_x̄ = σ / √n</text>
+  </g>
+</svg>

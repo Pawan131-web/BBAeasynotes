@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The Integrated Marketing Communications (IMC) Mix</text>
+  
+  <circle cx="400" cy="190" r="55" fill="#12264F"/>
+  <text x="400" y="185" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold" font-family="sans-serif">Target</text>
+  <text x="400" y="205" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold" font-family="sans-serif">Consumer</text>
+
+  <rect x="60" y="70" width="150" height="70" rx="6" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="135" y="100" text-anchor="middle" fill="#0E9F6E" font-size="14" font-weight="bold" font-family="sans-serif">1. Advertising</text>
+  <text x="135" y="123" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">Mass broadcast reach</text>
+
+  <rect x="590" y="70" width="150" height="70" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="665" y="100" text-anchor="middle" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">2. Sales Promo</text>
+  <text x="665" y="123" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">Short-term purchase incentives</text>
+
+  <rect x="60" y="240" width="150" height="70" rx="6" fill="#F4F8FA" stroke="#D9780A" stroke-width="2"/>
+  <text x="135" y="270" text-anchor="middle" fill="#D9780A" font-size="14" font-weight="bold" font-family="sans-serif">3. Public Relations</text>
+  <text x="135" y="293" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">High credibility &amp; publicity</text>
+
+  <rect x="590" y="240" width="150" height="70" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="665" y="270" text-anchor="middle" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">4. Personal Selling</text>
+  <text x="665" y="293" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">Direct, persuasive relationship</text>
+
+  <rect x="310" y="275" width="180" height="55" rx="6" fill="#0E9F6E"/>
+  <text x="400" y="300" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold" font-family="sans-serif">5. Direct &amp; Digital Marketing</text>
+  <text x="400" y="318" text-anchor="middle" fill="#ffffff" font-size="11" font-family="sans-serif">Interactive social &amp; mobile targeting</text>
+
+  <line x1="210" y1="125" x2="350" y2="165" stroke="#12264F" stroke-width="1.5"/>
+  <line x1="590" y1="125" x2="450" y2="165" stroke="#12264F" stroke-width="1.5"/>
+  <line x1="210" y1="255" x2="350" y2="215" stroke="#12264F" stroke-width="1.5"/>
+  <line x1="590" y1="255" x2="450" y2="215" stroke="#12264F" stroke-width="1.5"/>
+</svg>

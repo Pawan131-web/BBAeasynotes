@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">The Historical Emergence of Sociology</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Three Revolutionary Catalysts Transforming Modern Social Order</text>
+  
+  <g transform="translate(60, 120)">
+    <rect x="0" y="0" width="200" height="260" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect x="0" y="0" width="200" height="45" rx="8" fill="#12264F"/>
+    <text x="100" y="28" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Industrial Revolution</text>
+    <text x="15" y="75" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Agrarian to Factory</text>
+    <text x="15" y="105" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Rapid Urbanization</text>
+    <text x="15" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Labor Exploitation</text>
+    <text x="15" y="165" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Breakdown of Guilds</text>
+    <text x="15" y="210" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#D9780A">Economic Turmoil</text>
+  </g>
+  <g transform="translate(290, 120)">
+    <rect x="0" y="0" width="200" height="260" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect x="0" y="0" width="200" height="45" rx="8" fill="#0E9F6E"/>
+    <text x="100" y="28" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Political Revolutions</text>
+    <text x="15" y="75" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• French Revolution (1789)</text>
+    <text x="15" y="105" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Collapse of Feudalism</text>
+    <text x="15" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Liberty and Equality</text>
+    <text x="15" y="165" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Demand for Order</text>
+    <text x="15" y="210" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#0E9F6E">Social Transformation</text>
+  </g>
+  <g transform="translate(520, 120)">
+    <rect x="0" y="0" width="200" height="260" rx="8" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <rect x="0" y="0" width="200" height="45" rx="8" fill="#D9780A"/>
+    <text x="100" y="28" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Rise of Science</text>
+    <text x="15" y="75" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Enlightenment Rationality</text>
+    <text x="15" y="105" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Empirical Observation</text>
+    <text x="15" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Positivist Philosophy</text>
+    <text x="15" y="165" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Auguste Comte's Vision</text>
+    <text x="15" y="210" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#12264F">Intellectual Awakening</text>
+  </g>
+  <path d="M 260 250 L 290 250" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 490 250 L 520 250" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="220" y="410" width="360" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="435" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Synthesis: Emergence of Sociology (Comte, 1838)</text>
+
+</svg>

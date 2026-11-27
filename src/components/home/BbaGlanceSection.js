@@ -2,7 +2,15 @@ import Image from "next/image";
 import Link from "next/link";
 import { BBA_AT_A_GLANCE } from "@/data/homeData";
 
-export default function BbaGlanceSection() {
+export default function BbaGlanceSection({ content }) {
+  const heading = content?.heading || "BBA at a glance";
+  const description =
+    content?.description ||
+    "A dynamic program that builds business knowledge, leadership skills and prepares you for a successful career in the corporate world.";
+  const imageSrc = content?.image || "/bba-3d-asset.png";
+  const items =
+    Array.isArray(content?.items) && content.items.length > 0 ? content.items : BBA_AT_A_GLANCE;
+
   const renderIcon = (type) => {
     switch (type) {
       case "calendar":
@@ -93,36 +101,42 @@ export default function BbaGlanceSection() {
             <div className="lg:col-span-4 flex flex-col justify-center py-2 sm:py-4">
               {/* Main Heading with Yellow Sparkles & Brush Underline */}
               <h2 className="text-3xl sm:text-4xl lg:text-[42px] xl:text-[46px] font-black text-[#0B1A3B] tracking-tight leading-[1.18]">
-                BBA at a{" "}
-                <span className="relative inline-block text-[#1963E8]">
-                  glance
-                  {/* 3 Accent Sparkles/Rays above glance */}
-                  <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 flex items-center gap-1 pointer-events-none select-none">
-                    <span className="w-1 h-2.5 bg-[#F5B82E] rounded-full rotate-[-25deg] inline-block" />
-                    <span className="w-1.5 h-3.5 bg-[#F5B82E] rounded-full inline-block" />
-                    <span className="w-1 h-2.5 bg-[#F5B82E] rounded-full rotate-[25deg] inline-block" />
-                  </span>
-                  {/* Yellow brush underline curve */}
-                  <svg
-                    className="absolute -bottom-2 left-0 w-full h-3 text-[#F5B82E] pointer-events-none"
-                    viewBox="0 0 120 12"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                    preserveAspectRatio="none"
-                  >
-                    <path
-                      d="M3 8.5C35 3.5 85 4 117 8.5"
-                      stroke="currentColor"
-                      strokeWidth="4"
-                      strokeLinecap="round"
-                    />
-                  </svg>
-                </span>
+                {heading.includes(" ") ? (
+                  <>
+                    {heading.substring(0, heading.lastIndexOf(" "))}{" "}
+                    <span className="relative inline-block text-[#1963E8]">
+                      {heading.substring(heading.lastIndexOf(" ") + 1)}
+                      {/* 3 Accent Sparkles/Rays above glance */}
+                      <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 flex items-center gap-1 pointer-events-none select-none">
+                        <span className="w-1 h-2.5 bg-[#F5B82E] rounded-full rotate-[-25deg] inline-block" />
+                        <span className="w-1.5 h-3.5 bg-[#F5B82E] rounded-full inline-block" />
+                        <span className="w-1 h-2.5 bg-[#F5B82E] rounded-full rotate-[25deg] inline-block" />
+                      </span>
+                      {/* Yellow brush underline curve */}
+                      <svg
+                        className="absolute -bottom-2 left-0 w-full h-3 text-[#F5B82E] pointer-events-none"
+                        viewBox="0 0 120 12"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                        preserveAspectRatio="none"
+                      >
+                        <path
+                          d="M3 8.5C35 3.5 85 4 117 8.5"
+                          stroke="currentColor"
+                          strokeWidth="4"
+                          strokeLinecap="round"
+                        />
+                      </svg>
+                    </span>
+                  </>
+                ) : (
+                  heading
+                )}
               </h2>
 
               {/* Subtitle Description */}
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal mt-5 max-w-sm">
-                A dynamic program that builds business knowledge, leadership skills and prepares you for a successful career in the corporate world.
+                {description}
               </p>
             </div>
 
@@ -130,9 +144,10 @@ export default function BbaGlanceSection() {
             <div className="lg:col-span-4 flex items-center justify-center relative my-4 lg:my-0">
               <div className="relative w-full max-w-[340px] sm:max-w-[380px] aspect-[979/837] hover:scale-105 transition-transform duration-500 ease-out">
                 <Image
-                  src="/bba-3d-asset.png"
+                  src={imageSrc}
                   alt="BBA Books, Graduation Cap & Academic Growth"
                   fill
+                  sizes="(max-width: 640px) 340px, 380px"
                   className="object-contain drop-shadow-lg select-none"
                   priority
                 />
@@ -142,8 +157,8 @@ export default function BbaGlanceSection() {
             {/* ==================== RIGHT COLUMN: FLOATING WHITE INFO CARD ==================== */}
             <div className="lg:col-span-4">
               <div className="relative z-10 bg-white rounded-3xl sm:rounded-[32px] p-5 sm:p-6 lg:p-7 shadow-xl shadow-blue-900/5 border border-slate-100">
-                {BBA_AT_A_GLANCE.map((item, index) => {
-                  const isLast = index === BBA_AT_A_GLANCE.length - 1;
+                {items.map((item, index) => {
+                  const isLast = index === items.length - 1;
                   return (
                     <div
                       key={item.key}
@@ -175,7 +190,7 @@ export default function BbaGlanceSection() {
                         )}
 
                         {item.description && (
-                          <p className="text-[11px] text-slate-400 mt-0.5 leading-tight">
+                          <p className="text-[11px] text-slate-600 mt-0.5 leading-tight">
                             {item.description}
                           </p>
                         )}

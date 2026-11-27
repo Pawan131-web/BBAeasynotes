@@ -1,0 +1,303 @@
+/* ========================================================================= */
+/* BBA EASY NOTES — FX ANIMATION KIT                                         */
+/* Strictly transform & opacity only. Zero layout shift. Zero off-screen runs */
+/* ========================================================================= */
+
+/* ------------------------------------------------------------------------- */
+/* 1. KEYFRAMES                                                              */
+/* ------------------------------------------------------------------------- */
+
+@keyframes fxDrawStroke {
+  0% {
+    stroke-dashoffset: 1;
+    fill-opacity: 0;
+  }
+  75% {
+    stroke-dashoffset: 0;
+    fill-opacity: 0;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    fill-opacity: 1;
+  }
+}
+
+@keyframes fxFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fxPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.82);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fxBob {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes fxBlink {
+  0%, 92%, 100% {
+    transform: scaleY(1);
+  }
+  95% {
+    transform: scaleY(0.1);
+  }
+}
+
+@keyframes fxWave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(18deg);
+  }
+  50% {
+    transform: rotate(-10deg);
+  }
+  75% {
+    transform: rotate(14deg);
+  }
+}
+
+@keyframes fxSwing {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(12deg);
+  }
+  75% {
+    transform: rotate(-12deg);
+  }
+}
+
+@keyframes fxBurst {
+  0% {
+    opacity: 1;
+    transform: scale(0) translate(0, 0);
+  }
+  60% {
+    opacity: 0.95;
+    transform: scale(1.15) translate(var(--burst-x, 0), var(--burst-y, 0));
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.4) translate(calc(var(--burst-x, 0) * 1.3), calc(var(--burst-y, 0) * 1.3));
+  }
+}
+
+@keyframes fxShimmer {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  40% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+@keyframes fxHeartbeat {
+  0%, 80%, 100% {
+    transform: scale(1);
+  }
+  86% {
+    transform: scale(1.18);
+  }
+  92% {
+    transform: scale(1.04);
+  }
+  96% {
+    transform: scale(1.14);
+  }
+}
+
+@keyframes fxDropdownEnter {
+  0% {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes fxItemStagger {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fxStripeMove {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 28px 0;
+  }
+}
+
+/* ------------------------------------------------------------------------- */
+/* 2. UTILITY CLASSES                                                        */
+/* ------------------------------------------------------------------------- */
+
+.fx-fade-up {
+  animation: fxFadeUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+}
+
+.fx-pop {
+  animation: fxPop 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  will-change: transform, opacity;
+}
+
+.fx-bob {
+  animation: fxBob 3s ease-in-out infinite;
+  will-change: transform;
+}
+
+.fx-blink {
+  animation: fxBlink 4s ease-in-out infinite;
+  transform-origin: center;
+  will-change: transform;
+}
+
+.fx-wave {
+  animation: fxWave 2s ease-in-out infinite;
+  transform-origin: 85% 65%;
+  will-change: transform;
+}
+
+.fx-swing {
+  animation: fxSwing 2.5s ease-in-out infinite;
+  transform-origin: top center;
+  will-change: transform;
+}
+
+.fx-burst {
+  animation: fxBurst 0.65s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+  will-change: transform, opacity;
+}
+
+.fx-shimmer {
+  animation: fxShimmer 2.2s infinite;
+  will-change: transform, opacity;
+}
+
+.fx-heartbeat {
+  animation: fxHeartbeat 3.2s ease-in-out infinite;
+  transform-origin: center;
+  will-change: transform;
+}
+
+.fx-dropdown-enter {
+  animation: fxDropdownEnter 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transform-origin: top left;
+  will-change: transform, opacity;
+}
+
+.fx-item-stagger {
+  animation: fxItemStagger 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+}
+
+.fx-stripe-animated {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(245, 184, 46, 0.22),
+    rgba(245, 184, 46, 0.22) 7px,
+    transparent 7px,
+    transparent 14px
+  );
+  background-size: 28px 28px;
+  animation: fxStripeMove 2s linear infinite;
+}
+
+/* ------------------------------------------------------------------------- */
+/* 3. PAUSE ON TAB HIDDEN (Lifecycle optimization)                           */
+/* ------------------------------------------------------------------------- */
+
+.fx-tab-hidden [class*="fx-"],
+.fx-paused [class*="fx-"] {
+  animation-play-state: paused !important;
+}
+
+/* ------------------------------------------------------------------------- */
+/* 4. PREFERS-REDUCED-MOTION & SIMULATED REDUCED MOTION                      */
+/* Under reduced motion: Renders immediately in FINAL state with 0 animation */
+/* ------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="fx-"],
+  .fx-fade-up,
+  .fx-pop,
+  .fx-bob,
+  .fx-blink,
+  .fx-wave,
+  .fx-swing,
+  .fx-burst,
+  .fx-shimmer,
+  .fx-heartbeat,
+  .fx-dropdown-enter,
+  .fx-item-stagger,
+  .fx-stripe-animated {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    stroke-dashoffset: 0 !important;
+    fill-opacity: 1 !important;
+  }
+}
+
+[data-reduced-motion="true"] [class*="fx-"],
+[data-reduced-motion="true"] .fx-fade-up,
+[data-reduced-motion="true"] .fx-pop,
+[data-reduced-motion="true"] .fx-bob,
+[data-reduced-motion="true"] .fx-blink,
+[data-reduced-motion="true"] .fx-wave,
+[data-reduced-motion="true"] .fx-swing,
+[data-reduced-motion="true"] .fx-burst,
+[data-reduced-motion="true"] .fx-shimmer,
+[data-reduced-motion="true"] .fx-heartbeat,
+[data-reduced-motion="true"] .fx-dropdown-enter,
+[data-reduced-motion="true"] .fx-item-stagger,
+[data-reduced-motion="true"] .fx-stripe-animated {
+  animation: none !important;
+  transition: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+  stroke-dashoffset: 0 !important;
+  fill-opacity: 1 !important;
+}

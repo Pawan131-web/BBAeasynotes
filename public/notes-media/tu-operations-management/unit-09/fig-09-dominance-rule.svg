@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Principles of Dominance for Game Matrix Reduction</text>
+
+  <g transform="translate(80, 90)">
+    <!-- Row Dominance Rule -->
+    <rect x="0" y="0" width="300" height="260" rx="10" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="150" y="35" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Row Dominance (Player A)</text>
+    <line x1="20" y1="50" x2="280" y2="50" stroke="#12264F" stroke-width="1"/>
+    <text x="20" y="85" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Player A seeks to maximize payoffs</text>
+    <text x="20" y="120" font-family="Arial, sans-serif" font-size="14" fill="#333333">• If every element in Row i ≥ Row k:</text>
+    <text x="35" y="150" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">Row i dominates Row k</text>
+    <text x="20" y="190" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#DC2626">• Action: Delete inferior Row k</text>
+    <text x="20" y="225" font-family="Arial, sans-serif" font-size="13" fill="#555555">Player A will never choose the smaller payoff</text>
+
+    <!-- Column Dominance Rule -->
+    <rect x="340" y="0" width="300" height="260" rx="10" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="490" y="35" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Column Dominance (Player B)</text>
+    <line x1="360" y1="50" x2="620" y2="50" stroke="#0E9F6E" stroke-width="1"/>
+    <text x="360" y="85" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Player B seeks to minimize losses</text>
+    <text x="360" y="120" font-family="Arial, sans-serif" font-size="14" fill="#333333">• If every element in Col j ≤ Col m:</text>
+    <text x="375" y="150" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">Col j dominates Col m</text>
+    <text x="360" y="190" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#DC2626">• Action: Delete superior loss Col m</text>
+    <text x="360" y="225" font-family="Arial, sans-serif" font-size="13" fill="#555555">Player B will never choose the larger loss</text>
+  </g>
+
+  <text x="400" y="390" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Matrix is systematically reduced to a 2x2 game solvable via algebraic oddments</text>
+</svg>

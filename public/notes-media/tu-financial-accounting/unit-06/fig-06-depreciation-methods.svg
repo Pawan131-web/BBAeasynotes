@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="100%" height="100%">
+  <rect width="800" height="480" fill="#FFFFFF"/>
+  <rect x="40" y="25" width="720" height="60" rx="8" fill="#12264F"/>
+  <text x="400" y="55" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle">Depreciation Methods &amp; Cost Allocation</text>
+  <text x="400" y="75" fill="#E5E7EB" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">Matching Asset Consumption Against Operating Revenue</text>
+  
+  <rect x="70" y="130" width="300" height="130" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="220" y="165" fill="#12264F" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle">Straight-Line (SLM)</text>
+  <text x="220" y="195" fill="#374151" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">Equal Annual Depreciation</text>
+  <text x="220" y="225" fill="#0E9F6E" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Core Foundation</text>
+
+  <rect x="430" y="130" width="300" height="130" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="580" y="165" fill="#12264F" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle">Diminishing Balance (DBM)</text>
+  <text x="580" y="195" fill="#374151" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">Accelerated Early Expense</text>
+  <text x="580" y="225" fill="#D9780A" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Operational Stage</text>
+
+  <line x1="370" y1="195" x2="430" y2="195" stroke="#12264F" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="70" y="310" width="200" height="130" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="170" y="350" fill="#12264F" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle">Carrying Amount</text>
+  <text x="170" y="385" fill="#374151" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">Historical Cost - Accumulated Dep</text>
+
+  <rect x="300" y="310" width="200" height="130" rx="8" fill="#F9FAFB" stroke="#4B5563" stroke-width="2"/>
+  <text x="400" y="350" fill="#12264F" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle">Disposal Proceeds</text>
+  <text x="400" y="385" fill="#374151" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">Net Selling Price Comparison</text>
+
+  
+  <rect x="530" y="310" width="200" height="130" rx="8" fill="#FDF2F8" stroke="#DB2777" stroke-width="2"/>
+  <text x="630" y="350" fill="#12264F" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle">NAS 16 Compliance</text>
+  <text x="630" y="385" fill="#374151" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">Systematic Useful Life Review</text>
+
+
+  <line x1="580" y1="260" x2="580" y2="290" stroke="#12264F" stroke-width="3"/>
+  <line x1="580" y1="290" x2="170" y2="290" stroke="#12264F" stroke-width="3"/>
+  <line x1="170" y1="290" x2="170" y2="310" stroke="#12264F" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#12264F"/>
+    </marker>
+  </defs>
+</svg>

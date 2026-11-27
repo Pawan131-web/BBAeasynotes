@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The Spectrum: Law vs Ethics in Human Resource Management</text>
+  
+  <rect x="60" y="80" width="310" height="230" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="215" y="115" text-anchor="middle" fill="#12264F" font-size="16" font-weight="bold" font-family="sans-serif">Legal Requirements (The Floor)</text>
+  <rect x="80" y="135" width="270" height="50" rx="6" fill="#12264F"/>
+  <text x="215" y="160" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold" font-family="sans-serif">Statutory Minimum Compliance</text>
+  <text x="215" y="177" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">Labor Act 2074 &amp; Minimum Wage</text>
+  <text x="215" y="215" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Enforced by courts &amp; labor offices</text>
+  <text x="215" y="240" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Punishes illegal non-compliance</text>
+  <text x="215" y="265" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Formal, written statutes</text>
+  <text x="215" y="290" text-anchor="middle" fill="#D9780A" font-size="13" font-weight="bold" font-family="sans-serif">"What we MUST do"</text>
+
+  <rect x="430" y="80" width="310" height="230" rx="8" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="585" y="115" text-anchor="middle" fill="#0E9F6E" font-size="16" font-weight="bold" font-family="sans-serif">Ethical Standards (The Ceiling)</text>
+  <rect x="450" y="135" width="270" height="50" rx="6" fill="#0E9F6E"/>
+  <text x="585" y="160" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold" font-family="sans-serif">Moral Excellence &amp; Dignity</text>
+  <text x="585" y="177" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">Fairness, respect &amp; corporate integrity</text>
+  <text x="585" y="215" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Enforced by conscience &amp; culture</text>
+  <text x="585" y="240" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Inspires trust &amp; loyalty</text>
+  <text x="585" y="265" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Unwritten moral obligations</text>
+  <text x="585" y="290" text-anchor="middle" fill="#0E9F6E" font-size="13" font-weight="bold" font-family="sans-serif">"What we SHOULD do"</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#12264F" text-anchor="middle">Three-Tier Federal Governance Structure of Nepal</text>
+  
+  <!-- Tier 1: Federal -->
+  <rect x="100" y="90" width="600" height="90" rx="8" fill="#E1EFFE" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="118" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#12264F" text-anchor="middle">Tier 1: Federal Government (Central)</text>
+  <text x="400" y="142" font-family="system-ui, sans-serif" font-size="13" fill="#1E429F" text-anchor="middle">National defense, foreign relations, central banking, national highways, major hydro</text>
+  <text x="400" y="163" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Schedule 5 Exclusive Powers • Federal Parliament (Bicameral)</text>
+  
+  <!-- Tier 2: Provincial -->
+  <rect x="100" y="205" width="600" height="90" rx="8" fill="#FEF08A" stroke="#D9780A" stroke-width="2"/>
+  <text x="400" y="233" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#D9780A" text-anchor="middle">Tier 2: 7 Provincial Governments</text>
+  <text x="400" y="257" font-family="system-ui, sans-serif" font-size="13" fill="#92400E" text-anchor="middle">Koshi, Madhesh, Bagmati, Gandaki, Lumbini, Karnali, Sudurpashchim</text>
+  <text x="400" y="278" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Schedule 6 Exclusive Powers • Provincial Assembly (Unicameral)</text>
+  
+  <!-- Tier 3: Local -->
+  <rect x="100" y="320" width="600" height="90" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="348" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0E9F6E" text-anchor="middle">Tier 3: 753 Local Governments</text>
+  <text x="400" y="372" font-family="system-ui, sans-serif" font-size="13" fill="#03543F" text-anchor="middle">6 Metropolises, 11 Sub-Metropolises, 276 Municipalities, 460 Rural Municipalities</text>
+  <text x="400" y="393" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Schedule 8 Exclusive Powers • Basic health, primary education, local sanitation</text>
+  
+  <text x="400" y="445" font-family="system-ui, sans-serif" font-size="13" fill="#6B7280" text-anchor="middle">Principles of Co-existence, Co-operation, and Co-ordination (Article 232)</text>
+</svg>

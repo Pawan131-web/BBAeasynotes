@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Organizational Information Systems Pyramid</text>
+
+  <!-- Top: Executive Support Systems -->
+  <polygon points="400,80 280,160 520,160" fill="#12264F"/>
+  <text x="400" y="125" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Executive Level (EIS)</text>
+  <text x="400" y="145" font-family="Arial, sans-serif" font-size="11" fill="#CBD5E1" text-anchor="middle">Strategic Multi-Year Vision</text>
+
+  <!-- Middle: Management Information Systems / DSS -->
+  <polygon points="275,165 190,265 610,265 525,165" fill="#0E9F6E"/>
+  <text x="400" y="205" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Tactical Management (MIS / DSS)</text>
+  <text x="400" y="230" font-family="Arial, sans-serif" font-size="12" fill="#E2E8F0" text-anchor="middle">Budgets, Sales Tracking, Resource Allocation, Exception Reports</text>
+
+  <!-- Bottom: Transaction Processing Systems -->
+  <polygon points="185,270 80,380 720,380 615,270" fill="#D9780A"/>
+  <text x="400" y="315" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Operational Floor (Transaction Processing Systems - TPS)</text>
+  <text x="400" y="340" font-family="Arial, sans-serif" font-size="13" fill="#FEF3C7" text-anchor="middle">Point of Sale (POS) • Daily Banking Deposits • Payroll • Inventory Barcode Scans</text>
+
+  <!-- Flattening Effect Arrow -->
+  <text x="400" y="420" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">IT Impact: Flattens organizational hierarchies by empowering front-line workers with real-time data</text>
+</svg>

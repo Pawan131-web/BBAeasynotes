@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#ffffff" />
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+  <text x="400" y="55" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">Taxonomy of Academic and Professional Forums</text>
+  <text x="400" y="80" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#64748b">Distinguishing Seminars, Webinars, Workshops, Symposia, Conferences, and Trainings</text>
+  <g>
+    <rect x="50" y="110" width="210" height="150" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" />
+    <text x="155.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Seminar &amp; Webinar</text>
+    <text x="62" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Seminar: Guided scholarly paper presentation &amp; debate</text>
+    <text x="62" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Webinar: Virtual web-based seminar with screen share</text>
+    <text x="62" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Led by academic experts or student presenters</text>
+    <text x="62" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Focus on intellectual depth &amp; research critique</text>
+  </g>
+  <g>
+    <rect x="295" y="110" width="210" height="150" rx="8" fill="#f0fdf4" stroke="#22c55e" stroke-width="1.5" />
+    <text x="400.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Workshop &amp; Training</text>
+    <text x="307" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Workshop: Hands-on practical skill acquisition (data tools)</text>
+    <text x="307" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Training: Structured instructional capability building</text>
+    <text x="307" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Output: Direct operational competence</text>
+    <text x="307" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Intensive participant exercises &amp; mentorship</text>
+  </g>
+  <g>
+    <rect x="540" y="110" width="210" height="150" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5" />
+    <text x="645.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Symposium &amp; Conference</text>
+    <text x="552" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Symposium: Panel of experts discussing a single topic</text>
+    <text x="552" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Conference: Multi-day gathering with concurrent tracks</text>
+    <text x="552" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Call for Papers, peer review, and keynote addresses</text>
+    <text x="552" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Broad professional and academic networking</text>
+  </g>
+  <g>
+    <rect x="150" y="300" width="500" height="140" rx="8" fill="#faf5ff" stroke="#a855f7" stroke-width="1.5" />
+    <text x="400.0" y="324" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Core Purpose of Academic Seminar for BBA</text>
+    <text x="162" y="346" font-family="sans-serif" font-size="11" fill="#334155">• Develops analytical research, paper writing, and data synthesis capabilities.</text>
+    <text x="162" y="364" font-family="sans-serif" font-size="11" fill="#334155">• Trains students in rigorous literature searching, critical reading, and peer defense.</text>
+    <text x="162" y="382" font-family="sans-serif" font-size="11" fill="#334155">• Cultivates professional executive oral presentation skills.</text>
+  </g>
+</svg>

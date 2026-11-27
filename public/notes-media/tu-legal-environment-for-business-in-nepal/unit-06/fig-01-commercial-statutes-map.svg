@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="36" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Key Commercial Statutes of Nepal</text>
+  <text x="400" y="58" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Regulatory Frameworks Governing Modern Business Operations</text>
+
+  <!-- Consumer Protection -->
+  <rect x="50" y="90" width="160" height="260" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <rect x="50" y="90" width="160" height="40" rx="8" fill="#12264F"/>
+  <text x="130" y="115" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Consumer Protection</text>
+  <text x="130" y="155" font-family="sans-serif" font-size="12" font-weight="bold" fill="#12264F" text-anchor="middle">Act 2075</text>
+  <text x="130" y="185" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Consumer rights to</text>
+  <text x="130" y="205" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">  quality, safety,</text>
+  <text x="130" y="225" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">  and information</text>
+  <text x="130" y="255" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Bans adulteration</text>
+  <text x="130" y="275" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">  &amp; misleading ads</text>
+  <text x="130" y="315" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Consumer Court</text>
+
+  <!-- Negotiable Instruments -->
+  <rect x="230" y="90" width="160" height="260" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <rect x="230" y="90" width="160" height="40" rx="8" fill="#0E9F6E"/>
+  <text x="310" y="115" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Negotiable Inst.</text>
+  <text x="310" y="155" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Act 2034</text>
+  <text x="310" y="185" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Promissory notes</text>
+  <text x="310" y="205" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Bills of exchange</text>
+  <text x="310" y="225" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Bank cheques</text>
+  <text x="310" y="255" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Cheque bounce</text>
+  <text x="310" y="275" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">  remedies &amp; penalty</text>
+  <text x="310" y="315" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Banking Offence Act</text>
+
+  <!-- Labour Laws -->
+  <rect x="410" y="90" width="160" height="260" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <rect x="410" y="90" width="160" height="40" rx="8" fill="#D9780A"/>
+  <text x="490" y="115" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Labour Law</text>
+  <text x="490" y="155" font-family="sans-serif" font-size="12" font-weight="bold" fill="#D9780A" text-anchor="middle">Labour Act 2074</text>
+  <text x="490" y="185" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Hiring contracts</text>
+  <text x="490" y="205" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Minimum wages</text>
+  <text x="490" y="225" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Social Security (SSF)</text>
+  <text x="490" y="255" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Workplace safety</text>
+  <text x="490" y="275" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Collective bargaining</text>
+  <text x="490" y="315" font-family="sans-serif" font-size="11" font-weight="bold" fill="#D9780A" text-anchor="middle">Labour Court</text>
+
+  <!-- Foreign Investment -->
+  <rect x="590" y="90" width="160" height="260" rx="8" fill="#FDF2F8" stroke="#DB2777" stroke-width="2"/>
+  <rect x="590" y="90" width="160" height="40" rx="8" fill="#DB2777"/>
+  <text x="670" y="115" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Foreign Investment</text>
+  <text x="670" y="155" font-family="sans-serif" font-size="12" font-weight="bold" fill="#DB2777" text-anchor="middle">FITTA 2075</text>
+  <text x="670" y="185" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• FDI entry thresholds</text>
+  <text x="670" y="205" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• One-stop service</text>
+  <text x="670" y="225" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Repatriation of profit</text>
+  <text x="670" y="255" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Negative list sectors</text>
+  <text x="670" y="275" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Technology transfer</text>
+  <text x="670" y="315" font-family="sans-serif" font-size="11" font-weight="bold" fill="#DB2777" text-anchor="middle">DOI &amp; IBN Approval</text>
+</svg>

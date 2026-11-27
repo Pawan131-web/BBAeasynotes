@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#ffffff" />
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+  <text x="400" y="55" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">Microeconomics vs Macroeconomics Scope</text>
+  <text x="400" y="80" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#64748b">Individual markets versus aggregate economy-wide performance</text>
+  <g>
+    <rect x="50" y="110" width="210" height="150" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+    <text x="155.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Microeconomics</text>
+    <text x="62" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Individual consumers &amp; business firms</text>
+    <text x="62" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Price determination in specific markets</text>
+    <text x="62" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Partial equilibrium analysis</text>
+    <text x="62" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Tools: Demand &amp; Supply curves</text>
+  </g>
+  <g>
+    <rect x="295" y="110" width="210" height="150" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+    <text x="400.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Macroeconomics</text>
+    <text x="307" y="156" font-family="sans-serif" font-size="11" fill="#334155">• National economy as an integrated whole</text>
+    <text x="307" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Total output, inflation, and unemployment</text>
+    <text x="307" y="192" font-family="sans-serif" font-size="11" fill="#334155">• General equilibrium analysis</text>
+    <text x="307" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Tools: Aggregate Demand (AD) &amp; AS</text>
+  </g>
+  <g>
+    <rect x="540" y="110" width="210" height="150" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5" />
+    <text x="645.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Core Macro Indicators</text>
+    <text x="552" y="156" font-family="sans-serif" font-size="11" fill="#334155">• GDP Growth Rate: Real output expansion</text>
+    <text x="552" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Inflation Rate (CPI): Price level changes</text>
+    <text x="552" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Unemployment Rate: Labor underutilization</text>
+    <text x="552" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Balance of Payments (BOP) &amp; FX Reserves</text>
+  </g>
+  <g>
+    <rect x="150" y="300" width="500" height="140" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5" />
+    <text x="400.0" y="324" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Role in Business Decision-Making</text>
+    <text x="162" y="346" font-family="sans-serif" font-size="11" fill="#334155">• Guides strategic expansion, capital budgeting, and demand forecasting.</text>
+    <text x="162" y="364" font-family="sans-serif" font-size="11" fill="#334155">• Signals interest rate changes, exchange rate shifts, and consumer purchasing power.</text>
+    <text x="162" y="382" font-family="sans-serif" font-size="11" fill="#334155">• Helps businesses mitigate macroeconomic cyclical downturns.</text>
+  </g>
+</svg>

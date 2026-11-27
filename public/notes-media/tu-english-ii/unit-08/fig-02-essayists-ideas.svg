@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#ffffff" />
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+  <text x="400" y="55" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">Master Essayists: Diverse Philosophical Perspectives</text>
+  <text x="400" y="80" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#64748b">Contrasting environmental, existential, satirical, and pedagogical viewpoints</text>
+  <g>
+    <rect x="50" y="110" width="210" height="150" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+    <text x="155.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Chief Seattle: Ecology</text>
+    <text x="62" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Earth as sacred living organism</text>
+    <text x="62" y="174" font-family="sans-serif" font-size="11" fill="#334155">• 'The earth does not belong to man; man belongs to the earth'</text>
+    <text x="62" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Rejects commercial commodification of land</text>
+    <text x="62" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Prophetic environmental warning</text>
+  </g>
+  <g>
+    <rect x="295" y="110" width="210" height="150" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+    <text x="400.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Albert Camus: The Absurd</text>
+    <text x="307" y="156" font-family="sans-serif" font-size="11" fill="#334155">• The Myth of Sisyphus: Absurd hero</text>
+    <text x="307" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Confronting silent, meaningless universe</text>
+    <text x="307" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Rejects physical suicide &amp; religious escape</text>
+    <text x="307" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Revolt, freedom, and passionate living</text>
+  </g>
+  <g>
+    <rect x="540" y="110" width="210" height="150" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5" />
+    <text x="645.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Baker, Holt &amp; Thomas</text>
+    <text x="552" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Baker: Satirical humor on human foibles</text>
+    <text x="552" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Holt: Schooling destroys natural childhood curiosity</text>
+    <text x="552" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Thomas: Biological symbiosis &amp; cellular harmony</text>
+    <text x="552" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Broadening intellectual horizons</text>
+  </g>
+  <g>
+    <rect x="150" y="300" width="500" height="140" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5" />
+    <text x="400.0" y="324" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Core Humanities Value for BBA Students</text>
+    <text x="162" y="346" font-family="sans-serif" font-size="11" fill="#334155">• Cultivates intellectual empathy, moral reasoning, and critical judgment.</text>
+    <text x="162" y="364" font-family="sans-serif" font-size="11" fill="#334155">• Prepares future business executives to lead with ethical wisdom beyond pure profit metrics.</text>
+  </g>
+</svg>

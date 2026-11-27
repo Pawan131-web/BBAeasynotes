@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">The Three Core Flows in Supply Chain Management</text>
+
+  <!-- Supply Chain Entities -->
+  <g transform="translate(50, 90)">
+    <!-- Supplier -->
+    <rect x="0" y="0" width="130" height="70" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="65" y="35" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Tier 1 Suppliers</text>
+    <text x="65" y="55" font-family="Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle">Raw Materials</text>
+
+    <!-- Manufacturer -->
+    <rect x="190" y="0" width="130" height="70" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="255" y="35" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Manufacturer</text>
+    <text x="255" y="55" font-family="Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle">Factory Assembly</text>
+
+    <!-- Distributor -->
+    <rect x="380" y="0" width="130" height="70" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+    <text x="445" y="35" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Distributor</text>
+    <text x="445" y="55" font-family="Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle">Regional Depot</text>
+
+    <!-- Retailer / Customer -->
+    <rect x="570" y="0" width="130" height="70" rx="8" fill="#F3E8FF" stroke="#7E22CE" stroke-width="2"/>
+    <text x="635" y="35" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#7E22CE" text-anchor="middle">Retailer / End User</text>
+    <text x="635" y="55" font-family="Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle">Consumer Outlet</text>
+  </g>
+
+  <!-- Flow 1: Material Flow (Downstream) -->
+  <g transform="translate(50, 190)">
+    <rect x="0" y="0" width="700" height="45" rx="6" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="1.5"/>
+    <text x="350" y="28" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">1. Product / Physical Material Flow (DOWNSTREAM: Supplier → Customer)</text>
+  </g>
+
+  <!-- Flow 2: Financial Flow (Upstream) -->
+  <g transform="translate(50, 255)">
+    <rect x="0" y="0" width="700" height="45" rx="6" fill="#EFF6FF" stroke="#12264F" stroke-width="1.5"/>
+    <text x="350" y="28" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">2. Financial Cash Flow (UPSTREAM: Customer Payments → Invoices → Supplier)</text>
+  </g>
+
+  <!-- Flow 3: Information Flow (Bidirectional) -->
+  <g transform="translate(50, 320)">
+    <rect x="0" y="0" width="700" height="45" rx="6" fill="#FEF3C7" stroke="#D9780A" stroke-width="1.5"/>
+    <text x="350" y="28" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">3. Information Data Flow (BIDIRECTIONAL: Demand Orders ↔ Capacity Forecasts)</text>
+  </g>
+
+  <!-- Footer note on Bullwhip effect -->
+  <text x="400" y="415" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#DC2626" text-anchor="middle">Collaborative SCM information sharing eliminates the Bullwhip Effect</text>
+</svg>

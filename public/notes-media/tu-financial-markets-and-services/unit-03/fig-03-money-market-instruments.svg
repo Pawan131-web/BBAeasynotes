@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Money Market Instruments Comparison</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Short-Term Liquidity Management Instruments (Maturity &lt;= 1 Year)</text>
+
+  <rect x="50" y="100" width="160" height="260" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="130" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Treasury Bills</text>
+  <text x="130" y="160" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">(T-Bills)</text>
+  <text x="130" y="195" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Issuer: NRB / Govt</text>
+  <text x="130" y="225" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Tenors: 28, 91, 182, 364d</text>
+  <text x="130" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Default Risk: Zero</text>
+  <text x="130" y="285" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Pricing: Deep Discount</text>
+  <text x="130" y="335" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Benchmark Yield</text>
+
+  <rect x="225" y="100" width="160" height="260" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="305" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Commercial Paper</text>
+  <text x="305" y="160" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">(CP)</text>
+  <text x="305" y="195" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Issuer: Top Corporates</text>
+  <text x="305" y="225" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Unsecured Promissory</text>
+  <text x="305" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Maturity: Up to 365d</text>
+  <text x="305" y="285" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Working capital source</text>
+  <text x="305" y="335" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Corporate Credit</text>
+
+  <rect x="400" y="100" width="160" height="260" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="480" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#D9780A" text-anchor="middle">Certificates of</text>
+  <text x="480" y="160" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#D9780A" text-anchor="middle">Deposit (CDs)</text>
+  <text x="480" y="195" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Issuer: Commercial Banks</text>
+  <text x="480" y="225" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Negotiable time deposit</text>
+  <text x="480" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Secondary tradability</text>
+  <text x="480" y="285" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Fixed coupon yield</text>
+  <text x="480" y="335" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Bank Funding</text>
+
+  <rect x="575" y="100" width="175" height="260" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="662" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Repos / Reverse</text>
+  <text x="662" y="160" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">(Repurchase Agrmt)</text>
+  <text x="662" y="195" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Collateralized loans</text>
+  <text x="662" y="225" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Govt securities backed</text>
+  <text x="662" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Overnight to 14 days</text>
+  <text x="662" y="285" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Central bank liquidity</text>
+  <text x="662" y="335" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Interbank Liquidity</text>
+</svg>

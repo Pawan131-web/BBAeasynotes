@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Decision Support System (DSS) Structural Architecture</text>
+
+  <!-- 3 Blocks -->
+  <g transform="translate(60, 100)">
+    <!-- Data Management Module -->
+    <rect x="0" y="0" width="180" height="200" rx="10" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="90" y="35" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Data Management</text>
+    <line x1="15" y1="45" x2="165" y2="45" stroke="#12264F" stroke-width="1"/>
+    <text x="15" y="80" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Internal ERP DB</text>
+    <text x="15" y="115" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Data Warehouse</text>
+    <text x="15" y="150" font-family="Arial, sans-serif" font-size="13" fill="#333333">• External market feeds</text>
+    <text x="15" y="185" font-family="Arial, sans-serif" font-size="13" fill="#333333">• DBMS query engine</text>
+
+    <!-- Connect Line -->
+    <line x1="185" y1="100" x2="245" y2="100" stroke="#12264F" stroke-width="3"/>
+
+    <!-- Model Management Module -->
+    <rect x="250" y="0" width="180" height="200" rx="10" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="340" y="35" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Model Management</text>
+    <line x1="265" y1="45" x2="415" y2="45" stroke="#0E9F6E" stroke-width="1"/>
+    <text x="265" y="80" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Optimization models</text>
+    <text x="265" y="115" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Financial formulas</text>
+    <text x="265" y="150" font-family="Arial, sans-serif" font-size="13" fill="#333333">• What-if scenarios</text>
+    <text x="265" y="185" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Sensitivity algorithms</text>
+
+    <!-- Connect Line -->
+    <line x1="435" y1="100" x2="495" y2="100" stroke="#12264F" stroke-width="3"/>
+
+    <!-- User Interface / Dialog Module -->
+    <rect x="500" y="0" width="180" height="200" rx="10" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+    <text x="590" y="35" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#D9780A" text-anchor="middle">User Interface</text>
+    <line x1="515" y1="45" x2="665" y2="45" stroke="#D9780A" stroke-width="1"/>
+    <text x="515" y="80" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Interactive GUI</text>
+    <text x="515" y="115" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Visual heatmaps</text>
+    <text x="515" y="150" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Natural language NLP</text>
+    <text x="515" y="185" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Mobile tablet view</text>
+  </g>
+
+  <!-- User Person -->
+  <rect x="250" y="340" width="300" height="50" rx="8" fill="#334155"/>
+  <text x="400" y="370" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">EXECUTIVE &amp; MANAGERIAL DECISION MAKER</text>
+</svg>

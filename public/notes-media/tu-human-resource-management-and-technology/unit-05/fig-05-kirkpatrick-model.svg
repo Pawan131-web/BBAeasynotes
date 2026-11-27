@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">Kirkpatrick's Four-Level Training Evaluation Framework</text>
+  
+  <rect x="60" y="75" width="150" height="220" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="135" y="105" text-anchor="middle" fill="#12264F" font-size="15" font-weight="bold" font-family="sans-serif">Level 1: Reaction</text>
+  <text x="135" y="145" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">Participant satisfaction</text>
+  <text x="135" y="170" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">&amp; immediate engagement</text>
+  <text x="135" y="250" text-anchor="middle" fill="#0E9F6E" font-size="12" font-weight="bold" font-family="sans-serif">Survey Feedback</text>
+
+  <rect x="230" y="75" width="150" height="220" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="305" y="105" text-anchor="middle" fill="#12264F" font-size="15" font-weight="bold" font-family="sans-serif">Level 2: Learning</text>
+  <text x="305" y="145" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">Acquisition of knowledge,</text>
+  <text x="305" y="170" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">skills, &amp; attitudes</text>
+  <text x="305" y="250" text-anchor="middle" fill="#0E9F6E" font-size="12" font-weight="bold" font-family="sans-serif">Pre/Post Tests</text>
+
+  <rect x="400" y="75" width="150" height="220" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="475" y="105" text-anchor="middle" fill="#12264F" font-size="15" font-weight="bold" font-family="sans-serif">Level 3: Behavior</text>
+  <text x="475" y="145" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">Transfer of learning to</text>
+  <text x="475" y="170" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">daily on-the-job tasks</text>
+  <text x="475" y="250" text-anchor="middle" fill="#0E9F6E" font-size="12" font-weight="bold" font-family="sans-serif">Manager Observation</text>
+
+  <rect x="570" y="75" width="170" height="220" rx="6" fill="#F4F8FA" stroke="#D9780A" stroke-width="2"/>
+  <text x="655" y="105" text-anchor="middle" fill="#D9780A" font-size="15" font-weight="bold" font-family="sans-serif">Level 4: Results</text>
+  <text x="655" y="145" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">Business impact: sales,</text>
+  <text x="655" y="170" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">productivity, cost savings</text>
+  <text x="655" y="250" text-anchor="middle" fill="#D9780A" font-size="12" font-weight="bold" font-family="sans-serif">Business ROI</text>
+</svg>

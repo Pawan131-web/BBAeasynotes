@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">The Inventory Sawtooth Cycle and Reorder Point</text>
+
+  <!-- Axes -->
+  <line x1="100" y1="360" x2="720" y2="360" stroke="#12264F" stroke-width="2"/>
+  <line x1="100" y1="360" x2="100" y2="80" stroke="#12264F" stroke-width="2"/>
+  <text x="700" y="390" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Time (Days / Weeks)</text>
+  <text x="60" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" transform="rotate(-90 60 100)">Inventory Level (Units)</text>
+
+  <!-- Safety Stock Baseline -->
+  <line x1="100" y1="300" x2="700" y2="300" stroke="#64748B" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="710" y="305" font-family="Arial, sans-serif" font-size="13" fill="#64748B">Safety Stock</text>
+
+  <!-- Reorder Point Line -->
+  <line x1="100" y1="230" x2="700" y2="230" stroke="#D9780A" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="710" y="235" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#D9780A">Reorder Point (ROP)</text>
+
+  <!-- Sawtooth Waves -->
+  <!-- Cycle 1 -->
+  <line x1="100" y1="120" x2="280" y2="300" stroke="#0E9F6E" stroke-width="3"/>
+  <line x1="280" y1="300" x2="280" y2="120" stroke="#0E9F6E" stroke-width="3"/>
+
+  <!-- Cycle 2 -->
+  <line x1="280" y1="120" x2="460" y2="300" stroke="#0E9F6E" stroke-width="3"/>
+  <line x1="460" y1="300" x2="460" y2="120" stroke="#0E9F6E" stroke-width="3"/>
+
+  <!-- Cycle 3 -->
+  <line x1="460" y1="120" x2="640" y2="300" stroke="#0E9F6E" stroke-width="3"/>
+  <line x1="640" y1="300" x2="640" y2="120" stroke="#0E9F6E" stroke-width="3"/>
+
+  <!-- Annotations -->
+  <text x="190" y="105" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">Order Qty (Q*)</text>
+  <line x1="210" y1="230" x2="280" y2="230" stroke="#DC2626" stroke-width="2"/>
+  <text x="245" y="215" font-family="Arial, sans-serif" font-size="12" fill="#DC2626" text-anchor="middle">Lead Time (L)</text>
+</svg>

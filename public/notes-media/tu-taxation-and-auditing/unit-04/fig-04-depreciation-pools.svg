@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">Asset Pooling Depreciation System</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Schedule 2 Categorization (Pools A through E)</text>
+  
+  <g transform="translate(60, 110)">
+    <rect x="0" y="0" width="120" height="240" rx="6" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect x="0" y="0" width="120" height="35" rx="6" fill="#12264F"/>
+    <text x="60" y="23" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Pool A (5%)</text>
+    <text x="10" y="65" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Buildings</text>
+    <text x="10" y="85" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Roads, bridges</text>
+    <text x="10" y="105" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Structures</text>
+  </g>
+  <g transform="translate(200, 110)">
+    <rect x="0" y="0" width="120" height="240" rx="6" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect x="0" y="0" width="120" height="35" rx="6" fill="#0E9F6E"/>
+    <text x="60" y="23" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Pool B (25%)</text>
+    <text x="10" y="65" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Computers</text>
+    <text x="10" y="85" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Office furniture</text>
+    <text x="10" y="105" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Office fixtures</text>
+  </g>
+  <g transform="translate(340, 110)">
+    <rect x="0" y="0" width="120" height="240" rx="6" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <rect x="0" y="0" width="120" height="35" rx="6" fill="#D9780A"/>
+    <text x="60" y="23" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Pool C (20%)</text>
+    <text x="10" y="65" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Automobiles</text>
+    <text x="10" y="85" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Buses, trucks</text>
+    <text x="10" y="105" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Heavy machinery</text>
+  </g>
+  <g transform="translate(480, 110)">
+    <rect x="0" y="0" width="120" height="240" rx="6" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect x="0" y="0" width="120" height="35" rx="6" fill="#12264F"/>
+    <text x="60" y="23" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Pool D (15%)</text>
+    <text x="10" y="65" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Plant &amp; machinery</text>
+    <text x="10" y="85" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Production tools</text>
+    <text x="10" y="105" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Equipment</text>
+  </g>
+  <g transform="translate(620, 110)">
+    <rect x="0" y="0" width="120" height="240" rx="6" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect x="0" y="0" width="120" height="35" rx="6" fill="#0E9F6E"/>
+    <text x="60" y="23" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Pool E (SLM)</text>
+    <text x="10" y="65" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Intangible assets</text>
+    <text x="10" y="85" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Patents, software</text>
+    <text x="10" y="105" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Straight-line cost</text>
+  </g>
+  <rect x="180" y="390" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="415" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Depreciation Pooling: Diminishing Balance (A-D) and Straight-Line (E)</text>
+
+</svg>

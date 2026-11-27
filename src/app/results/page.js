@@ -1,43 +1,91 @@
-import Image from "next/image";
-import RealTimeCosmicClock from "@/components/results/RealTimeCosmicClock";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { resolvePageMetadata } from "@/lib/metadata";
+import { getSettings } from "@/lib/api";
+import { DEFAULT_PAGE_FLAGS } from "@/constants/launch";
+import FlipClock from "@/components/results/FlipClock";
 
-export const metadata = {
-  title: "Results — BBA Easy Notes",
-  description:
-    "Semester results portal for BBA students across Tribhuvan University, Pokhara University, Kathmandu University, and Purbanchal University. Coming soon!",
-};
+export async function generateMetadata() {
+  return resolvePageMetadata("/results", {
+    title: "Results Portal • Coming Soon",
+    description: "Official BBA examination results portal coming soon. Real-time Nepal Standard Time clock.",
+    robots: {
+      index: true,
+      follow: true,
+    },
+  });
+}
 
-export default function ResultsPage() {
+export default async function ResultsPage() {
+  let pageFlags = DEFAULT_PAGE_FLAGS;
+  try {
+    const res = await getSettings();
+    if (res?.data?.pageFlags) {
+      pageFlags = res.data.pageFlags;
+    }
+  } catch {}
+
+  if (pageFlags.results === false) {
+    notFound();
+  }
+
   return (
-    <main className="relative w-full min-h-screen bg-slate-950 text-white overflow-hidden select-none">
-      
-      {/* ===================================================================== */}
-      {/* BACKGROUND: CINEMATIC STARRY NIGHT OVER MOUNTAIN PEAK                 */}
-      {/* ===================================================================== */}
-      <div className="absolute inset-0 z-0">
-        <Image
-          src="/results-bg.jpg"
-          alt="Starry Night Mountain Sky"
-          fill
-          priority
-          className="object-cover object-bottom filter brightness-[0.92] contrast-[1.05]"
-          sizes="100vw"
-        />
+    <main className="relative w-full min-h-screen bg-black text-white flex flex-col justify-between p-6 sm:p-10 lg:p-12 select-none overflow-x-hidden">
+      {/* Top Header: Minimal Back to Home link */}
+      <header className="w-full max-w-6xl mx-auto flex items-center justify-between z-10">
+        <Link
+          href="/"
+          className="inline-flex items-center gap-2 text-xs font-medium text-slate-400 hover:text-white transition px-3.5 py-1.5 rounded-full border border-white/10 hover:border-white/30 bg-white/[0.04]"
+        >
+          <svg
+            className="w-3.5 h-3.5"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            strokeWidth={2}
+          >
+            <path strokeLinecap="round" strokeLinejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+          </svg>
+          <span>Back to Home</span>
+        </Link>
 
-        {/* Ambient Dark Atmospheric Gradient Vignette Overlays */}
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-slate-950/50" />
-        <div className="absolute inset-0 bg-gradient-to-r from-slate-950/70 via-transparent to-slate-950/60" />
+        <span className="text-[11px] font-mono tracking-widest text-slate-500 uppercase">
+          BBA Easy Notes
+        </span>
+      </header>
 
-        {/* Soft Cosmic Nebula Hues */}
-        <div className="absolute top-1/4 left-1/3 w-[550px] h-[550px] rounded-full bg-blue-500/10 blur-[130px] pointer-events-none" />
-        <div className="absolute bottom-1/4 right-1/4 w-[450px] h-[450px] rounded-full bg-amber-400/10 blur-[120px] pointer-events-none" />
+      {/* Centerpiece: Coming Soon & Retro Split-Flap Flip Clock */}
+      <div className="w-full max-w-5xl mx-auto my-auto py-12 flex flex-col items-center justify-center text-center z-10 space-y-8 sm:space-y-12">
+        {/* Title */}
+        <div className="space-y-3">
+          <div className="inline-block px-3 py-1 rounded-full bg-white/[0.05] border border-white/10 text-slate-400 text-[11px] font-mono uppercase tracking-[0.25em]">
+            Results Portal
+          </div>
+          <h1 className="text-3xl sm:text-5xl md:text-6xl font-black tracking-tight text-white uppercase drop-shadow-md">
+            Coming Soon
+          </h1>
+        </div>
+
+        {/* The Retro Split-Flap Mechanical Flip Clock (exact Pinterest style) */}
+        <div className="w-full flex items-center justify-center py-4">
+          <FlipClock />
+        </div>
+
+        {/* Footer info: Nepal Timezone */}
+        <div className="space-y-1">
+          <p className="text-xs sm:text-sm font-mono tracking-widest text-slate-400 uppercase">
+            Nepal Standard Time (UTC+05:45)
+          </p>
+          <p className="text-[11px] text-slate-600 font-mono">
+            Synced with Kathmandu university board publication hours
+          </p>
+        </div>
       </div>
 
-      {/* ===================================================================== */}
-      {/* FOREGROUND: REAL-TIME COSMIC CLOCK & CIRCULAR SECONDS DIAL            */}
-      {/* ===================================================================== */}
-      <RealTimeCosmicClock />
-
+      {/* Bottom Footer */}
+      <footer className="w-full max-w-6xl mx-auto flex items-center justify-center text-[11px] text-slate-600 font-mono z-10 pt-4">
+        <span>© 2026 BBA Easy Notes · Examination Desk</span>
+      </footer>
     </main>
   );
 }

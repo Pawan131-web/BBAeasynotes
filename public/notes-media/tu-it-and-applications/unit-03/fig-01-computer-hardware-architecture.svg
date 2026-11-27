@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="100%" height="100%">
+  <rect width="800" height="420" fill="#ffffff" />
+  
+  <!-- Title -->
+  <text x="400" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#12264F" text-anchor="middle">Computer System Hardware Architecture (Von Neumann Model)</text>
+  
+  <!-- Input Unit -->
+  <rect x="40" y="160" width="130" height="110" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2" />
+  <text x="105" y="195" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0E9F6E" text-anchor="middle">Input Devices</text>
+  <text x="105" y="220" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Keyboard, Mouse</text>
+  <text x="105" y="238" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Scanner, MICR, OMR</text>
+  <text x="105" y="256" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">(Raw Data Entry)</text>
+  
+  <!-- Arrow Input to CPU -->
+  <path d="M 170 215 L 230 215" stroke="#12264F" stroke-width="2.5" fill="none" marker-end="url(#arrow)" />
+  
+  <!-- CPU Boundary Box -->
+  <rect x="230" y="60" width="340" height="240" rx="10" fill="#F8FAFC" stroke="#12264F" stroke-width="2.5" stroke-dasharray="4 2" />
+  <text x="400" y="85" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#12264F" text-anchor="middle">Central Processing Unit (CPU)</text>
+  
+  <!-- Control Unit -->
+  <rect x="250" y="105" width="140" height="70" rx="6" fill="#EEF2F6" stroke="#12264F" stroke-width="1.8" />
+  <text x="320" y="133" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#12264F" text-anchor="middle">Control Unit (CU)</text>
+  <text x="320" y="152" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Fetch &amp; Decode</text>
+  <text x="320" y="167" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Directs Operations</text>
+  
+  <!-- ALU -->
+  <rect x="410" y="105" width="140" height="70" rx="6" fill="#EEF2F6" stroke="#12264F" stroke-width="1.8" />
+  <text x="480" y="133" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#12264F" text-anchor="middle">ALU</text>
+  <text x="480" y="152" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Arithmetic (+, -, *, /)</text>
+  <text x="480" y="167" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Logical (&lt;, &gt;, =)</text>
+  
+  <!-- Registers &amp; Internal Cache -->
+  <rect x="250" y="195" width="300" height="85" rx="6" fill="#FEF3C7" stroke="#D9780A" stroke-width="1.8" />
+  <text x="400" y="222" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#D9780A" text-anchor="middle">Registers &amp; L1/L2 Cache Memory</text>
+  <text x="400" y="242" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Program Counter, Accumulator, Instruction Register</text>
+  <text x="400" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Ultra-High Speed Volatile Storage Inside Processor</text>
+  
+  <!-- Arrow CPU to Output -->
+  <path d="M 570 215 L 630 215" stroke="#12264F" stroke-width="2.5" fill="none" marker-end="url(#arrow)" />
+  
+  <!-- Output Unit -->
+  <rect x="630" y="160" width="130" height="110" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2" />
+  <text x="695" y="195" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0E9F6E" text-anchor="middle">Output Devices</text>
+  <text x="695" y="220" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Monitor (Softcopy)</text>
+  <text x="695" y="238" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Printer (Hardcopy)</text>
+  <text x="695" y="256" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Speakers, Plotter</text>
+  
+  <!-- Bi-directional Arrow between CPU and Primary Memory -->
+  <path d="M 350 300 L 350 340" stroke="#12264F" stroke-width="2" fill="none" marker-end="url(#arrow)" />
+  <path d="M 330 340 L 330 300" stroke="#12264F" stroke-width="2" fill="none" marker-end="url(#arrow)" />
+  
+  <!-- Primary Memory -->
+  <rect x="230" y="340" width="160" height="65" rx="6" fill="#F1F5F9" stroke="#12264F" stroke-width="1.8" />
+  <text x="310" y="363" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#12264F" text-anchor="middle">Primary Memory</text>
+  <text x="310" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">RAM (SRAM / DRAM)</text>
+  <text x="310" y="395" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">ROM (BIOS / Firmware)</text>
+  
+  <!-- Bi-directional Arrow between Primary Memory and Secondary Storage -->
+  <path d="M 390 372 L 440 372" stroke="#12264F" stroke-width="2" fill="none" marker-end="url(#arrow)" />
+  <path d="M 440 378 L 390 378" stroke="#12264F" stroke-width="2" fill="none" />
+  
+  <!-- Secondary Storage -->
+  <rect x="440" y="340" width="170" height="65" rx="6" fill="#F1F5F9" stroke="#12264F" stroke-width="1.8" />
+  <text x="525" y="363" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#12264F" text-anchor="middle">Secondary Storage</text>
+  <text x="525" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">SSD, NVMe, HDD</text>
+  <text x="525" y="395" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Optical Disks, Flash Drives</text>
+  
+  <!-- Marker definition -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#12264F" />
+    </marker>
+  </defs>
+</svg>

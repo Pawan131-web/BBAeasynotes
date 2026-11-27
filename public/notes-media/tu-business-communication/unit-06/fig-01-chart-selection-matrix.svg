@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <rect width="800" height="440" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="400" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Decision Matrix for Business Data Visualization</text>
+  
+  <!-- Quadrant 1: Comparison / Discrete Categories -->
+  <g transform="translate(50, 85)">
+    <rect width="330" height="140" rx="10" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect width="330" height="34" rx="10" fill="#12264F"/>
+    <rect y="24" width="330" height="10" fill="#12264F"/>
+    <text x="165" y="23" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">1. Discrete Category Comparison</text>
+    <text x="20" y="62" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF">Optimal Choice: Vertical &amp; Horizontal Bar Charts</text>
+    <text x="20" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Compare revenue across 5 branch offices</text>
+    <text x="20" y="102" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Benchmark product line unit sales</text>
+    <text x="20" y="122" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#0E9F6E">Rule: Start baseline axis strictly at zero</text>
+  </g>
+  
+  <!-- Quadrant 2: Trends Over Time -->
+  <g transform="translate(420, 85)">
+    <rect width="330" height="140" rx="10" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect width="330" height="34" rx="10" fill="#0E9F6E"/>
+    <rect y="24" width="330" height="10" fill="#0E9F6E"/>
+    <text x="165" y="23" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">2. Longitudinal Trend Over Time</text>
+    <text x="20" y="62" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#065F46">Optimal Choice: Continuous Line Charts</text>
+    <text x="20" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Monthly sales revenue over 36 months</text>
+    <text x="20" y="102" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Customer churn rate trajectory</text>
+    <text x="20" y="122" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#0E9F6E">Rule: Maximum 4 lines per chart to avoid clutter</text>
+  </g>
+  
+  <!-- Quadrant 3: Composition &amp; Parts of Whole -->
+  <g transform="translate(50, 250)">
+    <rect width="330" height="140" rx="10" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <rect width="330" height="34" rx="10" fill="#D9780A"/>
+    <rect y="24" width="330" height="10" fill="#D9780A"/>
+    <text x="165" y="23" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">3. Composition &amp; Share of Whole</text>
+    <text x="20" y="62" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#92400E">Optimal Choice: Pie Charts &amp; Stacked Bars</text>
+    <text x="20" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Market share distribution among competitors</text>
+    <text x="20" y="102" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Departmental operating budget breakdown</text>
+    <text x="20" y="122" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#B45309">Rule: Limit pie slices to maximum 5-6 segments</text>
+  </g>
+  
+  <!-- Quadrant 4: Correlation &amp; Distribution -->
+  <g transform="translate(420, 250)">
+    <rect width="330" height="140" rx="10" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+    <rect width="330" height="34" rx="10" fill="#3B82F6"/>
+    <rect y="24" width="330" height="10" fill="#3B82F6"/>
+    <text x="165" y="23" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">4. Correlation &amp; Variable Interaction</text>
+    <text x="20" y="62" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF">Optimal Choice: Scatter Plots &amp; Bubble Charts</text>
+    <text x="20" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Marketing ad spend vs. customer acquisition</text>
+    <text x="20" y="102" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Employee training hours vs. error rates</text>
+    <text x="20" y="122" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#1D4ED8">Rule: Include regression trendline and R-squared</text>
+  </g>
+</svg>

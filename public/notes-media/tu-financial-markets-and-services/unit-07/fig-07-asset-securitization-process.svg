@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">The Asset Securitization Process</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Converting Illiquid Loans into Tradable Asset-Backed Securities (ABS)</text>
+
+  <!-- Originator -->
+  <rect x="50" y="150" width="140" height="100" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="120" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Originator</text>
+  <text x="120" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">(Commercial Bank)</text>
+  <text x="120" y="230" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Pools loans / mortgages</text>
+
+  <line x1="190" y1="200" x2="270" y2="200" stroke="#0E9F6E" stroke-width="3"/>
+  <text x="230" y="185" font-family="system-ui, sans-serif" font-size="12" fill="#0E9F6E" text-anchor="middle">True Sale</text>
+
+  <!-- SPV -->
+  <rect x="270" y="150" width="180" height="100" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="360" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Special Purpose</text>
+  <text x="360" y="210" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Vehicle (SPV / Trust)</text>
+  <text x="360" y="230" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Issues ABS Tranches</text>
+
+  <line x1="450" y1="200" x2="530" y2="200" stroke="#0E9F6E" stroke-width="3"/>
+  <text x="490" y="185" font-family="system-ui, sans-serif" font-size="12" fill="#0E9F6E" text-anchor="middle">Issues ABS</text>
+
+  <!-- Investors -->
+  <rect x="530" y="150" width="180" height="100" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="620" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#D9780A" text-anchor="middle">Institutional</text>
+  <text x="620" y="210" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#D9780A" text-anchor="middle">Investors</text>
+  <text x="620" y="230" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Funds Flow Back</text>
+
+  <!-- Rating Agency (Top) -->
+  <rect x="300" y="290" width="200" height="60" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="325" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Credit Rating &amp; Enhancement</text>
+  <line x1="400" y1="290" x2="400" y2="250" stroke="#12264F" stroke-width="2" stroke-dasharray="4"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Dual Modes of Stress Coping &amp; Subjective Well-Being</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Lazarus &amp; Folkman Framework for Psychological Resilience</text>
+
+  <!-- Problem-Focused Coping -->
+  <rect x="80" y="120" width="280" height="230" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="220" y="155" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Problem-Focused Coping</text>
+  <text x="220" y="190" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Targeted at removing root stressor</text>
+  <text x="220" y="220" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Time management &amp; scheduling</text>
+  <text x="220" y="250" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Direct negotiation &amp; skill building</text>
+  <text x="220" y="280" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Best for controllable situations</text>
+
+  <!-- Emotion-Focused Coping -->
+  <rect x="440" y="120" width="280" height="230" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="580" y="155" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#12264F" text-anchor="middle">Emotion-Focused Coping</text>
+  <text x="580" y="190" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Regulates subjective emotional distress</text>
+  <text x="580" y="220" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Cognitive reframing &amp; acceptance</text>
+  <text x="580" y="250" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Social support &amp; mindfulness</text>
+  <text x="580" y="280" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Best when stressor is uncontrollable</text>
+
+  <text x="400" y="390" font-family="system-ui, sans-serif" font-size="14" fill="#12264F" font-weight="bold" text-anchor="middle">Subjective Well-Being (SWB) = Frequent Positive Affect + Infrequent Negative Affect + High Life Satisfaction</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#12264F" text-anchor="middle">Digital Marketing Communications &amp; Advertising Tools</text>
+  
+  <rect x="60" y="90" width="310" height="150" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="215" y="120" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0E9F6E" text-anchor="middle">Search Engine Marketing (SEM)</text>
+  <text x="215" y="145" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Search Engine Optimization (SEO)</text>
+  <text x="215" y="168" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Pay-Per-Click (PPC) Google Search Ads</text>
+  <text x="215" y="191" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Captures high-intent active searchers</text>
+  <text x="215" y="214" font-family="system-ui, sans-serif" font-size="12" fill="#03543F" text-anchor="middle">Highest intent and conversion rates</text>
+  
+  <rect x="430" y="90" width="310" height="150" rx="8" fill="#FEF08A" stroke="#D9780A" stroke-width="2"/>
+  <text x="585" y="120" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#D9780A" text-anchor="middle">Display &amp; Video Advertising</text>
+  <text x="585" y="145" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Banner ads, interstitial ads, video preroll</text>
+  <text x="585" y="168" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Programmatic ad exchanges &amp; real-time bidding</text>
+  <text x="585" y="191" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Retargeting / remarketing campaigns</text>
+  <text x="585" y="214" font-family="system-ui, sans-serif" font-size="12" fill="#78350F" text-anchor="middle">Builds brand awareness &amp; visual recall</text>
+  
+  <rect x="60" y="270" width="310" height="150" rx="8" fill="#E1EFFE" stroke="#12264F" stroke-width="2"/>
+  <text x="215" y="300" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#12264F" text-anchor="middle">Email Marketing &amp; CRM</text>
+  <text x="215" y="325" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Automated cart abandonment reminders</text>
+  <text x="215" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Segmented promotional discount newsletters</text>
+  <text x="215" y="371" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Direct customer relationship ownership</text>
+  <text x="215" y="394" font-family="system-ui, sans-serif" font-size="12" fill="#1E429F" text-anchor="middle">Lowest cost per acquisition and highest ROI</text>
+  
+  <rect x="430" y="270" width="310" height="150" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+  <text x="585" y="300" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#64748B" text-anchor="middle">Affiliate &amp; Influencer Marketing</text>
+  <text x="585" y="325" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Revenue-sharing commissions for referrals</text>
+  <text x="585" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Social media creator product reviews</text>
+  <text x="585" y="371" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Performance-based CPA affiliate links</text>
+  <text x="585" y="394" font-family="system-ui, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Scalable word-of-mouth distribution</text>
+  
+  <text x="400" y="450" font-family="system-ui, sans-serif" font-size="13" fill="#6B7280" text-anchor="middle">Omni-channel marketing matrix connecting consumer touchpoints across the customer lifecycle</text>
+</svg>

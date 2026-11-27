@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">Core Features of Income Tax Act, 2058</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Self-Assessment, Global Income Scope, and Presumptive Taxation</text>
+  
+  <g transform="translate(80, 120)">
+    <rect x="0" y="0" width="190" height="110" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <text x="95" y="35" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Global Income</text>
+    <text x="15" y="65" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Worldwide income taxed for</text>
+    <text x="15" y="85" font-family="system-ui, sans-serif" font-size="11" fill="#334155">  residents; source-based for non-res.</text>
+  </g>
+  <g transform="translate(305, 120)">
+    <rect x="0" y="0" width="190" height="110" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="95" y="35" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Self-Assessment</text>
+    <text x="15" y="65" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Taxpayer calculates own tax</text>
+    <text x="15" y="85" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Deemed assessment on filing</text>
+  </g>
+  <g transform="translate(530, 120)">
+    <rect x="0" y="0" width="190" height="110" rx="8" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <text x="95" y="35" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#D9780A" text-anchor="middle">Pool Depreciation</text>
+    <text x="15" y="65" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Diminishing balance (Pool A-D)</text>
+    <text x="15" y="85" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Straight-line for Pool E (Intangibles)</text>
+  </g>
+  <g transform="translate(180, 250)">
+    <rect x="0" y="0" width="200" height="110" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="100" y="35" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Loss Carry-Forward</text>
+    <text x="15" y="65" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Standard 7 years carry-forward</text>
+    <text x="15" y="85" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• 12 years for infrastructure/power</text>
+  </g>
+  <g transform="translate(420, 250)">
+    <rect x="0" y="0" width="200" height="110" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <text x="100" y="35" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Withholding Tax (TDS)</text>
+    <text x="15" y="65" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Advance tax deducted at source</text>
+    <text x="15" y="85" font-family="system-ui, sans-serif" font-size="11" fill="#334155">• Final vs non-final withholdings</text>
+  </g>
+  <rect x="180" y="390" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="415" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Modern Tax Architecture Enacted Under Income Tax Act, 2058</text>
+
+</svg>

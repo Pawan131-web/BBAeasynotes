@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Merchant Banking Functions in Nepal</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Specialized Capital Market Intermediation Services Licensed by SEBON</text>
+
+  <rect x="50" y="100" width="150" height="260" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="125" y="140" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Issue</text>
+  <text x="125" y="165" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Management</text>
+  <text x="125" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• IPO &amp; FPO drafting</text>
+  <text x="125" y="230" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• SEBON approvals</text>
+  <text x="125" y="260" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Prospectus filing</text>
+  <text x="125" y="320" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Public Float</text>
+
+  <rect x="230" y="100" width="150" height="260" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="305" y="140" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Underwriting</text>
+  <text x="305" y="165" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Commitment</text>
+  <text x="305" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Guarantees sub.</text>
+  <text x="305" y="230" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Absorbs un-bought</text>
+  <text x="305" y="260" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Underwriting fee</text>
+  <text x="305" y="320" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Risk Absorption</text>
+
+  <rect x="410" y="100" width="150" height="260" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="485" y="140" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#D9780A" text-anchor="middle">Portfolio</text>
+  <text x="485" y="165" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#D9780A" text-anchor="middle">Management</text>
+  <text x="485" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Discretionary PMS</text>
+  <text x="485" y="230" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Non-discretionary</text>
+  <text x="485" y="260" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• HNI wealth growth</text>
+  <text x="485" y="320" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Asset Allocation</text>
+
+  <rect x="590" y="100" width="160" height="260" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="670" y="140" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Corporate</text>
+  <text x="670" y="165" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Advisory &amp; RTS</text>
+  <text x="670" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• M&amp;A valuation</text>
+  <text x="670" y="230" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Registrar to Shares</text>
+  <text x="670" y="260" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Dividend payout</text>
+  <text x="670" y="320" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Corporate Counsel</text>
+</svg>

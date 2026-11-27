@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <rect width="800" height="420" fill="#ffffff"/>
+  <text x="400" y="38" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Determinants of Nominal Market Interest Rate</text>
+  <text x="400" y="62" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Building Blocks of Required Yield: r = r* + IP + DRP + LP + MRP</text>
+
+  <!-- Base Rate -->
+  <rect x="50" y="100" width="130" height="230" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <rect x="50" y="100" width="130" height="40" rx="8" fill="#0E9F6E"/>
+  <text x="115" y="125" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Real Risk-Free (r*)</text>
+  <text x="115" y="170" font-family="sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Pure Rate</text>
+  <text x="115" y="200" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">Time preference</text>
+  <text x="115" y="220" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">for consumption</text>
+  <text x="115" y="250" font-family="sans-serif" font-size="12" fill="#0E9F6E" text-anchor="middle">Zero inflation</text>
+  <text x="115" y="270" font-family="sans-serif" font-size="12" fill="#0E9F6E" text-anchor="middle">No default risk</text>
+
+  <!-- IP -->
+  <rect x="195" y="100" width="130" height="230" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <rect x="195" y="100" width="130" height="40" rx="8" fill="#12264F"/>
+  <text x="260" y="125" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Inflation Premium (IP)</text>
+  <text x="260" y="170" font-family="sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Purchasing Power</text>
+  <text x="260" y="200" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">Expected average</text>
+  <text x="260" y="220" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">inflation rate over</text>
+  <text x="260" y="240" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">life of security</text>
+  <text x="260" y="275" font-family="sans-serif" font-size="12" font-weight="bold" fill="#12264F" text-anchor="middle">rRF = r* + IP</text>
+
+  <!-- DRP -->
+  <rect x="340" y="100" width="130" height="230" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <rect x="340" y="100" width="130" height="40" rx="8" fill="#D9780A"/>
+  <text x="405" y="125" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Default Risk (DRP)</text>
+  <text x="405" y="170" font-family="sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Credit Solvency</text>
+  <text x="405" y="200" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">Risk that borrower</text>
+  <text x="405" y="220" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">fails to pay</text>
+  <text x="405" y="240" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">interest or principal</text>
+  <text x="405" y="270" font-family="sans-serif" font-size="12" fill="#D9780A" text-anchor="middle">Govt T-bills = 0</text>
+
+  <!-- LP -->
+  <rect x="485" y="100" width="130" height="230" rx="8" fill="#FDF2F8" stroke="#DB2777" stroke-width="2"/>
+  <rect x="485" y="100" width="130" height="40" rx="8" fill="#DB2777"/>
+  <text x="550" y="125" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Liquidity (LP)</text>
+  <text x="550" y="170" font-family="sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Marketability</text>
+  <text x="550" y="200" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">Ease of converting</text>
+  <text x="550" y="220" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">to cash quickly</text>
+  <text x="550" y="240" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">at fair market price</text>
+  <text x="550" y="270" font-family="sans-serif" font-size="12" fill="#DB2777" text-anchor="middle">Thinly traded = High</text>
+
+  <!-- MRP -->
+  <rect x="630" y="100" width="130" height="230" rx="8" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+  <rect x="630" y="100" width="130" height="40" rx="8" fill="#7C3AED"/>
+  <text x="695" y="125" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Maturity Risk (MRP)</text>
+  <text x="695" y="170" font-family="sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Price Sensitivity</text>
+  <text x="695" y="200" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">Risk of price decline</text>
+  <text x="695" y="220" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">due to future interest</text>
+  <text x="695" y="240" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">rate increases</text>
+  <text x="695" y="270" font-family="sans-serif" font-size="12" fill="#7C3AED" text-anchor="middle">Longer term = Higher</text>
+
+  <!-- Total Summary Bar -->
+  <rect x="50" y="350" width="710" height="45" rx="8" fill="#12264F"/>
+  <text x="405" y="378" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Total Nominal Rate: r = r* + IP + DRP + LP + MRP</text>
+</svg>

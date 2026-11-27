@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The Comprehensive Employee Selection Sequence</text>
+  
+  <rect x="50" y="75" width="150" height="70" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="125" y="105" text-anchor="middle" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">1. Initial Screening</text>
+  <text x="125" y="128" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">CV &amp; Application check</text>
+
+  <path d="M 200 110 L 235 110" stroke="#12264F" stroke-width="2"/>
+
+  <rect x="235" y="75" width="150" height="70" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="310" y="105" text-anchor="middle" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">2. Selection Tests</text>
+  <text x="310" y="128" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Cognitive, skill, personality</text>
+
+  <path d="M 385 110 L 420 110" stroke="#12264F" stroke-width="2"/>
+
+  <rect x="420" y="75" width="150" height="70" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="495" y="105" text-anchor="middle" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">3. Interviews</text>
+  <text x="495" y="128" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Behavioral &amp; situational</text>
+
+  <path d="M 570 110 L 605 110" stroke="#12264F" stroke-width="2"/>
+
+  <rect x="605" y="75" width="150" height="70" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="680" y="105" text-anchor="middle" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">4. Reference Check</text>
+  <text x="680" y="128" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Background &amp; credential</text>
+
+  <path d="M 680 145 L 680 185" stroke="#0E9F6E" stroke-width="2"/>
+
+  <rect x="605" y="185" width="150" height="70" rx="6" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="680" y="215" text-anchor="middle" fill="#0E9F6E" font-size="14" font-weight="bold" font-family="sans-serif">5. Medical Check</text>
+  <text x="680" y="238" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Physical fitness for job</text>
+
+  <path d="M 605 220 L 570 220" stroke="#0E9F6E" stroke-width="2"/>
+
+  <rect x="420" y="185" width="150" height="70" rx="6" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="495" y="215" text-anchor="middle" fill="#0E9F6E" font-size="14" font-weight="bold" font-family="sans-serif">6. Final Decision</text>
+  <text x="495" y="238" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Hiring manager selection</text>
+
+  <path d="M 420 220 L 385 220" stroke="#D9780A" stroke-width="2"/>
+
+  <rect x="235" y="185" width="150" height="70" rx="6" fill="#D9780A"/>
+  <text x="310" y="215" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold" font-family="sans-serif">7. Job Offer</text>
+  <text x="310" y="238" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">Appointment letter</text>
+
+  <rect x="150" y="285" width="500" height="50" rx="6" fill="#12264F"/>
+  <text x="400" y="315" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold" font-family="sans-serif">Followed by Socialization, Induction, and Probationary Review</text>
+</svg>

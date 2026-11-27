@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <rect width="800" height="420" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="380" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Direct vs. Indirect Message Organizational Strategy</text>
+  
+  <!-- Left Side: Direct Strategy (Deductive) -->
+  <g transform="translate(60, 85)">
+    <rect width="310" height="290" rx="10" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect width="310" height="34" rx="10" fill="#0E9F6E"/>
+    <rect y="24" width="310" height="10" fill="#0E9F6E"/>
+    <text x="155" y="23" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">Direct (Deductive) Strategy</text>
+    <text x="155" y="55" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">Audience Expected: Pleased or Neutral</text>
+    
+    <!-- Step 1 -->
+    <rect x="25" y="70" width="260" height="45" rx="6" fill="#D1FAE5" stroke="#0E9F6E" stroke-width="1.5"/>
+    <text x="155" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#065F46">1. Main Point / Good News First</text>
+    <text x="155" y="105" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#047857">Immediate conclusion, request, or positive news</text>
+    
+    <!-- Step 2 -->
+    <rect x="25" y="130" width="260" height="60" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="155" y="152" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF">2. Necessary Details &amp; Evidence</text>
+    <text x="155" y="168" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#4B5563">Background data, specifications, explanations,</text>
+    <text x="155" y="182" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#4B5563">and supporting operational steps</text>
+    
+    <!-- Step 3 -->
+    <rect x="25" y="205" width="260" height="45" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5"/>
+    <text x="155" y="225" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#334155">3. Warm, Forward-Looking Close</text>
+    <text x="155" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#64748B">Clear deadline, goodwill appreciation statement</text>
+    
+    <text x="155" y="272" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#065F46">Use for: Routine inquiries, approvals, positive PR</text>
+  </g>
+  
+  <!-- Right Side: Indirect Strategy (Inductive) -->
+  <g transform="translate(430, 85)">
+    <rect width="310" height="290" rx="10" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <rect width="310" height="34" rx="10" fill="#D9780A"/>
+    <rect y="24" width="310" height="10" fill="#D9780A"/>
+    <text x="155" y="23" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">Indirect (Inductive) Strategy</text>
+    <text x="155" y="55" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">Audience Expected: Displeased or Resistant</text>
+    
+    <!-- Step 1 -->
+    <rect x="25" y="70" width="260" height="45" rx="6" fill="#FEF3C7" stroke="#D9780A" stroke-width="1.5"/>
+    <text x="155" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#92400E">1. Neutral Buffer Opening</text>
+    <text x="155" y="105" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#B45309">Relevant, neutral agreement without false hopes</text>
+    
+    <!-- Step 2 -->
+    <rect x="25" y="125" width="260" height="40" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="155" y="142" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#1E40AF">2. Objective Reasons &amp; Facts</text>
+    <text x="155" y="157" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#4B5563">Logical explanation precedes the negative news</text>
+    
+    <!-- Step 3 -->
+    <rect x="25" y="175" width="260" height="40" rx="6" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.5"/>
+    <text x="155" y="192" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#991B1B">3. De-emphasized Refusal / News</text>
+    <text x="155" y="207" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#DC2626">Stated clearly, paired with positive alternative</text>
+    
+    <!-- Step 4 -->
+    <rect x="25" y="225" width="260" height="35" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5"/>
+    <text x="155" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#334155">4. Positive, Constructive Close</text>
+    <text x="155" y="253" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="9" fill="#64748B">Preserves goodwill and future business partnership</text>
+    
+    <text x="155" y="275" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#92400E">Use for: Claim denials, credit rejections, price hikes</text>
+  </g>
+</svg>

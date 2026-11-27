@@ -4,7 +4,7 @@ import { useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
-export default function BbaInfoSection() {
+export default function BbaInfoSection({ content }) {
   const carouselRef = useRef(null);
 
   const scrollCarousel = (direction) => {
@@ -148,13 +148,13 @@ export default function BbaInfoSection() {
     {
       university: "Tribhuvan University (TU)",
       campus: "Faculty of Management (FOM) · Requires CMAT Entrance",
-      location: "Central Campus Kirtipur · 60+ Constituent & Affiliated Colleges",
+      location: "Central Campus Kirtipur · Constituent & Affiliated Colleges",
       code: "TU BBA",
     },
     {
       university: "Pokhara University (PU)",
       campus: "Faculty of Management Studies (FMS) · Requires PU Entrance",
-      location: "Dhungepatan, Pokhara · 40+ Affiliated Business Schools",
+      location: "Dhungepatan, Pokhara · Constituent & Affiliated Business Schools",
       code: "PU BBA",
     },
     {
@@ -166,7 +166,7 @@ export default function BbaInfoSection() {
     {
       university: "Purbanchal University (PU-East)",
       campus: "Faculty of Management Studies · Requires University Entrance",
-      location: "Main Campus, Biratnagar · 30+ Affiliated Centers",
+      location: "Main Campus, Biratnagar · Constituent & Affiliated Campuses",
       code: "PU-East BBA",
     },
   ];
@@ -320,39 +320,53 @@ export default function BbaInfoSection() {
           
           {/* Main Statement */}
           <h1 className="text-3xl sm:text-4xl lg:text-[48px] font-normal text-slate-900 tracking-[-0.02em] leading-[1.2] text-left">
-            What is BBA and why is it Nepal&apos;s most sought-after{" "}
-            <span className="font-semibold text-slate-950">
-              business degree?
-            </span>
+            {content?.heading ? (
+              content.heading
+            ) : (
+              <>
+                What is BBA and why is it Nepal&apos;s most sought-after{" "}
+                <span className="font-semibold text-slate-950">
+                  business degree?
+                </span>
+              </>
+            )}
           </h1>
 
           {/* Three Clean Editorial Paragraphs on BBA, Scope in Nepal & Practical Edge */}
           <div className="mt-8 sm:mt-10 space-y-6 text-base sm:text-[17px] text-slate-600 leading-relaxed font-normal max-w-4xl">
-            <p>
-              The <strong>Bachelor of Business Administration (BBA)</strong> is a 4-year, 8-semester
-              professional undergraduate degree designed to develop executive managerial competence,
-              financial acumen, and strategic problem-solving abilities. Unlike conventional annual
-              programs, BBA operates on a rigorous semester system that blends academic theory with
-              practical case studies, business simulations, term papers, corporate presentations,
-              and a compulsory capstone internship defense.
-            </p>
+            {Array.isArray(content?.paragraphs) && content.paragraphs.length > 0 ? (
+              content.paragraphs.map((p, idx) => (
+                <p key={idx}>{p}</p>
+              ))
+            ) : (
+              <>
+                <p>
+                  The <strong>Bachelor of Business Administration (BBA)</strong> is a 4-year, 8-semester
+                  professional undergraduate degree designed to develop executive managerial competence,
+                  financial acumen, and strategic problem-solving abilities. Unlike conventional annual
+                  programs, BBA operates on a rigorous semester system that blends academic theory with
+                  practical case studies, business simulations, term papers, corporate presentations,
+                  and a compulsory capstone internship defense.
+                </p>
 
-            <p>
-              In the context of Nepal, BBA has emerged as the premier gateway into the corporate
-              world. Nepal&apos;s rapidly growing commercial banking network (&apos;A&apos; Class banks),
-              booming fintech landscape (eSewa, Khalti, IME Pay), telecommunication leaders (Ncell,
-              NTC), FMCG conglomerates (Unilever Nepal, Surya Nepal, Chaudhary Group), and rising
-              startup ecosystem heavily recruit BBA graduates for their communication confidence,
-              analytical mindset, and day-one workplace readiness.
-            </p>
+                <p>
+                  In the context of Nepal, BBA has emerged as the premier gateway into the corporate
+                  world. Nepal&apos;s rapidly growing commercial banking network (&apos;A&apos; Class banks),
+                  booming fintech landscape (eSewa, Khalti, IME Pay), telecommunication leaders (Ncell,
+                  NTC), FMCG conglomerates (Unilever Nepal, Surya Nepal, Chaudhary Group), and rising
+                  startup ecosystem heavily recruit BBA graduates for their communication confidence,
+                  analytical mindset, and day-one workplace readiness.
+                </p>
 
-            <p>
-              Beyond immediate corporate placement, the BBA degree provides an international
-              academic foundation. Graduates possess the exact credit-hour standards (120–126
-              credits) required for premier global Master of Business Administration (MBA) and
-              specialized Master of Science (MS) programs across top universities in Nepal, the US,
-              the UK, Canada, Australia, and Europe.
-            </p>
+                <p>
+                  Beyond immediate corporate placement, the BBA degree provides an international
+                  academic foundation. Graduates possess the exact credit-hour standards (120–126
+                  credits) required for premier global Master of Business Administration (MBA) and
+                  specialized Master of Science (MS) programs across top universities in Nepal, the US,
+                  the UK, Canada, Australia, and Europe.
+                </p>
+              </>
+            )}
           </div>
         </div>
       </div>
@@ -363,7 +377,7 @@ export default function BbaInfoSection() {
       <div className="border-t border-slate-100/80 pt-10 pb-12 sm:pb-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-center text-[11px] sm:text-xs font-semibold tracking-[0.22em] text-slate-600 uppercase mb-8">
-            OFFERED UNDER NEPAL&apos;S 4 LEADING UNIVERSITIES & 150+ BUSINESS SCHOOLS
+            OFFERED UNDER NEPAL&apos;S 4 LEADING UNIVERSITIES
           </p>
 
           {/* University & Business School Logos */}
@@ -376,8 +390,8 @@ export default function BbaInfoSection() {
             </div>
 
             <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 relative shrink-0 rounded-full overflow-hidden">
-                <Image src="/pu-logo.jpg" alt="Pokhara University" fill className="object-cover" />
+              <div className="w-8 h-8 relative shrink-0">
+                <Image src="/logos/pokhara-university.svg" alt="Pokhara University" fill className="object-contain" />
               </div>
               <span className="text-xs sm:text-sm font-bold tracking-tight text-slate-700">Pokhara University</span>
             </div>
@@ -390,8 +404,8 @@ export default function BbaInfoSection() {
             </div>
 
             <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 relative shrink-0 rounded-full overflow-hidden">
-                <Image src="/purbanchal-logo.png" alt="Purbanchal University" fill className="object-cover" />
+              <div className="w-8 h-8 relative shrink-0">
+                <Image src="/purbanchal-logo.png" alt="Purbanchal University" fill className="object-contain" />
               </div>
               <span className="text-xs sm:text-sm font-bold tracking-tight text-slate-700">Purbanchal University</span>
             </div>

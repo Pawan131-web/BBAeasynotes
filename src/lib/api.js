@@ -9,6 +9,12 @@ const SLUG_REGEX = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const ALLOWED_SORTS = new Set(["recommended", "files", "title"]);
 const ALLOWED_NOTICE_TYPES = new Set(["notice", "story"]);
 const ALLOWED_MESSAGE_TYPES = new Set(["contact", "request"]);
+const ALLOWED_RESOURCE_TYPES = new Set([
+  "syllabus",
+  "past_paper",
+  "model_paper",
+  "student_note",
+]);
 
 function isServer() {
   return typeof window === "undefined";
@@ -36,6 +42,50 @@ export function isSafeHttpUrl(value) {
     return parsed.protocol === "http:" || parsed.protocol === "https:";
   } catch {
     return false;
+  }
+}
+
+/**
+ * Normalizes a resource URL for deduplication.
+ * Strips protocol/host differences, trailing slashes, and tracking query params.
+ * For Google Drive links, isolates the file ID so different share formats match.
+ */
+export function normalizeResourceUrl(rawUrl) {
+  if (!rawUrl || typeof rawUrl !== "string") return "";
+  const trimmed = rawUrl.trim();
+  try {
+    const parsed = new URL(trimmed);
+    const host = parsed.hostname.toLowerCase();
+
+    // Google Drive file ID extraction
+    if (host.includes("drive.google.com") || host.includes("docs.google.com")) {
+      const fileMatch = parsed.pathname.match(/\/file\/d\/([a-zA-Z0-9_-]+)/);
+      if (fileMatch) {
+        return `https://drive.google.com/file/d/${fileMatch[1]}`;
+      }
+      const idParam = parsed.searchParams.get("id");
+      if (idParam) {
+        return `https://drive.google.com/file/d/${idParam}`;
+      }
+    }
+
+    const protocol = parsed.protocol.toLowerCase();
+    const pathname = parsed.pathname.replace(/\/+$/, "") || "/";
+    const searchParams = new URLSearchParams(parsed.search);
+    const trackingParams = [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content",
+      "usp",
+      "ref",
+    ];
+    trackingParams.forEach((p) => searchParams.delete(p));
+    const search = searchParams.toString() ? `?${searchParams.toString()}` : "";
+    return `${protocol}//${host}${pathname}${search}`;
+  } catch {
+    return trimmed.toLowerCase().replace(/\/+$/, "");
   }
 }
 
@@ -90,15 +140,21 @@ async function request(path, { method = "GET", body, revalidateSeconds, signal: 
       method,
       headers: {
         Accept: "application/json",
+        Connection: "keep-alive",
         ...(body !== undefined ? { "Content-Type": "application/json" } : {}),
       },
       ...(body !== undefined ? { body: JSON.stringify(body) } : {}),
       signal: controller.signal,
     };
 
-    // Cache server-side GET requests for 60s using Next.js's extended fetch API
-    if (isServer() && method === "GET" && revalidateSeconds) {
-      options.next = { revalidate: revalidateSeconds };
+    // Cache server-side GET requests using Next.js extended fetch API
+    if (isServer() && method === "GET") {
+      options.keepalive = true;
+      if (typeof revalidateSeconds === "number" && revalidateSeconds > 0) {
+        options.next = { revalidate: revalidateSeconds };
+      } else if (revalidateSeconds === 0) {
+        options.cache = "no-store";
+      }
     }
 
     const res = await fetch(url, options);
@@ -128,7 +184,7 @@ async function request(path, { method = "GET", body, revalidateSeconds, signal: 
     }
 
     return {
-      data: json?.data ?? null,
+      data: json?.data !== undefined ? json.data : (json && typeof json === "object" ? json : null),
       meta: json?.meta ?? null,
       error: null,
       status: res.status,
@@ -189,6 +245,13 @@ export async function getSubjects(params = {}, options = {}) {
       return errorResult("Domain filter is too long.", 400);
     }
     if (domain) qs.set("domain", domain);
+  }
+
+  if (params.program !== undefined && params.program !== "") {
+    if (typeof params.program === "string") {
+      const prog = params.program.trim().toLowerCase();
+      if (prog) qs.set("program", prog);
+    }
   }
 
   if (params.search !== undefined && params.search !== "") {
@@ -261,9 +324,75 @@ export async function getUnit(slug, unitNumber) {
     `/subjects/${encodeURIComponent(slug.trim())}/units/${encodeURIComponent(String(num))}`,
     {
       method: "GET",
-      revalidateSeconds: 60,
+      revalidateSeconds: 300,
     },
   );
+}
+
+export const RESOURCES_API_READY = true;
+
+/**
+ * GET /api/resources
+ * Supported params: type, university, semester, search, page, limit
+ */
+export async function getResources(params = {}, options = {}) {
+  const qs = new URLSearchParams();
+
+  if (params.type !== undefined && params.type !== "") {
+    if (typeof params.type !== "string" || !ALLOWED_RESOURCE_TYPES.has(params.type.trim())) {
+      return errorResult("Invalid resource type.", 400);
+    }
+    qs.set("type", params.type.trim());
+  }
+
+  if (params.university !== undefined && params.university !== "") {
+    if (!isValidSlug(params.university)) {
+      return errorResult("Invalid university filter.", 400);
+    }
+    qs.set("university", params.university.trim());
+  }
+
+  if (params.semester !== undefined && params.semester !== "") {
+    const sem = parseSemester(params.semester);
+    if (sem === null) {
+      return errorResult("Semester must be between 1 and 8.", 400);
+    }
+    qs.set("semester", String(sem));
+  }
+
+  if (params.search !== undefined && params.search !== "") {
+    if (typeof params.search !== "string") {
+      return errorResult("Invalid search query.", 400);
+    }
+    const search = params.search.trim();
+    if (search.length > 100) {
+      return errorResult("Search query must be 100 characters or fewer.", 400);
+    }
+    if (search) qs.set("search", search);
+  }
+
+  if (params.page !== undefined && params.page !== "") {
+    const page = parsePositiveInt(params.page);
+    if (page === null) {
+      return errorResult("Page must be a positive integer.", 400);
+    }
+    qs.set("page", String(page));
+  }
+
+  if (params.limit !== undefined && params.limit !== "") {
+    const limit = parsePositiveInt(params.limit);
+    if (limit === null || limit > 50) {
+      return errorResult("Limit must be between 1 and 50.", 400);
+    }
+    qs.set("limit", String(limit));
+  }
+
+  const query = qs.toString();
+  return request(query ? `/resources?${query}` : "/resources", {
+    method: "GET",
+    revalidateSeconds: 60,
+    signal: options?.signal,
+  });
 }
 
 /**
@@ -328,3 +457,148 @@ export async function sendMessage(payload) {
     body: { type, name, email, message, website },
   });
 }
+
+/**
+ * GET /api/settings
+ * Public site settings (announcement, contact, featureFlags).
+ * Server-side calls cached for 60 seconds.
+ */
+export async function getSettings() {
+  return request("/settings", {
+    method: "GET",
+    revalidateSeconds: 60,
+  });
+}
+
+/**
+ * GET /api/content
+ * Public site content blocks.
+ * Server-side calls cached for 60 seconds.
+ */
+export async function getContent() {
+  return request("/content", {
+    method: "GET",
+    revalidateSeconds: 60,
+  });
+}
+
+const PAPERS_UNI_SLUG_MAP = {
+  tu: "tribhuvan-university",
+  "tribhuvan-university": "tribhuvan-university",
+  pu: "pokhara-university",
+  "pokhara-university": "pokhara-university",
+  ku: "kathmandu-university",
+  "kathmandu-university": "kathmandu-university",
+  purbanchal: "purbanchal-university",
+  "pu-east": "purbanchal-university",
+  "purbanchal-university": "purbanchal-university",
+};
+
+/**
+ * GET /api/papers/summary?university=<slug>
+ * Returns question paper counts per semester for published papers and subjects.
+ * Server-side calls cached for 60 seconds.
+ * Never throws, returning empty data on failure; never mocks data.
+ */
+export async function getPapersSummary(universitySlug, options = {}) {
+  const raw = typeof universitySlug === "string" ? universitySlug.trim().toLowerCase() : "";
+  const slug = PAPERS_UNI_SLUG_MAP[raw] || raw;
+
+  const emptyData = {
+    university: slug || "",
+    semesters: {
+      1: { past: 0, model: 0, total: 0 },
+      2: { past: 0, model: 0, total: 0 },
+      3: { past: 0, model: 0, total: 0 },
+      4: { past: 0, model: 0, total: 0 },
+      5: { past: 0, model: 0, total: 0 },
+      6: { past: 0, model: 0, total: 0 },
+      7: { past: 0, model: 0, total: 0 },
+      8: { past: 0, model: 0, total: 0 },
+    },
+    total: 0,
+  };
+
+  if (!slug || !isValidSlug(slug)) {
+    return {
+      data: emptyData,
+      meta: null,
+      error: "Invalid university slug.",
+      status: 400,
+    };
+  }
+
+  const result = await request(`/papers/summary?university=${encodeURIComponent(slug)}`, {
+    method: "GET",
+    revalidateSeconds: 60,
+    ...options,
+  });
+
+  if (result.error || !result.data) {
+    return {
+      data: emptyData,
+      meta: null,
+      error: result.error,
+      status: result.status,
+    };
+  }
+
+  return result;
+}
+
+/**
+ * GET /api/papers/semester?university=<slug>&semester=<1-8>
+ * Returns published past and model papers for published subjects in the specified semester.
+ * Server-side calls cached for 60 seconds.
+ * Never throws, returning empty data on failure; never mocks data.
+ */
+export async function getPapersSemester(universitySlug, semester, options = {}) {
+  const raw = typeof universitySlug === "string" ? universitySlug.trim().toLowerCase() : "";
+  const slug = PAPERS_UNI_SLUG_MAP[raw] || raw;
+  const sem = parseSemester(semester);
+
+  const emptyData = {
+    counts: { past: 0, model: 0 },
+    past: [],
+    model: [],
+  };
+
+  if (!slug || !isValidSlug(slug)) {
+    return {
+      data: emptyData,
+      meta: null,
+      error: "Invalid university slug.",
+      status: 400,
+    };
+  }
+
+  if (sem === null) {
+    return {
+      data: emptyData,
+      meta: null,
+      error: "Semester must be between 1 and 8.",
+      status: 400,
+    };
+  }
+
+  const result = await request(
+    `/papers/semester?university=${encodeURIComponent(slug)}&semester=${encodeURIComponent(sem)}`,
+    {
+      method: "GET",
+      revalidateSeconds: 60,
+      ...options,
+    },
+  );
+
+  if (result.error || !result.data) {
+    return {
+      data: emptyData,
+      meta: null,
+      error: result.error,
+      status: result.status,
+    };
+  }
+
+  return result;
+}
+

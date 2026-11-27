@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Financial Ratio Classification Framework</text>
+  <text x="400" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">The five core categories of financial statement diagnostic ratios</text>
+
+  <rect x="50" y="95" width="125" height="240" rx="6" fill="#EEF2F6" stroke="#12264F" stroke-width="2"/>
+  <text x="112" y="125" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">1. Liquidity</text>
+  <text x="112" y="150" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">Short-Term Solvency</text>
+  <text x="112" y="185" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Current Ratio</text>
+  <text x="112" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Quick (Acid-Test)</text>
+  <text x="112" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Cash Ratio</text>
+  <text x="112" y="280" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="bold" fill="#12264F">Target: ~2.0x (CR)</text>
+
+  <rect x="190" y="95" width="125" height="240" rx="6" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="252" y="125" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">2. Activity</text>
+  <text x="252" y="150" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#065F46">Asset Management</text>
+  <text x="252" y="185" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Inventory Turnover</text>
+  <text x="252" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Days Sales (DSO)</text>
+  <text x="252" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Total Asset Turn</text>
+  <text x="252" y="280" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="bold" fill="#0E9F6E">Efficiency Metric</text>
+
+  <rect x="330" y="95" width="125" height="240" rx="6" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+  <text x="392" y="125" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#D9780A">3. Leverage</text>
+  <text x="392" y="150" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#92400E">Debt Management</text>
+  <text x="392" y="185" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Debt Ratio</text>
+  <text x="392" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Debt-to-Equity</text>
+  <text x="392" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Times Interest (TIE)</text>
+  <text x="392" y="280" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="bold" fill="#D9780A">Solvency &amp; Risk</text>
+
+  <rect x="470" y="95" width="125" height="240" rx="6" fill="#EEF2F6" stroke="#12264F" stroke-width="2"/>
+  <text x="532" y="125" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">4. Profitability</text>
+  <text x="532" y="150" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">Operating Success</text>
+  <text x="532" y="185" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Operating Margin</text>
+  <text x="532" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Net Profit Margin</text>
+  <text x="532" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• ROA and ROE</text>
+  <text x="532" y="280" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="bold" fill="#12264F">Bottom Line Yield</text>
+
+  <rect x="610" y="95" width="140" height="240" rx="6" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="680" y="125" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">5. Market Value</text>
+  <text x="680" y="150" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#065F46">Investor Valuation</text>
+  <text x="680" y="185" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Price-Earnings (P/E)</text>
+  <text x="680" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Market-to-Book</text>
+  <text x="680" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Dividend Yield</text>
+  <text x="680" y="280" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="bold" fill="#0E9F6E">Market Sentiment</text>
+
+  <rect x="50" y="360" width="700" height="60" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="400" y="385" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">Golden Rule of Financial Ratio Analysis:</text>
+  <text x="400" y="405" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">A single ratio is meaningless in isolation; it must be benchmarked over time (trend) or across industry peers.</text>
+</svg>

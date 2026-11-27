@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">Environmental Analysis &amp; Scanning Process</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Continuous Sensing, Tracking, Forecasting, and Strategic Assessment</text>
+  
+  <g transform="translate(50, 120)">
+    <rect x="20" y="30" width="150" height="90" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <text x="95" y="70" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">1. Scanning</text>
+    <text x="95" y="92" font-family="system-ui, sans-serif" font-size="11" fill="#64748B" text-anchor="middle">Detect Early Signals</text>
+    
+    <rect x="200" y="30" width="150" height="90" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="275" y="70" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">2. Monitoring</text>
+    <text x="275" y="92" font-family="system-ui, sans-serif" font-size="11" fill="#64748B" text-anchor="middle">Track Key Trends</text>
+    
+    <rect x="380" y="30" width="150" height="90" rx="8" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <text x="455" y="70" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">3. Forecasting</text>
+    <text x="455" y="92" font-family="system-ui, sans-serif" font-size="11" fill="#64748B" text-anchor="middle">Project Trajectories</text>
+    
+    <rect x="560" y="30" width="150" height="90" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <text x="635" y="70" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">4. Assessing</text>
+    <text x="635" y="92" font-family="system-ui, sans-serif" font-size="11" fill="#64748B" text-anchor="middle">Strategic Impacts</text>
+    
+    <path d="M 170 75 L 200 75" stroke="#64748B" stroke-width="2"/>
+    <path d="M 350 75 L 380 75" stroke="#64748B" stroke-width="2"/>
+    <path d="M 530 75 L 560 75" stroke="#64748B" stroke-width="2"/>
+  </g>
+  <rect x="180" y="380" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="405" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">The Four-Stage Environmental Scanning Methodology</text>
+
+</svg>

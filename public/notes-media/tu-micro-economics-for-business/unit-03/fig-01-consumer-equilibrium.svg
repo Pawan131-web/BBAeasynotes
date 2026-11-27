@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#FFFFFF"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F">Consumer Equilibrium via Indifference Curve and Budget Line</text>
+  <line x1="120" y1="400" x2="720" y2="400" stroke="#12264F" stroke-width="3"/>
+  <polygon points="728,400 716,394 716,406" fill="#12264F"/>
+  <text x="660" y="430" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F">Good X (Units)</text>
+  <line x1="120" y1="400" x2="120" y2="70" stroke="#12264F" stroke-width="3"/>
+  <polygon points="120,62 114,74 126,74" fill="#12264F"/>
+  <text x="45" y="90" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F">Good Y</text>
+  <line x1="120" y1="120" x2="620" y2="400" stroke="#D9780A" stroke-width="3.5"/>
+  <text x="80" y="125" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#D9780A">M / Py</text>
+  <text x="615" y="425" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#D9780A">M / Px</text>
+  <path d="M 170 360 Q 280 250 480 230" stroke="#12264F" stroke-width="2.5" fill="none"/>
+  <text x="490" y="235" font-family="system-ui, sans-serif" font-size="14" fill="#12264F">IC 1</text>
+  <path d="M 190 320 Q 345 225 560 200" stroke="#0E9F6E" stroke-width="3.5" fill="none"/>
+  <text x="570" y="205" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E">IC 2 (Optimal)</text>
+  <path d="M 230 290 Q 420 180 640 160" stroke="#12264F" stroke-width="2.5" fill="none"/>
+  <text x="650" y="165" font-family="system-ui, sans-serif" font-size="14" fill="#12264F">IC 3 (Unattainable)</text>
+  <circle cx="370" cy="260" r="7" fill="#12264F"/>
+  <text x="385" y="255" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F">Equilibrium E</text>
+  <line x1="120" y1="260" x2="370" y2="260" stroke="#12264F" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="85" y="265" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F">Y*</text>
+  <line x1="370" y1="260" x2="370" y2="400" stroke="#12264F" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="365" y="425" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F">X*</text>
+  <text x="400" y="465" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#12264F">Figure 3.1: Tangency condition where MRS(xy) equals the price ratio Px / Py</text>
+</svg>

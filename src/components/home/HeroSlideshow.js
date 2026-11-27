@@ -39,7 +39,7 @@ const SLIDES = [
     },
     featureBadge: {
       icon: "document",
-      line1: "Topper Verified",
+      line1: "Organized",
       line2: "Exam Solutions",
     },
     image: "/slide-materials.jpg",

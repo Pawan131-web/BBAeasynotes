@@ -1,12 +1,13 @@
-import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import "katex/dist/katex.min.css";
 import { getSubject, getUnit } from "@/lib/api";
 import { extractMarkdownToc, computeReadingTimeMinutes } from "@/lib/markdown";
 import MarkdownContent from "@/components/notes/MarkdownContent";
 import UniversalNotesReader from "@/components/notes/UniversalNotesReader";
+import PdfNotesViewer from "@/components/notes/PdfNotesViewer";
 import ErrorState from "@/components/ErrorState";
-import LoadingSkeleton from "@/components/LoadingSkeleton";
+import { buildPageMetadata, DEFAULT_DESCRIPTION } from "@/lib/metadata";
 
 export const instant = false;
 
@@ -36,36 +37,51 @@ export async function generateMetadata({ params, searchParams }) {
   const unitNumber = parseUnitParam(sp?.unit);
 
   if (unitNumber === null) {
-    return {
-      title: "Unit Not Found — BBA Easy Notes",
-      description: "The requested BBA study notes unit could not be found.",
-    };
+    return buildPageMetadata({
+      title: "Unit Not Found",
+      description: DEFAULT_DESCRIPTION,
+      robots: { index: false, follow: false },
+    });
   }
 
   const { data: unit, status } = await getUnit(slug, unitNumber);
 
   if (!unit) {
-    return {
-      title:
-        status === 404 || status === 400
-          ? "Notes Not Found — BBA Easy Notes"
-          : "Study Notes Reader — BBA Easy Notes",
-      description: "Read structured BBA study notes for Nepali universities.",
-    };
+    const isMissing = status === 404 || status === 400;
+    return buildPageMetadata({
+      title: isMissing ? "Notes Not Found" : "Study Notes Reader",
+      description: DEFAULT_DESCRIPTION,
+      robots: isMissing ? { index: false, follow: false } : undefined,
+    });
   }
 
-  const subjectName = unit.subject?.name || "BBA Study Notes";
-  const description =
-    unit.summary ||
-    `Read Unit ${unit.unitNumber}: ${unit.title} from ${subjectName} on BBA Easy Notes.`;
+  const subjectName = unit.subject?.name?.trim();
+  const subjectSemester = unit.subject?.semester;
+  const unitLabel = `Unit ${unit.unitNumber}: ${unit.title}`;
+  const pageTitle = subjectName ? `${unitLabel} — ${subjectName}` : unitLabel;
 
-  return {
-    title: `Unit ${unit.unitNumber}: ${unit.title} — ${subjectName} | BBA Easy Notes`,
+  let description = unit.summary?.trim();
+  if (!description) {
+    if (subjectName) {
+      const semText = subjectSemester ? ` (Semester ${subjectSemester})` : "";
+      description = `${unitLabel} — ${subjectName}${semText} on BBA Easy Notes.`;
+    } else {
+      description = `${unitLabel} on BBA Easy Notes.`;
+    }
+  }
+
+  const canonicalPath = `/notes/${encodeURIComponent(
+    unit.subject?.slug || slug
+  )}/read?unit=${unit.unitNumber}`;
+
+  return buildPageMetadata({
+    title: pageTitle,
     description,
-  };
+    path: canonicalPath,
+  });
 }
 
-async function NotesReaderLoader({ params, searchParams }) {
+export default async function NotesReaderPage({ params, searchParams }) {
   const { slug } = await params;
   const sp = await searchParams;
   const unitNumber = parseUnitParam(sp?.unit);
@@ -111,8 +127,27 @@ async function NotesReaderLoader({ params, searchParams }) {
 
   const subject = subjectRes.data;
   const unit = unitRes.data;
-  const toc = extractMarkdownToc(unit.content);
-  const readingTimeMinutes = computeReadingTimeMinutes(unit.content);
+
+  const isPdf =
+    typeof unit.content === "string" &&
+    (unit.content.startsWith("pdf:") ||
+      unit.content.trim().startsWith("/notes-pdf/") ||
+      unit.content.includes(".pdf"));
+
+  let pdfUrl = "";
+  if (isPdf) {
+    if (unit.content.startsWith("pdf:")) {
+      pdfUrl = unit.content.replace(/^pdf:/, "").trim();
+    } else if (unit.content.trim().startsWith("/notes-pdf/")) {
+      pdfUrl = unit.content.trim();
+    } else {
+      const match = unit.content.match(/(\/notes-pdf\/[^\s\)]+\.pdf)/);
+      pdfUrl = match ? match[1] : unit.content.trim();
+    }
+  }
+
+  const toc = isPdf ? [] : extractMarkdownToc(unit.content);
+  const readingTimeMinutes = isPdf ? 15 : computeReadingTimeMinutes(unit.content);
 
   return (
     <UniversalNotesReader
@@ -121,39 +156,16 @@ async function NotesReaderLoader({ params, searchParams }) {
       toc={toc}
       readingTimeMinutes={readingTimeMinutes}
     >
-      <MarkdownContent content={unit.content} />
+      {isPdf ? (
+        <PdfNotesViewer
+          pdfUrl={pdfUrl}
+          title={unit.title}
+          unitNumber={unit.unitNumber}
+          subject={subject}
+        />
+      ) : (
+        <MarkdownContent content={unit.content} />
+      )}
     </UniversalNotesReader>
-  );
-}
-
-function NotesReaderFallback() {
-  return (
-    <div className="bg-white min-h-screen py-8 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-[260px_1fr_260px] gap-8">
-        <div className="hidden lg:block space-y-3">
-          <div className="h-6 w-32 rounded bg-slate-200/80 animate-pulse" />
-          <div className="h-4 w-48 rounded bg-slate-200/60 animate-pulse" />
-          <div className="h-4 w-44 rounded bg-slate-200/60 animate-pulse" />
-          <div className="h-4 w-40 rounded bg-slate-200/60 animate-pulse" />
-        </div>
-        <div className="space-y-4 max-w-3xl w-full mx-auto">
-          <div className="h-10 w-3/4 rounded-lg bg-slate-200/80 animate-pulse" />
-          <div className="h-5 w-1/2 rounded bg-slate-200/60 animate-pulse" />
-          <LoadingSkeleton variant="list" count={5} />
-        </div>
-        <div className="hidden xl:block space-y-4">
-          <div className="h-44 rounded-xl bg-slate-100 border border-slate-200/80 animate-pulse" />
-          <div className="h-36 rounded-xl bg-slate-100 border border-slate-200/80 animate-pulse" />
-        </div>
-      </div>
-    </div>
-  );
-}
-
-export default function NotesReaderPage({ params, searchParams }) {
-  return (
-    <Suspense fallback={<NotesReaderFallback />}>
-      <NotesReaderLoader params={params} searchParams={searchParams} />
-    </Suspense>
   );
 }

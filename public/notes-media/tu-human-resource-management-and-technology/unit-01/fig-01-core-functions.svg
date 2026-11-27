@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The Core Functions of Strategic HRM</text>
+  
+  <rect x="250" y="65" width="300" height="50" rx="8" fill="#12264F"/>
+  <text x="400" y="96" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold" font-family="sans-serif">Organizational Strategy &amp; Goals</text>
+
+  <path d="M 400 115 L 130 170" stroke="#12264F" stroke-width="2"/>
+  <path d="M 400 115 L 310 170" stroke="#12264F" stroke-width="2"/>
+  <path d="M 400 115 L 490 170" stroke="#12264F" stroke-width="2"/>
+  <path d="M 400 115 L 670 170" stroke="#12264F" stroke-width="2"/>
+
+  <rect x="40" y="175" width="180" height="130" rx="8" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="130" y="205" text-anchor="middle" fill="#0E9F6E" font-size="15" font-weight="bold" font-family="sans-serif">1. Acquisition</text>
+  <text x="130" y="235" text-anchor="middle" fill="#12264F" font-size="13" font-family="sans-serif">• HR Planning</text>
+  <text x="130" y="260" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Recruitment</text>
+  <text x="130" y="285" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Selection &amp; Socialization</text>
+
+  <rect x="225" y="175" width="170" height="130" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="310" y="205" text-anchor="middle" fill="#12264F" font-size="15" font-weight="bold" font-family="sans-serif">2. Development</text>
+  <text x="310" y="235" text-anchor="middle" fill="#12264F" font-size="13" font-family="sans-serif">• Employee Training</text>
+  <text x="310" y="260" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Exec Development</text>
+  <text x="310" y="285" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Career Planning</text>
+
+  <rect x="405" y="175" width="170" height="130" rx="8" fill="#F4F8FA" stroke="#D9780A" stroke-width="2"/>
+  <text x="490" y="205" text-anchor="middle" fill="#D9780A" font-size="15" font-weight="bold" font-family="sans-serif">3. Utilization</text>
+  <text x="490" y="235" text-anchor="middle" fill="#12264F" font-size="13" font-family="sans-serif">• Motivation &amp; Job Design</text>
+  <text x="490" y="260" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Performance Appraisal</text>
+  <text x="490" y="285" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Rewards &amp; Compensation</text>
+
+  <rect x="585" y="175" width="175" height="130" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="672" y="205" text-anchor="middle" fill="#12264F" font-size="15" font-weight="bold" font-family="sans-serif">4. Maintenance</text>
+  <text x="672" y="235" text-anchor="middle" fill="#12264F" font-size="13" font-family="sans-serif">• Labor Relations</text>
+  <text x="672" y="260" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Health &amp; Safety</text>
+  <text x="672" y="285" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Employee Retention</text>
+
+  <rect x="180" y="325" width="440" height="40" rx="6" fill="#0E9F6E"/>
+  <text x="400" y="350" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold" font-family="sans-serif">Outcomes: High Performance, Commitment, &amp; Retention</text>
+</svg>

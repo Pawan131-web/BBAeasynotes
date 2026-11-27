@@ -2,23 +2,28 @@ import { Suspense } from "react";
 import { getUniversities } from "@/lib/api";
 import NotesLibraryClient from "@/components/notes/NotesLibraryClient";
 import LoadingSkeleton from "@/components/LoadingSkeleton";
+import { resolvePageMetadata } from "@/lib/metadata";
 
-export const metadata = {
-  title: "BBA Notes & Study Library — BBA Easy Notes",
-  description:
-    "Browse BBA subjects, chapter notes, past papers, syllabus outlines, and model questions across Nepali universities.",
-};
+export async function generateMetadata() {
+  return resolvePageMetadata("/notes", {
+    title: "BBA Notes & Study Library",
+    description:
+      "Browse BBA subjects, chapter notes, past papers, syllabus outlines, and model questions across Nepali universities.",
+  });
+}
 
 async function NotesLibraryLoader() {
-  const { data, error } = await getUniversities();
-  const universities = Array.isArray(data) ? data : [];
+  const { data } = await getUniversities();
+  const universityCounts = {};
+  if (Array.isArray(data)) {
+    for (const u of data) {
+      if (u && typeof u.slug === "string" && typeof u.subjectCount === "number") {
+        universityCounts[u.slug] = u.subjectCount;
+      }
+    }
+  }
 
-  return (
-    <NotesLibraryClient
-      universities={universities}
-      universitiesError={error}
-    />
-  );
+  return <NotesLibraryClient universityCounts={universityCounts} />;
 }
 
 function NotesLibraryFallback() {

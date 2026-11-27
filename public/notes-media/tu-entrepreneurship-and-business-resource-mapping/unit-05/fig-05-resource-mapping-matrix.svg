@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#12264F" text-anchor="middle">Comprehensive Business Resource Mapping Matrix</text>
+  
+  <rect x="60" y="90" width="310" height="150" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="215" y="120" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0E9F6E" text-anchor="middle">Human Resources</text>
+  <text x="215" y="145" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Complementary founder skillsets</text>
+  <text x="215" y="168" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Core operational &amp; technical talent</text>
+  <text x="215" y="191" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Board of advisors &amp; industry mentors</text>
+  <text x="215" y="214" font-family="system-ui, sans-serif" font-size="12" fill="#03543F" text-anchor="middle">• Leadership &amp; organizational culture</text>
+  
+  <rect x="430" y="90" width="310" height="150" rx="8" fill="#FEF08A" stroke="#D9780A" stroke-width="2"/>
+  <text x="585" y="120" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#D9780A" text-anchor="middle">Financial Resources</text>
+  <text x="585" y="145" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Bootstrapping &amp; personal savings</text>
+  <text x="585" y="168" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Angel investors &amp; venture capital</text>
+  <text x="585" y="191" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Commercial debt &amp; credit lines</text>
+  <text x="585" y="214" font-family="system-ui, sans-serif" font-size="12" fill="#78350F" text-anchor="middle">• Government subsidized loans &amp; grants</text>
+  
+  <rect x="60" y="270" width="310" height="150" rx="8" fill="#E1EFFE" stroke="#12264F" stroke-width="2"/>
+  <text x="215" y="300" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#12264F" text-anchor="middle">Physical &amp; Tech Resources</text>
+  <text x="215" y="325" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Real estate, office, factory &amp; warehouse</text>
+  <text x="215" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Machinery, equipment &amp; tooling</text>
+  <text x="215" y="371" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Information technology infrastructure</text>
+  <text x="215" y="394" font-family="system-ui, sans-serif" font-size="12" fill="#1E429F" text-anchor="middle">• Cloud hosting &amp; proprietary software</text>
+  
+  <rect x="430" y="270" width="310" height="150" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+  <text x="585" y="300" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#64748B" text-anchor="middle">Relational &amp; Intellectual</text>
+  <text x="585" y="325" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Patents, trademarks &amp; trade secrets</text>
+  <text x="585" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Strategic supplier agreements</text>
+  <text x="585" y="371" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Channel partner distribution networks</text>
+  <text x="585" y="394" font-family="system-ui, sans-serif" font-size="12" fill="#475569" text-anchor="middle">• Brand equity &amp; social capital</text>
+  
+  <text x="400" y="450" font-family="system-ui, sans-serif" font-size="13" fill="#6B7280" text-anchor="middle">Strategic identification, acquisition, and orchestration of vital tangible and intangible enterprise assets</text>
+</svg>

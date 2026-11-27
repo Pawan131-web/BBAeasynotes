@@ -4,8 +4,21 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { NAV_LINKS } from "@/data/navigation";
 import AuthModal from "@/components/AuthModal";
+import { getSettings } from "@/lib/api";
+import { DEFAULT_PAGE_FLAGS } from "@/constants/launch";
+import "@/components/fx/fx.css";
+
+// Top navigation items: Resources is a direct link; Community included
+const HEADER_NAV_LINKS = [
+  { label: "Home", href: "/" },
+  { label: "Library", href: "/notes", navId: "library" },
+  { label: "Resources", href: "/resources", navId: "resources" },
+  { label: "BBA Info", href: "/about-bba", navId: "bbaInfo" },
+  { label: "Colleges", href: "/universities", navId: "colleges" },
+  { label: "Community", href: "/community", navId: "community" },
+  { label: "About Us", href: "/about-us", navId: "aboutUs" },
+];
 
 export default function Header() {
   const pathname = usePathname();
@@ -13,60 +26,103 @@ export default function Header() {
   const [authModal, setAuthModal] = useState({ open: false, type: "login" });
   const [isVisible, setIsVisible] = useState(true);
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isPastHero, setIsPastHero] = useState(false);
   const [prevPathname, setPrevPathname] = useState(pathname);
+  const [pageFlags, setPageFlags] = useState(DEFAULT_PAGE_FLAGS);
+  const [navigation, setNavigation] = useState({ hidden: [] });
 
-  // Reset visibility and close mobile menu on route changes during render (React recommended pattern)
+  useEffect(() => {
+    let active = true;
+    getSettings()
+      .then((res) => {
+        if (!active) return;
+        if (res?.data?.pageFlags) {
+          setPageFlags(res.data.pageFlags);
+        }
+        if (res?.data?.navigation) {
+          setNavigation(res.data.navigation);
+        }
+      })
+      .catch(() => { });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const hiddenNav = Array.isArray(navigation?.hidden) ? navigation.hidden : [];
+
+  const visibleNavLinks = HEADER_NAV_LINKS.filter((link) => {
+    if (link.navId && hiddenNav.includes(link.navId)) return false;
+    if (link.href === "/community" && pageFlags.community === false) return false;
+    if (link.href === "/support" && pageFlags.support === false) return false;
+    if (link.href === "/results" && pageFlags.results === false) return false;
+    return true;
+  });
+
+  // Reset visibility and close menus on route changes during render
   if (prevPathname !== pathname) {
     setPrevPathname(pathname);
     setIsVisible(true);
     setMobileOpen(false);
   }
 
-  // Smart auto-hiding header on scroll across all pages:
-  // - Scrolling DOWN: hides the header
-  // - Scrolling UP: reveals the header
-  // - At the very top: always visible
+  // Smart auto-hiding header on scroll across all pages + Hero detection on Home
   useEffect(() => {
     let prevScrollY = typeof window !== "undefined" ? window.scrollY : 0;
+
+    const checkHeroPosition = () => {
+      if (pathname !== "/") {
+        setIsPastHero(true);
+        return;
+      }
+      const heroEl = document.getElementById("hero-section");
+      if (!heroEl) {
+        setIsPastHero(window.scrollY > 400);
+        return;
+      }
+      const heroRect = heroEl.getBoundingClientRect();
+      const headerHeight = window.innerWidth >= 640 ? 66 : 58;
+      setIsPastHero(heroRect.bottom <= headerHeight);
+    };
 
     const handleScroll = () => {
       const currentScrollY = window.scrollY;
 
-      // Track if page is scrolled past the top threshold
       setIsScrolled(currentScrollY > 40);
+      checkHeroPosition();
 
-      // Always show header at the top of the page
       if (currentScrollY <= 40) {
         setIsVisible(true);
         prevScrollY = currentScrollY;
         return;
       }
 
-      // Do not auto-hide while mobile navigation is open
       if (mobileOpen) {
         prevScrollY = currentScrollY;
         return;
       }
 
       const diff = currentScrollY - prevScrollY;
-
-      // Ignore micro-scrolls below threshold to prevent jitter
       if (Math.abs(diff) < 8) return;
 
       if (diff > 0) {
-        // Scrolling DOWN -> hide header
         setIsVisible(false);
       } else {
-        // Scrolling UP -> reveal header
         setIsVisible(true);
       }
 
       prevScrollY = currentScrollY;
     };
 
+    checkHeroPosition();
     window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, [mobileOpen]);
+    window.addEventListener("resize", checkHeroPosition, { passive: true });
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("resize", checkHeroPosition);
+    };
+  }, [mobileOpen, pathname]);
 
   const handleOpenAuth = (type) => {
     setAuthModal({ open: true, type });
@@ -84,33 +140,34 @@ export default function Header() {
     return pathname.startsWith(href);
   };
 
-  // Hide header on results page and notes reader page
+  // Hide header on results page, notes reader page, and past questions reader page
   if (
     pathname === "/results" ||
     pathname === "/result" ||
-    pathname?.includes("/read")
+    pathname?.includes("/read") ||
+    /^\/resources\/past-questions\/[^/]+\/[^/]+/.test(pathname)
   ) {
     return null;
   }
 
   const isHome = pathname === "/";
+  const isHeroStyle = isHome && !isPastHero;
 
   return (
     <>
       <header
-        className={`sticky top-0 z-40 transition-transform duration-300 ease-in-out ${
-          isVisible ? "translate-y-0" : "-translate-y-full"
-        } ${
-          isHome
+        className={`sticky top-0 z-40 transition-all duration-300 ease-in-out ${isVisible ? "translate-y-0" : "-translate-y-full"
+          } ${isHeroStyle
             ? isScrolled
               ? "bg-slate-950/85 backdrop-blur-xl border-b border-white/10 shadow-[0_10px_30px_rgba(0,0,0,0.5)] text-white"
               : "bg-transparent border-b-0 shadow-none text-white"
             : "bg-white/95 backdrop-blur-xl border-b border-border text-text-main shadow-xs"
-        }`}
+          }`}
       >
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-[58px] sm:h-[66px] gap-4">
-            {/* Left: Logo + Brand Name (clean white text like Winzy) */}
+          <div className="flex items-center justify-between h-[58px] sm:h-[66px] gap-2 lg:gap-4">
+
+            {/* 1. Left: Logo + Brand Name */}
             <Link
               href="/"
               className="flex items-center gap-2.5 sm:gap-3 shrink-0 py-1 group"
@@ -124,31 +181,30 @@ export default function Header() {
                 priority
               />
               <span
-                className={`font-bold text-[18px] sm:text-[19px] tracking-tight leading-none ${
-                  isHome ? "text-white" : "text-slate-900"
-                }`}
+                className={`font-bold text-[17px] sm:text-[19px] tracking-tight leading-none transition-colors duration-200 ${isHeroStyle ? "text-white" : "text-slate-900"
+                  }`}
               >
-                BBA <span className={isHome ? "text-white/90" : "text-slate-700"}>Easy Notes</span>
+                BBA <span className={isHeroStyle ? "text-white/90" : "text-slate-700"}>Easy Notes</span>
               </span>
             </Link>
 
-            {/* Center: Desktop Navigation (clean minimalist links like Winzy) */}
-            <nav className="hidden md:flex items-center gap-2 lg:gap-4">
-              {NAV_LINKS.map((link) => {
+            {/* 2. Center: Desktop Navigation (Zero overflow at 1280 & 1024, collapses gracefully on <= 1023px) */}
+            <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
+              {visibleNavLinks.map((link) => {
                 const isActive = checkIsActive(link.href);
+
                 return (
                   <Link
                     key={link.href}
                     href={link.href}
-                    className={`px-3 py-1.5 rounded-full text-[14px] lg:text-[15px] transition-colors whitespace-nowrap ${
-                      isActive
-                        ? isHome
-                          ? "text-white font-bold"
-                          : "bg-syllabus-light text-syllabus font-semibold"
-                        : isHome
-                          ? "text-white/75 font-medium hover:text-white transition-colors"
-                          : "text-text-main font-medium hover:text-navy hover:bg-bg-light"
-                    }`}
+                    className={`px-2.5 xl:px-3 py-1.5 rounded-full text-[13.5px] xl:text-[14.5px] transition-colors whitespace-nowrap ${isActive
+                      ? isHeroStyle
+                        ? "text-white font-bold"
+                        : "bg-syllabus-light text-syllabus font-semibold"
+                      : isHeroStyle
+                        ? "text-white/75 font-medium hover:text-white transition-colors"
+                        : "text-text-main font-medium hover:text-navy hover:bg-bg-light"
+                      }`}
                   >
                     {link.label}
                   </Link>
@@ -156,66 +212,89 @@ export default function Header() {
               })}
             </nav>
 
-            {/* Right: Search Magnifier + Log in + Sign up (clean solid white pill like Winzy) */}
-            <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+            {/* 3. Right: Search + Support Heart (with gentle pulse) + Log in + Sign up */}
+            <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+
               {/* Search magnifier icon */}
-              <Link
-                href="/search"
-                className={`inline-flex items-center justify-center p-2 rounded-full transition-colors ${
-                  isHome
+              {!hiddenNav.includes("search") && (
+                <Link
+                  href="/notes"
+                  className={`inline-flex items-center justify-center p-2 rounded-full transition-colors ${isHeroStyle
                     ? "text-white/80 hover:text-white hover:bg-white/10"
                     : "text-text-main hover:text-navy hover:bg-bg-light"
-                }`}
-                aria-label="Search"
-                title="Search"
-              >
-                <svg
-                  className={`w-5 h-5 ${isHome ? "text-white" : "text-text-main hover:text-navy"}`}
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                  strokeWidth={2.2}
+                    }`}
+                  aria-label="Search"
+                  title="Search"
                 >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="m21 21-4.35-4.35m1.85-5.15a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"
-                  />
-                </svg>
-              </Link>
+                  <svg
+                    className={`w-5 h-5 ${isHeroStyle ? "text-white" : "text-text-main hover:text-navy"}`}
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                    strokeWidth={2.2}
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="m21 21-4.35-4.35m1.85-5.15a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"
+                    />
+                  </svg>
+                </Link>
+              )}
+
+              {/* Support Us Heart Icon Button with gentle heartbeat animation */}
+              {pageFlags.support !== false && !hiddenNav.includes("support") && (
+                <Link
+                  href="/support"
+                  className={`inline-flex items-center justify-center p-2 rounded-full transition-colors group relative ${isHeroStyle
+                    ? "text-white/80 hover:text-white hover:bg-white/10"
+                    : "text-text-main hover:text-rose-600 hover:bg-rose-50"
+                    }`}
+                  aria-label="Support us"
+                  title="Support us"
+                >
+                  <svg
+                    className={`w-5 h-5 fx-heartbeat transition-colors ${isHeroStyle
+                      ? "text-rose-400 group-hover:text-rose-300"
+                      : "text-rose-500 group-hover:text-rose-600"
+                      }`}
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 01-.383-.218 25.18 25.18 0 01-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0112 5.052 5.5 5.5 0 0116.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 01-4.244 3.17 15.247 15.247 0 01-.383.219l-.022.012-.007.004-.003.001a.752.752 0 01-.704 0l-.003-.001z" />
+                  </svg>
+                </Link>
+              )}
 
               {/* Log in Button */}
               <button
                 type="button"
                 onClick={() => handleOpenAuth("login")}
-                className={`hidden md:inline-flex items-center justify-center px-4 py-2 text-[14px] lg:text-[15px] font-medium transition-all cursor-pointer ${
-                  isHome
-                    ? "text-white/90 hover:text-white"
-                    : "text-text-main hover:text-navy"
-                }`}
+                className={`hidden sm:inline-flex items-center justify-center px-3.5 py-2 text-[14px] font-medium transition-all cursor-pointer ${isHeroStyle
+                  ? "text-white/90 hover:text-white"
+                  : "text-text-main hover:text-navy"
+                  }`}
               >
                 Log in
               </button>
 
-              {/* Sign up Button - Solid white capsule button like Winzy */}
+              {/* Sign up Button - Kept as styled in UI2 */}
               <button
                 type="button"
                 onClick={() => handleOpenAuth("signup")}
-                className={`hidden md:inline-flex items-center justify-center px-5 py-2 text-[14px] lg:text-[15px] font-bold rounded-full transition-all cursor-pointer shadow-sm active:scale-95 ${
-                  isHome
-                    ? "text-slate-950 bg-white hover:bg-white/90"
-                    : "text-white bg-navy hover:bg-navy-dark"
-                }`}
+                className={`hidden sm:inline-flex items-center justify-center px-4 xl:px-5 py-2 text-[14px] font-bold rounded-full transition-all cursor-pointer shadow-sm active:scale-95 ${isHeroStyle
+                  ? "text-slate-950 bg-white hover:bg-white/95 border border-white/80 shadow-[inset_0_1.5px_1px_rgba(255,255,255,1),inset_0_-1px_1px_rgba(0,0,0,0.1),0_4px_14px_rgba(0,0,0,0.25)] hover:shadow-[inset_0_1.5px_1px_rgba(255,255,255,1),0_6px_20px_rgba(255,255,255,0.4)] hover:scale-105"
+                  : "text-white bg-navy hover:bg-navy-dark"
+                  }`}
               >
                 Sign up
               </button>
 
-              {/* Mobile menu button */}
+              {/* Mobile menu toggle button (visible on screens < 1024px) */}
               <button
                 type="button"
-                className={`md:hidden inline-flex items-center justify-center p-1.5 rounded-md transition-colors ${
-                  isHome ? "text-white hover:bg-white/15" : "text-text-main hover:bg-bg-light"
-                }`}
+                className={`lg:hidden inline-flex items-center justify-center p-2 rounded-lg transition-colors ${isHeroStyle ? "text-white hover:bg-white/15" : "text-text-main hover:bg-bg-light"
+                  }`}
                 onClick={() => setMobileOpen(!mobileOpen)}
                 aria-expanded={mobileOpen}
                 aria-label="Toggle navigation menu"
@@ -234,36 +313,59 @@ export default function Header() {
           </div>
         </div>
 
-        {/* Mobile navigation */}
+        {/* Mobile Navigation Drawer (Visible on screens < 1024px) */}
         {mobileOpen && (
           <nav
-            className={`md:hidden border-t px-4 py-3 space-y-1.5 ${
-              isHome ? "border-white/15 bg-slate-950/90 backdrop-blur-xl text-white" : "border-border bg-white"
-            }`}
+            className={`lg:hidden border-t px-4 py-3 space-y-1.5 ${isHeroStyle ? "border-white/15 bg-slate-950/95 backdrop-blur-2xl text-white" : "border-border bg-white"
+              }`}
           >
-            {/* Search link in mobile dropdown */}
-            <Link
-              href="/search"
-              className="flex items-center gap-2 px-3 py-2 text-[15px] font-medium text-text-main rounded-md hover:bg-bg-light transition-colors"
-              onClick={() => setMobileOpen(false)}
-            >
-              <svg className="w-4 h-4 text-text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2.2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="m21 21-4.35-4.35m1.85-5.15a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
-              </svg>
-              <span>Search</span>
-            </Link>
+            {/* Search link in mobile menu */}
+            {!hiddenNav.includes("search") && (
+              <Link
+                href="/notes"
+                className="flex items-center gap-2.5 px-3 py-2 text-[15px] font-medium text-text-main rounded-xl hover:bg-bg-light transition-colors"
+                onClick={() => setMobileOpen(false)}
+              >
+                <svg className="w-4 h-4 text-text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2.2}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="m21 21-4.35-4.35m1.85-5.15a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
+                </svg>
+                <span>Search</span>
+              </Link>
+            )}
 
-            {NAV_LINKS.map((link) => {
+            {/* Support Us row in mobile menu */}
+            {pageFlags.support !== false && !hiddenNav.includes("support") && (
+              <Link
+                href="/support"
+                className={`flex items-center justify-between px-3 py-2 rounded-xl transition-colors font-medium text-[15px] ${isHeroStyle
+                  ? "text-rose-300 hover:bg-white/10"
+                  : "bg-rose-50/70 text-rose-700 hover:bg-rose-100/70"
+                  }`}
+                onClick={() => setMobileOpen(false)}
+              >
+                <div className="flex items-center gap-2.5">
+                  <svg className="w-4 h-4 text-rose-500 fx-heartbeat" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 01-.383-.218 25.18 25.18 0 01-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0112 5.052 5.5 5.5 0 0116.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 01-4.244 3.17 15.247 15.247 0 01-.383.219l-.022.012-.007.004-.003.001a.752.752 0 01-.704 0l-.003-.001z" />
+                  </svg>
+                  <span>Support us</span>
+                </div>
+                <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-rose-200/60 text-rose-800">
+                  Help us grow
+                </span>
+              </Link>
+            )}
+
+            {visibleNavLinks.map((link) => {
               const isActive = checkIsActive(link.href);
+
               return (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`block px-3 py-2 text-[15px] rounded-md transition-colors ${
-                    isActive
-                      ? "bg-syllabus-light text-syllabus font-semibold"
-                      : "text-text-main font-medium hover:bg-bg-light"
-                  }`}
+                  className={`block px-3 py-2 text-[15px] rounded-xl transition-colors ${isActive
+                    ? "bg-syllabus-light text-syllabus font-semibold"
+                    : "text-text-main font-medium hover:bg-bg-light"
+                    }`}
                   onClick={() => setMobileOpen(false)}
                 >
                   {link.label}
@@ -271,18 +373,19 @@ export default function Header() {
               );
             })}
 
+            {/* Mobile Auth Buttons */}
             <div className="pt-3 border-t border-border flex items-center gap-2">
               <button
                 type="button"
                 onClick={() => handleOpenAuth("login")}
-                className="flex-1 py-2 text-center text-sm font-semibold text-text-main rounded-lg border border-border hover:bg-bg-light transition-colors cursor-pointer"
+                className="flex-1 py-2 text-center text-sm font-semibold text-text-main rounded-xl border border-border hover:bg-bg-light transition-colors cursor-pointer"
               >
                 Log in
               </button>
               <button
                 type="button"
                 onClick={() => handleOpenAuth("signup")}
-                className="flex-1 py-2 text-center text-sm font-semibold text-white bg-navy rounded-lg hover:bg-navy-dark transition-colors cursor-pointer"
+                className="flex-1 py-2 text-center text-sm font-semibold text-white bg-navy rounded-xl hover:bg-navy-dark transition-colors cursor-pointer"
               >
                 Sign up
               </button>
@@ -291,7 +394,7 @@ export default function Header() {
         )}
       </header>
 
-      {/* Auth Coming Soon Modal */}
+      {/* Auth Modal */}
       <AuthModal
         isOpen={authModal.open}
         onClose={handleCloseAuth}

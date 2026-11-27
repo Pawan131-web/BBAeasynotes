@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#12264F" text-anchor="middle">Historical Evolution of Nepal: Ancient to Modern Era</text>
+  
+  <line x1="80" y1="250" x2="720" y2="250" stroke="#12264F" stroke-width="4"/>
+  
+  <!-- Kirat / Licchavi -->
+  <circle cx="120" cy="250" r="14" fill="#0E9F6E"/>
+  <rect x="50" y="140" width="140" height="80" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="120" y="165" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#12264F" text-anchor="middle">Ancient Eras</text>
+  <text x="120" y="188" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Kirat Dynasty</text>
+  <text x="120" y="206" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Licchavi Golden Age</text>
+  
+  <!-- Medieval Malla -->
+  <circle cx="270" cy="250" r="14" fill="#D9780A"/>
+  <rect x="200" y="280" width="140" height="80" rx="8" fill="#FEF08A" stroke="#D9780A" stroke-width="2"/>
+  <text x="270" y="305" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#12264F" text-anchor="middle">Medieval Period</text>
+  <text x="270" y="328" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Malla Kingdoms</text>
+  <text x="270" y="346" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Baise &amp; Chaubise</text>
+  
+  <!-- Unification -->
+  <circle cx="420" cy="250" r="14" fill="#12264F"/>
+  <rect x="350" y="140" width="140" height="80" rx="8" fill="#E1EFFE" stroke="#12264F" stroke-width="2"/>
+  <text x="420" y="165" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#12264F" text-anchor="middle">Unification</text>
+  <text x="420" y="188" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Prithvi Narayan Shah</text>
+  <text x="420" y="206" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Gorkha Expansion</text>
+  
+  <!-- Rana Regime -->
+  <circle cx="570" cy="250" r="14" fill="#E02424"/>
+  <rect x="500" y="280" width="140" height="80" rx="8" fill="#FDE8E8" stroke="#E02424" stroke-width="2"/>
+  <text x="570" y="305" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#12264F" text-anchor="middle">Rana Autocracy</text>
+  <text x="570" y="328" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">1846 Kot Massacre</text>
+  <text x="570" y="346" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Family Heredity Rule</text>
+  
+  <!-- 1951 Dawn of Democracy -->
+  <circle cx="680" cy="250" r="14" fill="#0E9F6E"/>
+  <rect x="620" y="140" width="130" height="80" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="685" y="165" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#12264F" text-anchor="middle">Modern Dawn</text>
+  <text x="685" y="188" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">1950/51 Revolution</text>
+  <text x="685" y="206" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Constitutional Path</text>
+  
+  <text x="400" y="440" font-family="system-ui, sans-serif" font-size="13" fill="#6B7280" text-anchor="middle">Chronological trajectory of state formation, territorial consolidation, and governance in Nepal</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Major Perspectives in Modern Psychology</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Comprehensive Paradigms for Understanding Human Thought and Action</text>
+
+  <!-- Perspective 1: Behavioral -->
+  <rect x="50" y="95" width="150" height="280" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <circle cx="125" cy="135" r="24" fill="#12264F"/>
+  <text x="125" y="141" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">BEH</text>
+  <text x="125" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Behavioral</text>
+  <text x="125" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Conditioning</text>
+  <text x="125" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Reinforcement</text>
+  <text x="125" y="265" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Environment</text>
+  <text x="125" y="290" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Observable</text>
+
+  <!-- Perspective 2: Cognitive -->
+  <rect x="225" y="95" width="150" height="280" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <circle cx="300" cy="135" r="24" fill="#0E9F6E"/>
+  <text x="300" y="141" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">COG</text>
+  <text x="300" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Cognitive</text>
+  <text x="300" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Mental Process</text>
+  <text x="300" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Memory &amp; Logic</text>
+  <text x="300" y="265" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Perception</text>
+  <text x="300" y="290" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Decision Making</text>
+
+  <!-- Perspective 3: Biological -->
+  <rect x="400" y="95" width="150" height="280" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <circle cx="475" cy="135" r="24" fill="#D9780A"/>
+  <text x="475" y="141" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">BIO</text>
+  <text x="475" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#D9780A" text-anchor="middle">Biological</text>
+  <text x="475" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Brain Structure</text>
+  <text x="475" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Neurochemistry</text>
+  <text x="475" y="265" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Hormones</text>
+  <text x="475" y="290" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Genetics</text>
+
+  <!-- Perspective 4: Evolutionary -->
+  <rect x="575" y="95" width="150" height="280" rx="8" fill="#FDF2F8" stroke="#9333EA" stroke-width="2"/>
+  <circle cx="650" cy="135" r="24" fill="#9333EA"/>
+  <text x="650" y="141" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">EVO</text>
+  <text x="650" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#9333EA" text-anchor="middle">Evolutionary</text>
+  <text x="650" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Natural Selection</text>
+  <text x="650" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Adaptive Value</text>
+  <text x="650" y="265" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Survival Traits</text>
+  <text x="650" y="290" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Universal Patterns</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#ffffff"/>
+  <text x="400" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Probability Tree Architecture and Bayes' Theorem</text>
+  <text x="400" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">From prior probabilities and conditional likelihoods to updated posterior decision-making</text>
+
+  <!-- Root Node -->
+  <circle cx="100" cy="240" r="14" fill="#12264F"/>
+  <text x="100" y="275" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#12264F">Start</text>
+
+  <!-- Level 1 Branches (Prior Events: A1 vs A2) -->
+  <!-- Upper Branch A1: Quality Machine / Solvent Client (P(A1) = 0.70) -->
+  <line x1="100" y1="240" x2="300" y2="150" stroke="#0E9F6E" stroke-width="3"/>
+  <text x="190" y="175" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#065F46">P(A₁) = 0.70</text>
+  <circle cx="300" cy="150" r="12" fill="#0E9F6E"/>
+  <text x="300" y="130" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#065F46">State A₁ (70%)</text>
+
+  <!-- Lower Branch A2: Defective Machine / Default Risk (P(A2) = 0.30) -->
+  <line x1="100" y1="240" x2="300" y2="330" stroke="#D9780A" stroke-width="3"/>
+  <text x="190" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#B45309">P(A₂) = 0.30</text>
+  <circle cx="300" cy="330" r="12" fill="#D9780A"/>
+  <text x="300" y="360" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#B45309">State A₂ (30%)</text>
+
+  <!-- Level 2 Branches from A1 (Conditionals: B vs B') -->
+  <line x1="300" y1="150" x2="520" y2="100" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="400" y="115" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E40AF">P(B|A₁) = 0.05</text>
+  <text x="535" y="105" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E293B">Defect (B)</text>
+  <text x="640" y="105" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E40AF">P(A₁ ∩ B) = 0.70 × 0.05 = 0.035</text>
+
+  <line x1="300" y1="150" x2="520" y2="190" stroke="#64748B" stroke-width="2"/>
+  <text x="400" y="195" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748B">P(B'|A₁) = 0.95</text>
+  <text x="535" y="195" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E293B">Good (B')</text>
+  <text x="640" y="195" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">P(A₁ ∩ B') = 0.70 × 0.95 = 0.665</text>
+
+  <!-- Level 2 Branches from A2 (Conditionals: B vs B') -->
+  <line x1="300" y1="330" x2="520" y2="280" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="400" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E40AF">P(B|A₂) = 0.15</text>
+  <text x="535" y="285" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E293B">Defect (B)</text>
+  <text x="640" y="285" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E40AF">P(A₂ ∩ B) = 0.30 × 0.15 = 0.045</text>
+
+  <line x1="300" y1="330" x2="520" y2="370" stroke="#64748B" stroke-width="2"/>
+  <text x="400" y="375" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748B">P(B'|A₂) = 0.85</text>
+  <text x="535" y="375" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E293B">Good (B')</text>
+  <text x="640" y="375" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">P(A₂ ∩ B') = 0.30 × 0.85 = 0.255</text>
+
+  <!-- Bayes' Formula Summary Box at Bottom -->
+  <rect x="60" y="405" width="680" height="60" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="400" y="426" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">Bayes' Theorem Posterior Probability:</text>
+  <text x="400" y="448" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1D4ED8">P(A₁|B) = P(A₁ ∩ B) / [P(A₁ ∩ B) + P(A₂ ∩ B)] = 0.035 / (0.035 + 0.045) = 0.035 / 0.080 = 43.75%</text>
+</svg>

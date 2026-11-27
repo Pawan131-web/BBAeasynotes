@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">The Relational Data Hierarchy</text>
+
+  <!-- Hierarchy Blocks from Smallest to Largest -->
+  <g transform="translate(100, 80)">
+    <!-- Bit -->
+    <rect x="0" y="0" width="600" height="42" rx="6" fill="#F8FAFC" stroke="#94A3B8"/>
+    <text x="30" y="27" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F">1. Bit (0 or 1):</text>
+    <text x="200" y="27" font-family="Arial, sans-serif" font-size="14" fill="#333333">Smallest unit of binary data in computer architecture</text>
+
+    <!-- Byte -->
+    <rect x="0" y="52" width="600" height="42" rx="6" fill="#EFF6FF" stroke="#12264F"/>
+    <text x="30" y="79" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F">2. Byte (8 bits):</text>
+    <text x="200" y="79" font-family="Arial, sans-serif" font-size="14" fill="#333333">Represents a single alphanumeric character (e.g., "A", "7")</text>
+
+    <!-- Field -->
+    <rect x="0" y="104" width="600" height="42" rx="6" fill="#F0FDF4" stroke="#0E9F6E"/>
+    <text x="30" y="131" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">3. Field / Column:</text>
+    <text x="200" y="131" font-family="Arial, sans-serif" font-size="14" fill="#333333">A single attribute of an entity (e.g., Student_Name, Account_Balance)</text>
+
+    <!-- Record -->
+    <rect x="0" y="156" width="600" height="42" rx="6" fill="#FEF3C7" stroke="#D9780A"/>
+    <text x="30" y="183" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#D9780A">4. Record / Row (Tuple):</text>
+    <text x="200" y="183" font-family="Arial, sans-serif" font-size="14" fill="#333333">A logical collection of related fields describing one instance</text>
+
+    <!-- Table / File -->
+    <rect x="0" y="208" width="600" height="42" rx="6" fill="#F3E8FF" stroke="#7E22CE"/>
+    <text x="30" y="235" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#7E22CE">5. File / Table (Relation):</text>
+    <text x="200" y="235" font-family="Arial, sans-serif" font-size="14" fill="#333333">A group of related records (e.g., CUSTOMER table)</text>
+
+    <!-- Database -->
+    <rect x="0" y="260" width="600" height="50" rx="6" fill="#334155"/>
+    <text x="30" y="292" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">6. Database:</text>
+    <text x="200" y="292" font-family="Arial, sans-serif" font-size="14" fill="#E2E8F0">An integrated collection of logically related tables sharing relationships via primary &amp; foreign keys</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="36" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Arbitration Process in Nepal (Arbitration Act 2058)</text>
+  <text x="400" y="58" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Sequential Stages of Commercial Arbitral Adjudication</text>
+
+  <!-- Step 1 -->
+  <rect x="60" y="90" width="310" height="65" rx="6" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="80" y="115" font-family="sans-serif" font-size="14" font-weight="bold" fill="#12264F">1. Arbitration Agreement</text>
+  <text x="80" y="138" font-family="sans-serif" font-size="12" fill="#374151">Pre-dispute contractual clause or post-dispute submission agreement.</text>
+
+  <!-- Step 2 -->
+  <rect x="430" y="90" width="310" height="65" rx="6" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="450" y="115" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">2. Appointment of Arbitrators</text>
+  <text x="450" y="138" font-family="sans-serif" font-size="12" fill="#374151">Sole arbitrator or panel of 3 arbitrators (NEPCA or High Court assistance).</text>
+
+  <!-- Step 3 -->
+  <rect x="60" y="175" width="310" height="65" rx="6" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="80" y="200" font-family="sans-serif" font-size="14" font-weight="bold" fill="#D9780A">3. Pleadings &amp; Statements</text>
+  <text x="80" y="223" font-family="sans-serif" font-size="12" fill="#374151">Claimant files Statement of Claim; Respondent files Defense &amp; Counterclaim.</text>
+
+  <!-- Step 4 -->
+  <rect x="430" y="175" width="310" height="65" rx="6" fill="#FDF2F8" stroke="#DB2777" stroke-width="2"/>
+  <text x="450" y="200" font-family="sans-serif" font-size="14" font-weight="bold" fill="#DB2777">4. Hearings &amp; Evidence</text>
+  <text x="450" y="223" font-family="sans-serif" font-size="12" fill="#374151">Witness examination, document inspection, and expert testimony review.</text>
+
+  <!-- Step 5 -->
+  <rect x="60" y="260" width="310" height="65" rx="6" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="80" y="285" font-family="sans-serif" font-size="14" font-weight="bold" fill="#12264F">5. The Arbitral Award</text>
+  <text x="80" y="308" font-family="sans-serif" font-size="12" fill="#374151">Written reasoned judgment rendered within 120 days of pleading completion.</text>
+
+  <!-- Step 6 -->
+  <rect x="430" y="260" width="310" height="65" rx="6" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="450" y="285" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">6. Enforcement / Challenge</text>
+  <text x="450" y="308" font-family="sans-serif" font-size="12" fill="#374151">Enforced by District Court like a civil decree; challengeable only on narrow grounds.</text>
+
+  <!-- Bottom rule -->
+  <rect x="60" y="345" width="680" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="370" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Finality: Section 30 of Arbitration Act makes award binding upon all parties</text>
+</svg>

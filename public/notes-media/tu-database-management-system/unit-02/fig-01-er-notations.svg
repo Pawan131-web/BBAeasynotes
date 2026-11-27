@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#ffffff" />
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+  <text x="400" y="55" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">Entity-Relationship (ER) Modeling Notations</text>
+  <text x="400" y="80" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#64748b">Core primitives and symbols in Chen notation</text>
+  <g>
+    <rect x="50" y="110" width="210" height="160" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" />
+    <text x="155.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Entity Sets</text>
+    <text x="62" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Rectangle: Strong Entity</text>
+    <text x="62" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Double Rectangle: Weak Entity</text>
+    <text x="62" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Represents independent objects</text>
+    <text x="62" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Has primary/identifying key</text>
+  </g>
+  <g>
+    <rect x="295" y="110" width="210" height="160" rx="8" fill="#f0fdf4" stroke="#22c55e" stroke-width="1.5" />
+    <text x="400.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Attributes</text>
+    <text x="307" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Oval: Regular attribute</text>
+    <text x="307" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Underlined: Primary Key</text>
+    <text x="307" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Double Oval: Multivalued</text>
+    <text x="307" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Dotted Oval: Derived</text>
+  </g>
+  <g>
+    <rect x="540" y="110" width="210" height="160" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5" />
+    <text x="645.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Relationships</text>
+    <text x="552" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Diamond: Relationship set</text>
+    <text x="552" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Double Diamond: Identifying rel</text>
+    <text x="552" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Cardinality ratios: 1:1, 1:N, M:N</text>
+    <text x="552" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Total vs Partial participation</text>
+  </g>
+  <g>
+    <rect x="150" y="310" width="500" height="130" rx="8" fill="#faf5ff" stroke="#a855f7" stroke-width="1.5" />
+    <text x="400.0" y="334" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Structural Constraints</text>
+    <text x="162" y="356" font-family="sans-serif" font-size="11" fill="#334155">• Cardinality Ratio: Maximum relationship instances (1:1, 1:N, M:N)</text>
+    <text x="162" y="374" font-family="sans-serif" font-size="11" fill="#334155">• Participation Constraint: Minimum participation (Total = double line, Partial = single line)</text>
+  </g>
+</svg>

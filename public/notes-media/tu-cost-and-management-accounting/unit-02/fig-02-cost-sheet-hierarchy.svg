@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="36" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Cost Sheet Hierarchy and Product Cost Accumulation</text>
+  <text x="400" y="58" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Step-by-Step Flow from Direct Costs to Total Cost of Sales</text>
+
+  <!-- Step 1: Prime Cost -->
+  <rect x="100" y="85" width="600" height="45" rx="6" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="112" font-family="sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Direct Materials + Direct Labour + Direct Expenses = PRIME COST</text>
+
+  <!-- Step 2: Factory Cost -->
+  <rect x="100" y="145" width="600" height="45" rx="6" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="172" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Prime Cost + Factory Overheads + Adjusted WIP = WORKS / FACTORY COST</text>
+
+  <!-- Step 3: Cost of Production -->
+  <rect x="100" y="205" width="600" height="45" rx="6" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="400" y="232" font-family="sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Works Cost + Office &amp; Administration Overheads = COST OF PRODUCTION</text>
+
+  <!-- Step 4: Cost of Goods Sold -->
+  <rect x="100" y="265" width="600" height="45" rx="6" fill="#FDF2F8" stroke="#DB2777" stroke-width="2"/>
+  <text x="400" y="292" font-family="sans-serif" font-size="14" font-weight="bold" fill="#DB2777" text-anchor="middle">Cost of Production + Opening FG - Closing FG = COST OF GOODS SOLD (COGS)</text>
+
+  <!-- Step 5: Total Cost / Cost of Sales -->
+  <rect x="100" y="325" width="600" height="45" rx="6" fill="#12264F"/>
+  <text x="400" y="352" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">COGS + Selling &amp; Distribution Overheads = TOTAL COST OF SALES (+ Profit = Sales)</text>
+</svg>

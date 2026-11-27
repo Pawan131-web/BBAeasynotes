@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <rect width="800" height="440" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="400" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Four Major Barriers in Organizational Communication</text>
+  
+  <!-- Barrier 1: Physical / Environmental -->
+  <g transform="translate(50, 85)">
+    <rect width="330" height="140" rx="10" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect width="330" height="35" rx="10" fill="#12264F"/>
+    <rect y="25" width="330" height="10" fill="#12264F"/>
+    <text x="165" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">1. Physical &amp; Environmental</text>
+    <text x="20" y="60" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">• Acoustic office background noise</text>
+    <text x="20" y="82" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">• Distance &amp; faulty network infrastructure</text>
+    <text x="20" y="104" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">• Poor lighting, ergonomic layout defects</text>
+    <text x="20" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E">Fix: Soundproof spaces, reliable IT channels</text>
+  </g>
+  
+  <!-- Barrier 2: Psychological &amp; Emotional -->
+  <g transform="translate(420, 85)">
+    <rect width="330" height="140" rx="10" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <rect width="330" height="35" rx="10" fill="#D9780A"/>
+    <rect y="25" width="330" height="10" fill="#D9780A"/>
+    <text x="165" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">2. Psychological &amp; Emotional</text>
+    <text x="20" y="60" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">• Prejudgment, bias &amp; selective perception</text>
+    <text x="20" y="82" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">• Anger, anxiety, fatigue &amp; defensiveness</text>
+    <text x="20" y="104" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">• Distrust between subordinates and managers</text>
+    <text x="20" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#B45309">Fix: Empathic active listening &amp; trust building</text>
+  </g>
+  
+  <!-- Barrier 3: Semantic &amp; Language -->
+  <g transform="translate(50, 250)">
+    <rect width="330" height="140" rx="10" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect width="330" height="35" rx="10" fill="#0E9F6E"/>
+    <rect y="25" width="330" height="10" fill="#0E9F6E"/>
+    <text x="165" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">3. Semantic &amp; Linguistic</text>
+    <text x="20" y="60" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">• Technical jargon &amp; obscure acronyms</text>
+    <text x="20" y="82" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">• Ambiguous diction with multiple meanings</text>
+    <text x="20" y="104" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">• Cross-cultural idioms &amp; translation gaps</text>
+    <text x="20" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E">Fix: Plain language, audience-adapted clarity</text>
+  </g>
+  
+  <!-- Barrier 4: Organizational &amp; Structural -->
+  <g transform="translate(420, 250)">
+    <rect width="330" height="140" rx="10" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+    <rect width="330" height="35" rx="10" fill="#3B82F6"/>
+    <rect y="25" width="330" height="10" fill="#3B82F6"/>
+    <text x="165" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">4. Organizational &amp; Structural</text>
+    <text x="20" y="60" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">• Rigid multi-tier hierarchy message filtering</text>
+    <text x="20" y="82" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">• Information overload from excess emails</text>
+    <text x="20" y="104" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">• Lack of standardized reporting channels</text>
+    <text x="20" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">Fix: Flat communication lines, open-door policy</text>
+  </g>
+</svg>

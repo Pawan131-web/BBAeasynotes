@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The Human Resource Planning (HRP) Process</text>
+  
+  <rect x="50" y="75" width="200" height="70" rx="8" fill="#12264F"/>
+  <text x="150" y="105" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold" font-family="sans-serif">Corporate Strategic Plan</text>
+  <text x="150" y="128" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">Expansion, revenue &amp; tech goals</text>
+
+  <path d="M 250 110 L 310 110" stroke="#12264F" stroke-width="2.5" marker-end="url(#ar3)"/>
+
+  <rect x="310" y="75" width="200" height="70" rx="8" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="410" y="105" text-anchor="middle" fill="#0E9F6E" font-size="15" font-weight="bold" font-family="sans-serif">Forecast HR Demand</text>
+  <text x="410" y="128" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Trend analysis, Delphi, ratios</text>
+
+  <rect x="310" y="180" width="200" height="70" rx="8" fill="#F4F8FA" stroke="#D9780A" stroke-width="2"/>
+  <text x="410" y="210" text-anchor="middle" fill="#D9780A" font-size="15" font-weight="bold" font-family="sans-serif">Forecast HR Supply</text>
+  <text x="410" y="233" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Skill inventory, Markov, labor market</text>
+
+  <path d="M 510 110 L 570 145" stroke="#12264F" stroke-width="2" marker-end="url(#ar3)"/>
+  <path d="M 510 215 L 570 180" stroke="#12264F" stroke-width="2" marker-end="url(#ar3)"/>
+
+  <defs>
+    <marker id="ar3" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#12264F"/>
+    </marker>
+  </defs>
+
+  <rect x="570" y="130" width="190" height="70" rx="8" fill="#12264F"/>
+  <text x="665" y="160" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold" font-family="sans-serif">Compare &amp; Reconcile</text>
+  <text x="665" y="183" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">Surplus vs Deficit Analysis</text>
+
+  <rect x="180" y="280" width="440" height="55" rx="6" fill="#0E9F6E"/>
+  <text x="400" y="303" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold" font-family="sans-serif">Action Plan: Deficit = Recruit / Overtime</text>
+  <text x="400" y="323" text-anchor="middle" fill="#ffffff" font-size="13" font-family="sans-serif">Surplus = Attrition, Redeployment, Voluntary Retirement</text>
+</svg>

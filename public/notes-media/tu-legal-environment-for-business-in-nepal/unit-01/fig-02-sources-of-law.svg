@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="36" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Sources of Nepalese Commercial Law</text>
+  <text x="400" y="58" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Primary and Secondary Authorities Governing Business Transactions</text>
+
+  <!-- Box 1: Constitution -->
+  <rect x="60" y="90" width="150" height="260" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <rect x="60" y="90" width="150" height="40" rx="8" fill="#12264F"/>
+  <text x="135" y="115" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Constitution</text>
+  <text x="135" y="160" font-family="sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Supreme Law</text>
+  <text x="135" y="195" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">Constitution of</text>
+  <text x="135" y="215" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">Nepal 2072</text>
+  <text x="135" y="250" font-family="sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Fundamental rights</text>
+  <text x="135" y="270" font-family="sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">to trade, property,</text>
+  <text x="135" y="290" font-family="sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">and profession</text>
+
+  <!-- Box 2: Legislation / Acts -->
+  <rect x="235" y="90" width="150" height="260" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <rect x="235" y="90" width="150" height="40" rx="8" fill="#0E9F6E"/>
+  <text x="310" y="115" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Legislation</text>
+  <text x="310" y="160" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Enacted Statutes</text>
+  <text x="310" y="195" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">Parliamentary Acts:</text>
+  <text x="310" y="220" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Civil Code 2074</text>
+  <text x="310" y="240" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Company Act 2063</text>
+  <text x="310" y="260" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• Labour Act 2074</text>
+  <text x="310" y="280" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">• FITTA 2075</text>
+
+  <!-- Box 3: Precedents -->
+  <rect x="410" y="90" width="150" height="260" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <rect x="410" y="90" width="150" height="40" rx="8" fill="#D9780A"/>
+  <text x="485" y="115" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Precedents</text>
+  <text x="485" y="160" font-family="sans-serif" font-size="13" font-weight="bold" fill="#D9780A" text-anchor="middle">Judicial Decisions</text>
+  <text x="485" y="195" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">Supreme Court</text>
+  <text x="485" y="215" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">rulings published</text>
+  <text x="485" y="235" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">in Nepal Kanoon</text>
+  <text x="485" y="255" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">Patrika (NKP)</text>
+  <text x="485" y="290" font-family="sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Binding on lower courts</text>
+
+  <!-- Box 4: Customs &amp; Treaties -->
+  <rect x="585" y="90" width="155" height="260" rx="8" fill="#FDF2F8" stroke="#DB2777" stroke-width="2"/>
+  <rect x="585" y="90" width="155" height="40" rx="8" fill="#DB2777"/>
+  <text x="662" y="115" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Custom &amp; Treaties</text>
+  <text x="662" y="160" font-family="sans-serif" font-size="13" font-weight="bold" fill="#DB2777" text-anchor="middle">Trade Usage</text>
+  <text x="662" y="195" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">Commercial customs,</text>
+  <text x="662" y="215" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">lex mercatoria, WTO</text>
+  <text x="662" y="235" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">and international</text>
+  <text x="662" y="255" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">bilateral treaties</text>
+  <text x="662" y="290" font-family="sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Treaty Act 2047</text>
+</svg>

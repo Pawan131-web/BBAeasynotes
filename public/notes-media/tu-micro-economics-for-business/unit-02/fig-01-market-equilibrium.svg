@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#FFFFFF"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F">Market Equilibrium, Consumer Surplus and Producer Surplus</text>
+  <line x1="120" y1="400" x2="720" y2="400" stroke="#12264F" stroke-width="3"/>
+  <polygon points="728,400 716,394 716,406" fill="#12264F"/>
+  <text x="680" y="430" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F">Quantity (Q)</text>
+  <line x1="120" y1="400" x2="120" y2="70" stroke="#12264F" stroke-width="3"/>
+  <polygon points="120,62 114,74 126,74" fill="#12264F"/>
+  <text x="50" y="90" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F">Price (P)</text>
+  <polygon points="120,100 400,250 120,250" fill="#0E9F6E" fill-opacity="0.25"/>
+  <text x="210" y="195" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E">Consumer Surplus (CS)</text>
+  <polygon points="120,400 400,250 120,250" fill="#D9780A" fill-opacity="0.25"/>
+  <text x="210" y="315" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#D9780A">Producer Surplus (PS)</text>
+  <line x1="120" y1="100" x2="680" y2="390" stroke="#12264F" stroke-width="3.5"/>
+  <text x="690" y="395" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F">Demand (D)</text>
+  <line x1="120" y1="400" x2="680" y2="110" stroke="#0E9F6E" stroke-width="3.5"/>
+  <text x="690" y="115" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E">Supply (S)</text>
+  <circle cx="400" cy="250" r="7" fill="#D9780A"/>
+  <text x="415" y="245" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F">Equilibrium E (P*, Q*)</text>
+  <line x1="120" y1="250" x2="400" y2="250" stroke="#12264F" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="75" y="255" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F">P*</text>
+  <line x1="400" y1="250" x2="400" y2="400" stroke="#12264F" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="390" y="425" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F">Q*</text>
+  <text x="400" y="465" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#12264F">Figure 2.1: Competitive market equilibrium maximizing total economic surplus</text>
+</svg>

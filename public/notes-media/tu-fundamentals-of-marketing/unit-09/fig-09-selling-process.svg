@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The Seven Steps in the Personal Selling Process</text>
+  
+  <rect x="30" y="80" width="95" height="210" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="1.5"/>
+  <text x="77" y="110" text-anchor="middle" fill="#12264F" font-size="12" font-weight="bold" font-family="sans-serif">1. Prospect</text>
+  <text x="77" y="160" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">Identifying</text>
+  <text x="77" y="180" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">potential</text>
+  <text x="77" y="200" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">qualified leads</text>
+
+  <rect x="135" y="80" width="95" height="210" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="1.5"/>
+  <text x="182" y="110" text-anchor="middle" fill="#12264F" font-size="12" font-weight="bold" font-family="sans-serif">2. Preapproach</text>
+  <text x="182" y="160" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">Researching</text>
+  <text x="182" y="180" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">buyer needs &amp;</text>
+  <text x="182" y="200" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">call planning</text>
+
+  <rect x="240" y="80" width="95" height="210" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="1.5"/>
+  <text x="287" y="110" text-anchor="middle" fill="#12264F" font-size="12" font-weight="bold" font-family="sans-serif">3. Approach</text>
+  <text x="287" y="160" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">Initial greeting,</text>
+  <text x="287" y="180" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">rapport &amp; first</text>
+  <text x="287" y="200" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">impression</text>
+
+  <rect x="345" y="80" width="95" height="210" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="1.5"/>
+  <text x="392" y="110" text-anchor="middle" fill="#12264F" font-size="12" font-weight="bold" font-family="sans-serif">4. Present</text>
+  <text x="392" y="160" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">Telling the</text>
+  <text x="392" y="180" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">value story &amp;</text>
+  <text x="392" y="200" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">benefits</text>
+
+  <rect x="450" y="80" width="95" height="210" rx="6" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="497" y="110" text-anchor="middle" fill="#0E9F6E" font-size="12" font-weight="bold" font-family="sans-serif">5. Objections</text>
+  <text x="497" y="160" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">Clarifying &amp;</text>
+  <text x="497" y="180" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">overcoming</text>
+  <text x="497" y="200" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">buyer doubts</text>
+
+  <rect x="555" y="80" width="95" height="210" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="1.5"/>
+  <text x="602" y="110" text-anchor="middle" fill="#12264F" font-size="12" font-weight="bold" font-family="sans-serif">6. Closing</text>
+  <text x="602" y="160" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">Asking for</text>
+  <text x="602" y="180" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">the order &amp;</text>
+  <text x="602" y="200" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">contract</text>
+
+  <rect x="660" y="80" width="95" height="210" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="1.5"/>
+  <text x="707" y="110" text-anchor="middle" fill="#12264F" font-size="12" font-weight="bold" font-family="sans-serif">7. Follow-up</text>
+  <text x="707" y="160" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">Ensuring</text>
+  <text x="707" y="180" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">satisfaction &amp;</text>
+  <text x="707" y="200" text-anchor="middle" fill="#555555" font-size="11" font-family="sans-serif">repeat loyalty</text>
+</svg>

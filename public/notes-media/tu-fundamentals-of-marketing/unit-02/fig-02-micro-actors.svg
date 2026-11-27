@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The Six Core Actors in the Marketing Micro-Environment</text>
+  
+  <circle cx="400" cy="180" r="50" fill="#12264F"/>
+  <text x="400" y="185" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold" font-family="sans-serif">Company</text>
+
+  <rect x="70" y="70" width="160" height="50" rx="6" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="150" y="100" text-anchor="middle" fill="#0E9F6E" font-size="14" font-weight="bold" font-family="sans-serif">1. Suppliers</text>
+
+  <rect x="320" y="70" width="160" height="50" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="100" text-anchor="middle" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">2. Intermediaries</text>
+
+  <rect x="570" y="70" width="160" height="50" rx="6" fill="#F4F8FA" stroke="#D9780A" stroke-width="2"/>
+  <text x="650" y="100" text-anchor="middle" fill="#D9780A" font-size="14" font-weight="bold" font-family="sans-serif">3. Competitors</text>
+
+  <rect x="70" y="240" width="160" height="50" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="150" y="270" text-anchor="middle" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">4. Publics</text>
+
+  <rect x="570" y="240" width="160" height="50" rx="6" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="650" y="270" text-anchor="middle" fill="#0E9F6E" font-size="14" font-weight="bold" font-family="sans-serif">5. Customers</text>
+
+  <line x1="230" y1="95" x2="350" y2="155" stroke="#12264F" stroke-width="1.5"/>
+  <line x1="400" y1="120" x2="400" y2="130" stroke="#12264F" stroke-width="1.5"/>
+  <line x1="570" y1="95" x2="450" y2="155" stroke="#12264F" stroke-width="1.5"/>
+  <line x1="230" y1="265" x2="350" y2="205" stroke="#12264F" stroke-width="1.5"/>
+  <line x1="570" y1="265" x2="450" y2="205" stroke="#12264F" stroke-width="1.5"/>
+</svg>

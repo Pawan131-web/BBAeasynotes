@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="36" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Halsey vs. Rowan Premium Bonus Comparison</text>
+  <text x="400" y="58" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Sharing Time Savings: Fixed 50% vs. Proportional Ratio</text>
+
+  <!-- Halsey Plan Box -->
+  <rect x="80" y="90" width="300" height="270" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <rect x="80" y="90" width="300" height="40" rx="8" fill="#12264F"/>
+  <text x="230" y="115" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Halsey Premium Plan</text>
+  <text x="100" y="160" font-family="sans-serif" font-size="13" font-weight="bold" fill="#12264F">Total Earnings Equation:</text>
+  <rect x="100" y="175" width="260" height="40" rx="6" fill="#DBEAFE"/>
+  <text x="230" y="200" font-family="sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">E = T*R + 0.50 * (S - T) * R</text>
+  <text x="100" y="245" font-family="sans-serif" font-size="12" fill="#374151">• Fixed 50% bonus on time saved</text>
+  <text x="100" y="270" font-family="sans-serif" font-size="12" fill="#374151">• Simple to calculate and explain to workers</text>
+  <text x="100" y="295" font-family="sans-serif" font-size="12" fill="#374151">• Worker receives guaranteed base time wage</text>
+  <text x="100" y="325" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E">• Better for extraordinary time savings (>50%)</text>
+
+  <!-- Rowan Plan Box -->
+  <rect x="420" y="90" width="300" height="270" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <rect x="420" y="90" width="300" height="40" rx="8" fill="#D9780A"/>
+  <text x="570" y="115" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Rowan Premium Plan</text>
+  <text x="440" y="160" font-family="sans-serif" font-size="13" font-weight="bold" fill="#D9780A">Total Earnings Equation:</text>
+  <rect x="440" y="175" width="260" height="40" rx="6" fill="#FEF3C7"/>
+  <text x="570" y="200" font-family="sans-serif" font-size="13" font-weight="bold" fill="#D9780A" text-anchor="middle">E = T*R + [(S - T) / S] * T * R</text>
+  <text x="440" y="245" font-family="sans-serif" font-size="12" fill="#374151">• Bonus ratio depends on proportion (S-T)/S</text>
+  <text x="440" y="270" font-family="sans-serif" font-size="12" fill="#374151">• Automatically protects against reckless speed</text>
+  <text x="440" y="295" font-family="sans-serif" font-size="12" fill="#374151">• Total earnings cannot exceed double base rate</text>
+  <text x="440" y="325" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E">• Higher bonus than Halsey when TS &lt; 50%</text>
+</svg>

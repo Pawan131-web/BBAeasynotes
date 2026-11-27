@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">The Financial Intermediation Architecture in Nepal</text>
+  <text x="400" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">Connecting Surplus Savings Units to Deficit Investing Units via Intermediaries</text>
+
+  <rect x="50" y="100" width="160" height="300" rx="8" fill="#EEF2F6" stroke="#12264F" stroke-width="2"/>
+  <text x="130" y="130" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#12264F">Savers / Surplus Units</text>
+  <text x="130" y="180" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">• Households</text>
+  <text x="130" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">• Individuals</text>
+  <text x="130" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">• Foreign Remitters</text>
+  <text x="130" y="270" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">• Institutional Funds</text>
+  <text x="130" y="340" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#0E9F6E">Provide Funds</text>
+
+  <line x1="210" y1="250" x2="270" y2="250" stroke="#12264F" stroke-width="3"/>
+  <polygon points="270,250 260,245 260,255" fill="#12264F"/>
+
+  <rect x="270" y="90" width="260" height="320" rx="8" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="120" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E">Financial Intermediaries</text>
+  
+  <rect x="290" y="140" width="220" height="75" rx="6" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="400" y="162" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">Depository Institutions (NRB)</text>
+  <text x="400" y="182" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Class A: Commercial Banks</text>
+  <text x="400" y="200" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Class B: Dev. Banks | Class C: Finance</text>
+
+  <rect x="290" y="225" width="220" height="75" rx="6" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="400" y="247" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#D9780A">Class D: Microfinance (MFIs)</text>
+  <text x="400" y="267" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Rural collateral-free microcredit</text>
+  <text x="400" y="285" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Wholesale lending to grassroots</text>
+
+  <rect x="290" y="310" width="220" height="85" rx="6" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="400" y="332" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">Non-Depository Institutions</text>
+  <text x="400" y="352" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Insurance (Nepal Insurance Authority)</text>
+  <text x="400" y="370" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• EPF, CIT, Mutual Funds</text>
+
+  <line x1="530" y1="250" x2="590" y2="250" stroke="#0E9F6E" stroke-width="3"/>
+  <polygon points="590,250 580,245 580,255" fill="#0E9F6E"/>
+
+  <rect x="590" y="100" width="160" height="300" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+  <text x="670" y="130" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#D9780A">Deficit Units / Borrowers</text>
+  <text x="670" y="180" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">• Corporations</text>
+  <text x="670" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">• Entrepreneurs</text>
+  <text x="670" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">• Infrastructure (Hydro)</text>
+  <text x="670" y="270" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">• Government (Bonds)</text>
+  <text x="670" y="340" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#92400E">Deploy Funds</text>
+</svg>

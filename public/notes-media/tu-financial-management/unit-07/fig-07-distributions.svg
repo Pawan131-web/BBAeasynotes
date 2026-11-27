@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">Stock Dividends vs Share Repurchases vs Stock Splits</text>
+  
+  <rect x="50" y="80" width="210" height="230" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="155" y="115" text-anchor="middle" fill="#12264F" font-size="16" font-weight="bold" font-family="sans-serif">Bonus Shares (Stock Div)</text>
+  <text x="155" y="150" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Extra shares issued free</text>
+  <text x="155" y="175" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Capitalizes reserves</text>
+  <text x="155" y="200" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Zero cash outflow</text>
+  <text x="155" y="225" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Reduces EPS &amp; MPS</text>
+  <text x="155" y="275" text-anchor="middle" fill="#0E9F6E" font-size="13" font-weight="bold" font-family="sans-serif">Popular in NEPSE</text>
+
+  <rect x="295" y="80" width="210" height="230" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="115" text-anchor="middle" fill="#12264F" font-size="16" font-weight="bold" font-family="sans-serif">Stock Splits</text>
+  <text x="400" y="150" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Divides par value (e.g. 2:1)</text>
+  <text x="400" y="175" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Shares double; par halved</text>
+  <text x="400" y="200" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Reserves untouched</text>
+  <text x="400" y="225" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Zero cash outflow</text>
+  <text x="400" y="275" text-anchor="middle" fill="#0E9F6E" font-size="13" font-weight="bold" font-family="sans-serif">Boosts Retail Liquidity</text>
+
+  <rect x="540" y="80" width="210" height="230" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="645" y="115" text-anchor="middle" fill="#12264F" font-size="16" font-weight="bold" font-family="sans-serif">Share Repurchase</text>
+  <text x="645" y="150" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Firm buys back own stock</text>
+  <text x="645" y="175" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Uses corporate cash</text>
+  <text x="645" y="200" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Shares outstanding fall</text>
+  <text x="645" y="225" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• EPS increases</text>
+  <text x="645" y="275" text-anchor="middle" fill="#0E9F6E" font-size="13" font-weight="bold" font-family="sans-serif">Signals Undervaluation</text>
+</svg>

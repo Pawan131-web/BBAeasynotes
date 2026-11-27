@@ -1,2 +1,1 @@
-export { default, metadata } from "../results/page";
-
+export { default, generateMetadata } from "../results/page";

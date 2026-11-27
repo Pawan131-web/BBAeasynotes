@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <rect width="800" height="420" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="380" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Four Informal Communication (Grapevine) Networks</text>
+  
+  <!-- Pattern 1: Single Strand -->
+  <g transform="translate(40, 80)">
+    <rect width="165" height="290" rx="10" fill="#FFFFFF" stroke="#12264F" stroke-width="1.5"/>
+    <rect width="165" height="32" rx="10" fill="#12264F"/>
+    <rect y="22" width="165" height="10" fill="#12264F"/>
+    <text x="82" y="22" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">1. Single Strand</text>
+    
+    <circle cx="82" cy="70" r="16" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="82" y="75" text-anchor="middle" font-size="12" font-weight="bold">A</text>
+    <path d="M 82 86 L 82 118" stroke="#12264F" stroke-width="2" marker-end="url(#arr)"/>
+    
+    <circle cx="82" cy="135" r="16" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="82" y="140" text-anchor="middle" font-size="12" font-weight="bold">B</text>
+    <path d="M 82 151 L 82 183" stroke="#12264F" stroke-width="2"/>
+    
+    <circle cx="82" cy="200" r="16" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="82" y="205" text-anchor="middle" font-size="12" font-weight="bold">C</text>
+    <path d="M 82 216 L 82 248" stroke="#12264F" stroke-width="2"/>
+    
+    <circle cx="82" cy="265" r="16" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="82" y="270" text-anchor="middle" font-size="12" font-weight="bold">D</text>
+  </g>
+  
+  <!-- Pattern 2: Gossip Chain -->
+  <g transform="translate(225, 80)">
+    <rect width="165" height="290" rx="10" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="1.5"/>
+    <rect width="165" height="32" rx="10" fill="#0E9F6E"/>
+    <rect y="22" width="165" height="10" fill="#0E9F6E"/>
+    <text x="82" y="22" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">2. Gossip Chain</text>
+    
+    <circle cx="82" cy="150" r="20" fill="#0E9F6E" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="82" y="155" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Hub</text>
+    
+    <!-- Satellites -->
+    <circle cx="40" cy="80" r="14" fill="#D1FAE5" stroke="#0E9F6E" stroke-width="1.5"/>
+    <path d="M 70 135 L 48 93" stroke="#0E9F6E" stroke-width="2"/>
+    
+    <circle cx="125" cy="80" r="14" fill="#D1FAE5" stroke="#0E9F6E" stroke-width="1.5"/>
+    <path d="M 94 135 L 118 93" stroke="#0E9F6E" stroke-width="2"/>
+    
+    <circle cx="35" cy="225" r="14" fill="#D1FAE5" stroke="#0E9F6E" stroke-width="1.5"/>
+    <path d="M 68 165 L 43 212" stroke="#0E9F6E" stroke-width="2"/>
+    
+    <circle cx="130" cy="225" r="14" fill="#D1FAE5" stroke="#0E9F6E" stroke-width="1.5"/>
+    <path d="M 96 165 L 122 212" stroke="#0E9F6E" stroke-width="2"/>
+  </g>
+  
+  <!-- Pattern 3: Probability Chain -->
+  <g transform="translate(410, 80)">
+    <rect width="165" height="290" rx="10" fill="#FFFFFF" stroke="#D9780A" stroke-width="1.5"/>
+    <rect width="165" height="32" rx="10" fill="#D9780A"/>
+    <rect y="22" width="165" height="10" fill="#D9780A"/>
+    <text x="82" y="22" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">3. Probability</text>
+    
+    <circle cx="45" cy="80" r="16" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+    <text x="45" y="85" text-anchor="middle" font-size="12" font-weight="bold">A</text>
+    
+    <circle cx="125" cy="130" r="14" fill="#FEF3C7" stroke="#D9780A" stroke-width="1.5"/>
+    <path d="M 60 88 L 112 122" stroke="#D9780A" stroke-width="2"/>
+    
+    <circle cx="40" cy="180" r="14" fill="#FEF3C7" stroke="#D9780A" stroke-width="1.5"/>
+    <path d="M 45 96 L 40 166" stroke="#D9780A" stroke-width="2"/>
+    
+    <circle cx="110" cy="235" r="14" fill="#FEF3C7" stroke="#D9780A" stroke-width="1.5"/>
+    <path d="M 125 144 L 113 221" stroke="#D9780A" stroke-width="2"/>
+    
+    <circle cx="55" cy="265" r="14" fill="#FEF3C7" stroke="#D9780A" stroke-width="1.5"/>
+    <path d="M 40 194 L 50 251" stroke="#D9780A" stroke-width="2"/>
+  </g>
+  
+  <!-- Pattern 4: Cluster Chain -->
+  <g transform="translate(595, 80)">
+    <rect width="165" height="290" rx="10" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.5"/>
+    <rect width="165" height="32" rx="10" fill="#8B5CF6"/>
+    <rect y="22" width="165" height="10" fill="#8B5CF6"/>
+    <text x="82" y="22" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">4. Cluster (Common)</text>
+    
+    <circle cx="82" cy="75" r="16" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="2"/>
+    <text x="82" y="80" text-anchor="middle" font-size="12" font-weight="bold">Lead</text>
+    
+    <circle cx="40" cy="145" r="14" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="1.5"/>
+    <path d="M 72 88 L 47 132" stroke="#8B5CF6" stroke-width="2"/>
+    
+    <circle cx="125" cy="145" r="14" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="1.5"/>
+    <path d="M 92 88 L 117 132" stroke="#8B5CF6" stroke-width="2"/>
+    
+    <!-- Sub-cluster under A -->
+    <circle cx="25" cy="225" r="12" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="1"/>
+    <circle cx="65" cy="225" r="12" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="1"/>
+    <path d="M 36 158 L 27 213" stroke="#8B5CF6" stroke-width="1.5"/>
+    <path d="M 45 158 L 60 213" stroke="#8B5CF6" stroke-width="1.5"/>
+  </g>
+</svg>

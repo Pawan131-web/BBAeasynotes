@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">Inland Revenue Administration Architecture</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">IRD, Large Taxpayers Office, Medium Taxpayers, and IROs</text>
+  
+  <g transform="translate(100, 110)">
+    <rect x="180" y="20" width="240" height="50" rx="6" fill="#12264F"/>
+    <text x="300" y="50" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Inland Revenue Department (IRD)</text>
+    
+    <line x1="300" y1="70" x2="300" y2="100" stroke="#64748B" stroke-width="2"/>
+    <line x1="120" y1="100" x2="480" y2="100" stroke="#64748B" stroke-width="2"/>
+    <line x1="120" y1="100" x2="120" y2="130" stroke="#64748B" stroke-width="2"/>
+    <line x1="300" y1="100" x2="300" y2="130" stroke="#64748B" stroke-width="2"/>
+    <line x1="480" y1="100" x2="480" y2="130" stroke="#64748B" stroke-width="2"/>
+    
+    <rect x="40" y="130" width="160" height="60" rx="6" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="120" y="155" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Large Taxpayers</text>
+    <text x="120" y="175" font-family="system-ui, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Office (LTO)</text>
+    
+    <rect x="220" y="130" width="160" height="60" rx="6" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <text x="300" y="155" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#D9780A" text-anchor="middle">Medium Taxpayers</text>
+    <text x="300" y="175" font-family="system-ui, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Office (MTO)</text>
+    
+    <rect x="400" y="130" width="160" height="60" rx="6" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <text x="480" y="155" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#12264F" text-anchor="middle">Inland Revenue</text>
+    <text x="480" y="175" font-family="system-ui, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Offices (IROs)</text>
+  </g>
+  <rect x="180" y="390" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="415" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Hierarchical Revenue Administration Under Ministry of Finance</text>
+
+</svg>

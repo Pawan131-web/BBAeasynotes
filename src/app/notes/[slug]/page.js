@@ -1,10 +1,9 @@
-import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getSubject } from "@/lib/api";
 import SubjectDetailClient from "@/components/notes/SubjectDetailClient";
 import ErrorState from "@/components/ErrorState";
-import LoadingSkeleton from "@/components/LoadingSkeleton";
+import { buildPageMetadata, DEFAULT_DESCRIPTION } from "@/lib/metadata";
 
 export const instant = false;
 
@@ -13,35 +12,39 @@ export async function generateMetadata({ params }) {
   const { data: subject, status } = await getSubject(slug);
 
   if (!subject) {
-    return {
-      title:
-        status === 404 || status === 400
-          ? "Subject Not Found — BBA Easy Notes"
-          : "Study Room — BBA Easy Notes",
-      description: "BBA study notes, syllabus, and exam resources for Nepali universities.",
-    };
+    const isMissing = status === 404 || status === 400;
+    return buildPageMetadata({
+      title: isMissing ? "Subject Not Found" : "Study Room",
+      description: DEFAULT_DESCRIPTION,
+      robots: isMissing ? { index: false, follow: false } : undefined,
+    });
   }
 
-  const uniSuffix = subject.university?.shortName
-    ? ` (${subject.university.shortName})`
-    : "";
-  const description =
-    subject.description ||
-    `${subject.name} — Semester ${subject.semester} BBA study notes, syllabus, and exam resources${uniSuffix}.`;
+  const uniShort = subject.university?.shortName?.trim();
+  const uniName = subject.university?.name?.trim();
+  const uniSuffix = uniShort ? ` (${uniShort})` : "";
+  const pageTitle = `${subject.name} — Semester ${subject.semester}${uniSuffix}`;
 
-  const hasNoUnits = (subject.units?.length ?? 0) === 0;
-  const hasNoResources = (subject.resources?.length ?? 0) === 0;
+  const hasDescription = Boolean(subject.description && subject.description.trim());
+  const hasOutline = Array.isArray(subject.outline) && subject.outline.length > 0;
+  const shouldIndex = hasDescription || hasOutline;
 
-  return {
-    title: `${subject.name} (Semester ${subject.semester}) — BBA Easy Notes`,
+  const description = hasDescription
+    ? subject.description.trim()
+    : DEFAULT_DESCRIPTION;
+
+  const canonicalPath = `/notes/${encodeURIComponent(subject.slug || slug)}`;
+
+  return buildPageMetadata({
+    title: pageTitle,
     description,
-    ...(hasNoUnits && hasNoResources
-      ? { robots: { index: false, follow: true } }
-      : {}),
-  };
+    path: canonicalPath,
+    robots: shouldIndex ? undefined : { index: false, follow: true },
+  });
 }
 
-async function SubjectDetailLoader({ slug }) {
+export default async function SubjectDetailPage({ params }) {
+  const { slug } = await params;
   const { data: subject, error, status } = await getSubject(slug);
 
   if (status === 404 || status === 400) {
@@ -69,25 +72,4 @@ async function SubjectDetailLoader({ slug }) {
   }
 
   return <SubjectDetailClient subject={subject} />;
-}
-
-function SubjectDetailFallback() {
-  return (
-    <div className="bg-[#F8FAFC] min-h-screen py-8 px-4 sm:px-6">
-      <div className="max-w-[1440px] mx-auto space-y-6">
-        <div className="h-32 rounded-2xl bg-white border border-slate-200/90 animate-pulse" />
-        <LoadingSkeleton variant="cards" count={3} />
-      </div>
-    </div>
-  );
-}
-
-export default async function SubjectDetailPage({ params }) {
-  const { slug } = await params;
-
-  return (
-    <Suspense fallback={<SubjectDetailFallback />}>
-      <SubjectDetailLoader slug={slug} />
-    </Suspense>
-  );
 }

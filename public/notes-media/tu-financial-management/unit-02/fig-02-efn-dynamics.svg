@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">External Funds Needed (EFN) Dynamics</text>
+  
+  <rect x="50" y="80" width="320" height="230" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="210" y="115" text-anchor="middle" fill="#12264F" font-size="16" font-weight="bold" font-family="sans-serif">Required Capital Outlays</text>
+  <rect x="70" y="135" width="280" height="60" rx="6" fill="#12264F"/>
+  <text x="210" y="160" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold" font-family="sans-serif">Required Asset Increase</text>
+  <text x="210" y="180" text-anchor="middle" fill="#ffffff" font-size="13" font-family="sans-serif">(A* / S0) × ΔS</text>
+  <text x="210" y="235" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">Working capital &amp; fixed plant</text>
+  <text x="210" y="260" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">needed to support new sales</text>
+
+  <text x="400" y="190" text-anchor="middle" fill="#12264F" font-size="28" font-weight="bold" font-family="sans-serif">−</text>
+
+  <rect x="430" y="80" width="320" height="230" rx="8" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="590" y="115" text-anchor="middle" fill="#0E9F6E" font-size="16" font-weight="bold" font-family="sans-serif">Internal &amp; Spontaneous Sources</text>
+  <rect x="450" y="135" width="280" height="60" rx="6" fill="#0E9F6E"/>
+  <text x="590" y="160" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold" font-family="sans-serif">Spontaneous Liab + Retained Earnings</text>
+  <text x="590" y="180" text-anchor="middle" fill="#ffffff" font-size="13" font-family="sans-serif">(L* / S0) × ΔS + (M × S1 × RR)</text>
+  <text x="590" y="235" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">Creditors, accrued expenses &amp;</text>
+  <text x="590" y="260" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">retained operating profits</text>
+
+  <text x="400" y="335" text-anchor="middle" fill="#D9780A" font-size="15" font-weight="bold" font-family="sans-serif">EFN = Required Assets − (Spontaneous Liabilities + Retained Earnings)</text>
+</svg>

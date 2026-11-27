@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#12264F" text-anchor="middle">Amabile Three-Component Model of Creativity</text>
+  
+  <!-- 3 Intersecting Circles Representation -->
+  <circle cx="280" cy="220" r="110" fill="#E1EFFE" fill-opacity="0.7" stroke="#12264F" stroke-width="2"/>
+  <circle cx="520" cy="220" r="110" fill="#DEF7EC" fill-opacity="0.7" stroke="#0E9F6E" stroke-width="2"/>
+  <circle cx="400" cy="330" r="110" fill="#FEF08A" fill-opacity="0.7" stroke="#D9780A" stroke-width="2"/>
+  
+  <!-- Labels for the 3 Components -->
+  <text x="240" y="190" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#12264F" text-anchor="middle">Domain Expertise</text>
+  <text x="240" y="215" font-family="system-ui, sans-serif" font-size="12" fill="#1E429F" text-anchor="middle">Technical knowledge,</text>
+  <text x="240" y="235" font-family="system-ui, sans-serif" font-size="12" fill="#1E429F" text-anchor="middle">principles &amp; talent</text>
+  
+  <text x="560" y="190" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0E9F6E" text-anchor="middle">Creative Thinking</text>
+  <text x="560" y="215" font-family="system-ui, sans-serif" font-size="12" fill="#03543F" text-anchor="middle">Cognitive flexibility,</text>
+  <text x="560" y="235" font-family="system-ui, sans-serif" font-size="12" fill="#03543F" text-anchor="middle">divergence &amp; heuristics</text>
+  
+  <text x="400" y="375" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#D9780A" text-anchor="middle">Intrinsic Motivation</text>
+  <text x="400" y="398" font-family="system-ui, sans-serif" font-size="12" fill="#78350F" text-anchor="middle">Inner passion, curiosity &amp; engagement</text>
+  
+  <!-- Center Intersection: High Creativity -->
+  <circle cx="400" cy="250" r="35" fill="#12264F"/>
+  <text x="400" y="247" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">BREAKTHROUGH</text>
+  <text x="400" y="262" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">CREATIVITY</text>
+  
+  <text x="400" y="460" font-family="system-ui, sans-serif" font-size="13" fill="#6B7280" text-anchor="middle">Teresa Amabile's intersectional model: expertise, creative processes, and task motivation</text>
+</svg>

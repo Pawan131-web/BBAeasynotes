@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Sequential Stages of Product Development</text>
+
+  <!-- Flowchart Stages -->
+  <g transform="translate(60, 110)">
+    <!-- Stage 1 -->
+    <rect x="0" y="0" width="115" height="100" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="57" y="35" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">1. Idea</text>
+    <text x="57" y="55" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Generation</text>
+    <text x="57" y="80" font-family="Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle">R&amp;D, Market</text>
+
+    <!-- Arrow 1 -->
+    <line x1="115" y1="50" x2="140" y2="50" stroke="#12264F" stroke-width="2"/>
+
+    <!-- Stage 2 -->
+    <rect x="140" y="0" width="115" height="100" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="197" y="35" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">2. Feasibility</text>
+    <text x="197" y="55" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Screening</text>
+    <text x="197" y="80" font-family="Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle">Tech &amp; ROI</text>
+
+    <!-- Arrow 2 -->
+    <line x1="255" y1="50" x2="280" y2="50" stroke="#12264F" stroke-width="2"/>
+
+    <!-- Stage 3 -->
+    <rect x="280" y="0" width="115" height="100" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+    <text x="337" y="35" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">3. Detailed</text>
+    <text x="337" y="55" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Design</text>
+    <text x="337" y="80" font-family="Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle">CAD / Specs</text>
+
+    <!-- Arrow 3 -->
+    <line x1="395" y1="50" x2="420" y2="50" stroke="#12264F" stroke-width="2"/>
+
+    <!-- Stage 4 -->
+    <rect x="420" y="0" width="115" height="100" rx="8" fill="#F3E8FF" stroke="#7E22CE" stroke-width="2"/>
+    <text x="477" y="35" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#7E22CE" text-anchor="middle">4. Prototype</text>
+    <text x="477" y="55" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#7E22CE" text-anchor="middle">&amp; Testing</text>
+    <text x="477" y="80" font-family="Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle">Trial Run</text>
+
+    <!-- Arrow 4 -->
+    <line x1="535" y1="50" x2="560" y2="50" stroke="#12264F" stroke-width="2"/>
+
+    <!-- Stage 5 -->
+    <rect x="560" y="0" width="120" height="100" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="620" y="35" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">5. Commercial</text>
+    <text x="620" y="55" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Launch</text>
+    <text x="620" y="80" font-family="Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle">Full Scale</text>
+  </g>
+
+  <!-- Concurrent Engineering Banner -->
+  <rect x="60" y="270" width="680" height="100" rx="10" fill="#F8FAFC" stroke="#64748B" stroke-width="2"/>
+  <text x="400" y="305" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Concurrent Engineering &amp; Value Analysis</text>
+  <text x="400" y="335" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle">Cross-functional integration of Design, Manufacturing, Marketing, &amp; Finance</text>
+  <text x="400" y="355" font-family="Arial, sans-serif" font-size="14" fill="#555555" text-anchor="middle">Shortens development cycles and eliminates downstream production bottlenecks</text>
+</svg>

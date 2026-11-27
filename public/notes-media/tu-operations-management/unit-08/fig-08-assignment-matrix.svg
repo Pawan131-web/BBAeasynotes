@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Assignment Problem (n Jobs to n Machines)</text>
+
+  <!-- Matrix Table -->
+  <g transform="translate(160, 100)">
+    <!-- Header Row -->
+    <rect x="100" y="0" width="80" height="40" fill="#12264F"/>
+    <text x="140" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">M1</text>
+    <rect x="180" y="0" width="80" height="40" fill="#12264F"/>
+    <text x="220" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">M2</text>
+    <rect x="260" y="0" width="80" height="40" fill="#12264F"/>
+    <text x="300" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">M3</text>
+    <rect x="340" y="0" width="80" height="40" fill="#12264F"/>
+    <text x="380" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">M4</text>
+
+    <!-- Row 1: Job 1 -->
+    <rect x="0" y="40" width="100" height="40" fill="#12264F"/>
+    <text x="50" y="65" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Job 1</text>
+    <rect x="100" y="40" width="80" height="40" fill="#F0FDF4" stroke="#CBD5E1"/>
+    <text x="140" y="65" font-family="Arial, sans-serif" font-size="14" fill="#0E9F6E" font-weight="bold" text-anchor="middle">[0]*</text>
+    <rect x="180" y="40" width="80" height="40" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="220" y="65" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle">4</text>
+    <rect x="260" y="40" width="80" height="40" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="300" y="65" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle">2</text>
+    <rect x="340" y="40" width="80" height="40" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="380" y="65" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle">5</text>
+
+    <!-- Row 2: Job 2 -->
+    <rect x="0" y="80" width="100" height="40" fill="#12264F"/>
+    <text x="50" y="105" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Job 2</text>
+    <rect x="100" y="80" width="80" height="40" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="140" y="105" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle">3</text>
+    <rect x="180" y="80" width="80" height="40" fill="#F0FDF4" stroke="#CBD5E1"/>
+    <text x="220" y="105" font-family="Arial, sans-serif" font-size="14" fill="#0E9F6E" font-weight="bold" text-anchor="middle">[0]*</text>
+    <rect x="260" y="80" width="80" height="40" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="300" y="105" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle">6</text>
+    <rect x="340" y="80" width="80" height="40" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="380" y="105" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle">1</text>
+
+    <!-- Row 3: Job 3 -->
+    <rect x="0" y="120" width="100" height="40" fill="#12264F"/>
+    <text x="50" y="145" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Job 3</text>
+    <rect x="100" y="120" width="80" height="40" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="140" y="145" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle">2</text>
+    <rect x="180" y="120" width="80" height="40" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="220" y="145" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle">1</text>
+    <rect x="260" y="120" width="80" height="40" fill="#F0FDF4" stroke="#CBD5E1"/>
+    <text x="300" y="145" font-family="Arial, sans-serif" font-size="14" fill="#0E9F6E" font-weight="bold" text-anchor="middle">[0]*</text>
+    <rect x="340" y="120" width="80" height="40" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="380" y="145" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle">3</text>
+
+    <!-- Row 4: Job 4 -->
+    <rect x="0" y="160" width="100" height="40" fill="#12264F"/>
+    <text x="50" y="185" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Job 4</text>
+    <rect x="100" y="160" width="80" height="40" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="140" y="185" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle">4</text>
+    <rect x="180" y="160" width="80" height="40" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="220" y="185" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle">3</text>
+    <rect x="260" y="160" width="80" height="40" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="300" y="185" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle">2</text>
+    <rect x="340" y="160" width="80" height="40" fill="#F0FDF4" stroke="#CBD5E1"/>
+    <text x="380" y="185" font-family="Arial, sans-serif" font-size="14" fill="#0E9F6E" font-weight="bold" text-anchor="middle">[0]*</text>
+  </g>
+
+  <!-- Explanatory note -->
+  <text x="400" y="360" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">One-to-One Unique Optimal Assignment: J1→M1, J2→M2, J3→M3, J4→M4</text>
+</svg>

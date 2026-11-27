@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="36" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Common Stock vs. Preferred Stock Structure</text>
+  <text x="400" y="58" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Comparison of Ownership Claims, Voting Rights, and Cash Flow Priorities</text>
+
+  <!-- Common Stock -->
+  <rect x="80" y="100" width="300" height="260" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <rect x="80" y="100" width="300" height="40" rx="8" fill="#12264F"/>
+  <text x="230" y="125" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Common Stock (Equity)</text>
+  <text x="100" y="165" font-family="sans-serif" font-size="13" fill="#12264F">• True residual owners of the company</text>
+  <text x="100" y="195" font-family="sans-serif" font-size="13" fill="#12264F">• Full voting rights (Board of Directors)</text>
+  <text x="100" y="225" font-family="sans-serif" font-size="13" fill="#12264F">• Variable dividends based on board discretion</text>
+  <text x="100" y="255" font-family="sans-serif" font-size="13" fill="#12264F">• Preemptive right to buy new shares</text>
+  <text x="100" y="285" font-family="sans-serif" font-size="13" fill="#12264F">• Last priority in liquidation (highest risk)</text>
+  <text x="100" y="315" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E">• Unlimited upside capital gain potential</text>
+
+  <!-- Preferred Stock -->
+  <rect x="420" y="100" width="300" height="260" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <rect x="420" y="100" width="300" height="40" rx="8" fill="#D9780A"/>
+  <text x="570" y="125" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Preferred Stock (Hybrid)</text>
+  <text x="440" y="165" font-family="sans-serif" font-size="13" fill="#B45309">• Hybrid security (debt + equity characteristics)</text>
+  <text x="440" y="195" font-family="sans-serif" font-size="13" fill="#B45309">• Generally non-voting rights</text>
+  <text x="440" y="225" font-family="sans-serif" font-size="13" fill="#B45309">• Fixed dividend rate (stated % of par value)</text>
+  <text x="440" y="255" font-family="sans-serif" font-size="13" fill="#B45309">• Cumulative dividend rights in arrears</text>
+  <text x="440" y="285" font-family="sans-serif" font-size="13" fill="#B45309">• Priority over common stock in liquidation</text>
+  <text x="440" y="315" font-family="sans-serif" font-size="13" font-weight="bold" fill="#DC2626">• Capped upside return (fixed dividend)</text>
+</svg>

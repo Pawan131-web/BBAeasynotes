@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#ffffff"/>
+  <text x="400" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Ordinary Least Squares (OLS) Regression Line and Residuals</text>
+  <text x="400" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">Minimizing the sum of squared vertical deviations: Σe² = Σ(Y - Ŷ)²</text>
+
+  <!-- Axes -->
+  <line x1="100" y1="400" x2="720" y2="400" stroke="#1E293B" stroke-width="2"/>
+  <line x1="100" y1="400" x2="100" y2="80" stroke="#1E293B" stroke-width="2"/>
+  <text x="730" y="405" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">X (Predictor / Advertising)</text>
+  <text x="90" y="70" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">Y (Sales)</text>
+
+  <!-- OLS Line: Ŷ = a + bX -->
+  <line x1="130" y1="360" x2="680" y2="120" stroke="#1D4ED8" stroke-width="3"/>
+  <text x="690" y="115" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#1D4ED8">Ŷ = a + bX (Fitted Line)</text>
+
+  <!-- Intercept 'a' marker -->
+  <line x1="95" y1="373" x2="105" y2="373" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="100" cy="373" r="4" fill="#DC2626"/>
+  <text x="80" y="377" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#DC2626">Intercept (a)</text>
+
+  <!-- Data points and vertical residuals (e_i = Y_i - Ŷ_i) -->
+  <!-- Point 1 (above line) -->
+  <circle cx="220" cy="280" r="5" fill="#D9780A"/>
+  <line x1="220" y1="280" x2="220" y2="321" stroke="#DC2626" stroke-width="2" stroke-dasharray="3,3"/>
+  <circle cx="220" cy="321" r="3" fill="#1D4ED8"/>
+  <text x="230" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#B45309">e₁ &gt; 0</text>
+
+  <!-- Point 2 (below line) -->
+  <circle cx="340" cy="300" r="5" fill="#D9780A"/>
+  <line x1="340" y1="300" x2="340" y2="268" stroke="#DC2626" stroke-width="2" stroke-dasharray="3,3"/>
+  <circle cx="340" cy="268" r="3" fill="#1D4ED8"/>
+  <text x="350" y="290" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#B45309">e₂ &lt; 0</text>
+
+  <!-- Point 3 (above line) -->
+  <circle cx="480" cy="170" r="5" fill="#D9780A"/>
+  <line x1="480" y1="170" x2="480" y2="207" stroke="#DC2626" stroke-width="2" stroke-dasharray="3,3"/>
+  <circle cx="480" cy="207" r="3" fill="#1D4ED8"/>
+  <text x="490" y="185" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#B45309">e₃ &gt; 0</text>
+
+  <!-- Point 4 (below line) -->
+  <circle cx="600" cy="185" r="5" fill="#D9780A"/>
+  <line x1="600" y1="185" x2="600" y2="155" stroke="#DC2626" stroke-width="2" stroke-dasharray="3,3"/>
+  <circle cx="600" cy="155" r="3" fill="#1D4ED8"/>
+  <text x="610" y="175" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#B45309">e₄ &lt; 0</text>
+
+  <!-- OLS Optimization Callout Box -->
+  <rect x="420" y="320" width="310" height="65" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="430" y="340" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E293B">Least Squares Criterion:</text>
+  <text x="430" y="358" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">Find a and b such that Σe² = Σ(Y - a - bX)² is minimized</text>
+  <text x="430" y="374" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#0E9F6E">Property: Sum of residuals Σe = 0</text>
+</svg>

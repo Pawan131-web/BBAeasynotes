@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Kelley's Covariation Model of Attribution</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Determining Internal (Personal) vs. External (Situational) Causes</text>
+
+  <!-- Dimension 1: Consensus -->
+  <rect x="60" y="100" width="200" height="140" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="160" y="130" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Consensus</text>
+  <text x="160" y="160" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Do others act this way?</text>
+  <text x="160" y="190" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">High: Everyone does</text>
+  <text x="160" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Low: Only this person</text>
+
+  <!-- Dimension 2: Distinctiveness -->
+  <rect x="300" y="100" width="200" height="140" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="130" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Distinctiveness</text>
+  <text x="400" y="160" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Different in other tasks?</text>
+  <text x="400" y="190" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">High: Unique to this situation</text>
+  <text x="400" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Low: Behaves same in all</text>
+
+  <!-- Dimension 3: Consistency -->
+  <rect x="540" y="100" width="200" height="140" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="640" y="130" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#D9780A" text-anchor="middle">Consistency</text>
+  <text x="640" y="160" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Same behavior over time?</text>
+  <text x="640" y="190" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">High: Always acts like this</text>
+  <text x="640" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Low: Rare / occasional</text>
+
+  <!-- Outcome Box -->
+  <rect x="150" y="280" width="500" height="120" rx="8" fill="#F9FAFB" stroke="#6B7280" stroke-width="2"/>
+  <text x="400" y="315" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Attribution Rules:</text>
+  <text x="400" y="345" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Low Consensus + Low Distinctiveness + High Consistency = Internal (Person) Cause</text>
+  <text x="400" y="375" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• High Consensus + High Distinctiveness + High Consistency = External (Situation) Cause</text>
+</svg>

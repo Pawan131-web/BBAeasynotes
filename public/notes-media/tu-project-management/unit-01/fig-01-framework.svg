@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="40" y="30" width="720" height="60" rx="8" fill="#12264F"/>
+  <text x="400" y="68" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle">Introduction to Project Management: Operations Architecture</text>
+  
+  <rect x="70" y="130" width="300" height="140" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="220" y="165" fill="#12264F" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">Phase 1: Input / Structure</text>
+  <text x="220" y="205" fill="#374151" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Capacity &amp; Input</text>
+  <text x="220" y="235" fill="#0E9F6E" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Foundational Component</text>
+  
+  <rect x="430" y="130" width="300" height="140" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="580" y="165" fill="#12264F" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">Phase 2: Execution / Process</text>
+  <text x="580" y="205" fill="#374151" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Process Workflow</text>
+  <text x="580" y="235" fill="#D9780A" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Analytical Framework</text>
+  
+  <line x1="370" y1="200" x2="430" y2="200" stroke="#12264F" stroke-width="3" marker-end="url(#arrow)"/>
+  
+  <rect x="70" y="310" width="300" height="140" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="220" y="345" fill="#12264F" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">Phase 3: Control &amp; Monitoring</text>
+  <text x="220" y="385" fill="#374151" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Quality Audit</text>
+  <text x="220" y="415" fill="#12264F" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Governance &amp; Standard</text>
+  
+  <rect x="430" y="310" width="300" height="140" rx="8" fill="#F9FAFB" stroke="#4B5563" stroke-width="2"/>
+  <text x="580" y="345" fill="#12264F" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">Phase 4: Strategic Impact</text>
+  <text x="580" y="385" fill="#374151" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">System Performance</text>
+  <text x="580" y="415" fill="#0E9F6E" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Optimized Outcome</text>
+  
+  <line x1="580" y1="270" x2="580" y2="310" stroke="#12264F" stroke-width="3"/>
+  <line x1="430" y1="380" x2="370" y2="380" stroke="#12264F" stroke-width="3"/>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#12264F"/>
+    </marker>
+  </defs>
+</svg>

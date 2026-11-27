@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#ffffff" />
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+  <text x="400" y="55" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">Syntactic Architecture &amp; Sentence Variety</text>
+  <text x="400" y="80" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#64748b">Mastering Simple, Compound, Complex, and Compound-Complex sentence structures</text>
+  <g>
+    <rect x="50" y="110" width="210" height="150" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" />
+    <text x="155.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Simple Sentence</text>
+    <text x="62" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Single independent clause: One subject + verb</text>
+    <text x="62" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Delivers punchy, emphatic claims</text>
+    <text x="62" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Example: Economic growth accelerated.</text>
+    <text x="62" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Overuse leads to choppy, monotonous prose</text>
+  </g>
+  <g>
+    <rect x="295" y="110" width="210" height="150" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />
+    <text x="400.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Compound Sentence</text>
+    <text x="307" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Two independent clauses joined by coordinator</text>
+    <text x="307" y="174" font-family="sans-serif" font-size="11" fill="#334155">• FANBOYS (For, And, Nor, But, Or, Yet, So)</text>
+    <text x="307" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Example: Exports expanded, but imports surged.</text>
+    <text x="307" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Balances two ideas of equal cognitive weight</text>
+  </g>
+  <g>
+    <rect x="540" y="110" width="210" height="150" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+    <text x="645.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Complex Sentence</text>
+    <text x="552" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Independent clause + Subordinate clause</text>
+    <text x="552" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Subordinators (Although, Because, Since, If)</text>
+    <text x="552" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Example: Although inflation rose, jobs held steady.</text>
+    <text x="552" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Establishes nuanced hierarchical logic</text>
+  </g>
+  <g>
+    <rect x="150" y="300" width="500" height="140" rx="8" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.5" />
+    <text x="400.0" y="324" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Compound-Complex Sentence Structure</text>
+    <text x="162" y="346" font-family="sans-serif" font-size="11" fill="#334155">• Combines at least two independent clauses and one or more subordinate clauses.</text>
+    <text x="162" y="364" font-family="sans-serif" font-size="11" fill="#334155">• Example: While the central bank cut interest rates, commercial banks hesitated, and lending stalled.</text>
+    <text x="162" y="382" font-family="sans-serif" font-size="11" fill="#334155">• Essential for sophisticated academic synthesis and professional legal/business drafting.</text>
+  </g>
+</svg>

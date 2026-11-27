@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Approaches to Measuring Personality</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Objective Inventories vs. Projective Psychological Assessments</text>
+
+  <!-- Objective Inventories -->
+  <rect x="80" y="110" width="280" height="250" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="220" y="145" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#12264F" text-anchor="middle">Objective Approaches</text>
+  <text x="220" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Structured Self-Reports</text>
+  <text x="220" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Standardized Scoring (Likert)</text>
+  <text x="220" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• 16 PF Questionnaire</text>
+  <text x="220" y="270" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• High Reliability &amp; Norms</text>
+  <text x="220" y="320" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Used for Hiring &amp; Research</text>
+
+  <!-- Projective Tests -->
+  <rect x="440" y="110" width="280" height="250" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="580" y="145" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#D9780A" text-anchor="middle">Projective Approaches</text>
+  <text x="580" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Ambiguous Visual Stimuli</text>
+  <text x="580" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Rorschach Inkblot Test</text>
+  <text x="580" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Thematic Apperception Test (TAT)</text>
+  <text x="580" y="270" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Unconscious Motive Discovery</text>
+  <text x="580" y="320" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Clinical Diagnostics Focus</text>
+</svg>

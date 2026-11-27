@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">The Computation of Total Taxable Income</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Aggregating Heads, Reductions, and Tax Liability</text>
+  
+  <g transform="translate(80, 110)">
+    <rect x="50" y="20" width="500" height="45" rx="6" fill="#12264F"/>
+    <text x="300" y="48" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Step 1: Total Assessable Income = Employment + Business + Investment</text>
+    
+    <rect x="50" y="80" width="500" height="45" rx="6" fill="#0E9F6E"/>
+    <text x="300" y="108" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Step 2: Less Allowable Reductions (SSF, Retirement Contrib., Insurance)</text>
+    
+    <rect x="50" y="140" width="500" height="45" rx="6" fill="#D9780A"/>
+    <text x="300" y="168" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Step 3: Taxable Income = Assessable Income - Allowable Reductions</text>
+    
+    <rect x="50" y="200" width="500" height="45" rx="6" fill="#12264F"/>
+    <text x="300" y="228" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Step 4: Gross Tax Liability = Apply Progressive Slabs (or Flat Corporate Rate)</text>
+    
+    <rect x="50" y="260" width="500" height="45" rx="6" fill="#0E9F6E"/>
+    <text x="300" y="288" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Step 5: Net Tax Payable = Gross Tax - Medical Tax Credit - Advance TDS</text>
+  </g>
+  <rect x="180" y="390" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="415" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Standard Five-Step Sequence for Personal and Corporate Tax Filing</text>
+
+</svg>

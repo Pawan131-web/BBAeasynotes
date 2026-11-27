@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Service Blueprinting Architecture</text>
+
+  <!-- Physical Evidence -->
+  <rect x="50" y="70" width="700" height="50" rx="6" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1"/>
+  <text x="180" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Physical Evidence:</text>
+  <text x="330" y="100" font-family="Arial, sans-serif" font-size="14" fill="#333333">Website • Hotel Lobby • Signage • Uniforms • Invoices</text>
+
+  <!-- Line of Interaction -->
+  <line x1="50" y1="135" x2="750" y2="135" stroke="#0E9F6E" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="750" y="130" font-family="Arial, sans-serif" font-size="12" fill="#0E9F6E" text-anchor="end">Line of Interaction</text>
+
+  <!-- Customer Actions -->
+  <rect x="50" y="145" width="700" height="50" rx="6" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="1"/>
+  <text x="180" y="175" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">Customer Actions:</text>
+  <text x="330" y="175" font-family="Arial, sans-serif" font-size="14" fill="#333333">Arrives at facility • Places order • Receives service • Pays bill</text>
+
+  <!-- Line of Visibility -->
+  <line x1="50" y1="210" x2="750" y2="210" stroke="#12264F" stroke-width="2"/>
+  <text x="750" y="205" font-family="Arial, sans-serif" font-size="12" fill="#12264F" text-anchor="end">Line of Visibility (Frontstage / Backstage)</text>
+
+  <!-- Onstage Contact -->
+  <rect x="50" y="220" width="700" height="50" rx="6" fill="#EFF6FF" stroke="#12264F" stroke-width="1"/>
+  <text x="180" y="250" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Onstage Contact:</text>
+  <text x="330" y="250" font-family="Arial, sans-serif" font-size="14" fill="#333333">Reception greeting • Waitstaff order taking • Doctor consultation</text>
+
+  <!-- Line of Internal Interaction -->
+  <line x1="50" y1="285" x2="750" y2="285" stroke="#D9780A" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="750" y="280" font-family="Arial, sans-serif" font-size="12" fill="#D9780A" text-anchor="end">Line of Internal Interaction</text>
+
+  <!-- Backstage Contact -->
+  <rect x="50" y="295" width="700" height="50" rx="6" fill="#FEF3C7" stroke="#D9780A" stroke-width="1"/>
+  <text x="180" y="325" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#D9780A">Backstage Contact:</text>
+  <text x="330" y="325" font-family="Arial, sans-serif" font-size="14" fill="#333333">Kitchen food preparation • Order entry into database • Dispatch</text>
+
+  <!-- Support Processes -->
+  <rect x="50" y="360" width="700" height="50" rx="6" fill="#F1F5F9" stroke="#64748B" stroke-width="1"/>
+  <text x="180" y="390" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#64748B">Support Processes:</text>
+  <text x="330" y="390" font-family="Arial, sans-serif" font-size="14" fill="#333333">Banking settlement • Inventory procurement • IT server network</text>
+</svg>

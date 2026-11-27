@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">360-Degree Multi-Source Feedback Architecture</text>
+  <text x="400" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">Comprehensive performance data collected across all stakeholder touchpoints</text>
+
+  <!-- Central Hub: The Leader -->
+  <circle cx="400" cy="240" r="70" fill="#12264F"/>
+  <text x="400" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">TARGET</text>
+  <text x="400" y="255" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">LEADER</text>
+
+  <!-- Node 1: Immediate Supervisor (Top) -->
+  <rect x="310" y="85" width="180" height="60" rx="8" fill="#EEF2F6" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Supervisors / Board</text>
+  <text x="400" y="130" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">Strategic goals, formal results</text>
+  <line x1="400" y1="145" x2="400" y2="170" stroke="#12264F" stroke-width="2"/>
+
+  <!-- Node 2: Subordinates / Direct Reports (Bottom) -->
+  <rect x="310" y="335" width="180" height="60" rx="8" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="360" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">Subordinates (Reports)</text>
+  <text x="400" y="380" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">Empathy, fairness, delegation</text>
+  <line x1="400" y1="310" x2="400" y2="335" stroke="#0E9F6E" stroke-width="2"/>
+
+  <!-- Node 3: Peers &amp; Colleagues (Left) -->
+  <rect x="70" y="210" width="180" height="60" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+  <text x="160" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#D9780A">Peers &amp; Team Members</text>
+  <text x="160" y="255" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">Collaboration, trust, sharing</text>
+  <line x1="250" y1="240" x2="330" y2="240" stroke="#D9780A" stroke-width="2"/>
+
+  <!-- Node 4: Customers &amp; Clients (Right) -->
+  <rect x="550" y="210" width="180" height="60" rx="8" fill="#EEF2F6" stroke="#12264F" stroke-width="2"/>
+  <text x="640" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Clients &amp; Stakeholders</text>
+  <text x="640" y="255" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">Responsiveness, service ethics</text>
+  <line x1="470" y1="240" x2="550" y2="240" stroke="#12264F" stroke-width="2"/>
+
+  <!-- Self-Evaluation Badge -->
+  <rect x="330" y="275" width="140" height="25" rx="4" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="400" y="292" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#12264F">+ Self-Evaluation</text>
+</svg>

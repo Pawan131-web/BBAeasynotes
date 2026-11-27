@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">Allowable Business Deductions vs Non-Deductible Costs</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">General Rule (Sec. 13) and Specific Statutory Caps</text>
+  
+  <g transform="translate(60, 120)">
+    <rect x="0" y="0" width="310" height="230" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect x="0" y="0" width="310" height="40" rx="8" fill="#0E9F6E"/>
+    <text x="155" y="26" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Deductible Expenses (Sec. 13)</text>
+    <text x="20" y="75" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Wholly &amp; exclusively for business</text>
+    <text x="20" y="105" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Cost of goods sold (COGS, Sec. 15)</text>
+    <text x="20" y="135" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Depreciation (Schedule 2)</text>
+    <text x="20" y="165" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Repairs &amp; Maintenance (7% cap)</text>
+    <text x="20" y="195" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Pollution Control (50% cap)</text>
+  </g>
+  <g transform="translate(430, 120)">
+    <rect x="0" y="0" width="310" height="230" rx="8" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <rect x="0" y="0" width="310" height="40" rx="8" fill="#D9780A"/>
+    <text x="155" y="26" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Non-Deductible Costs (Sec. 21)</text>
+    <text x="20" y="75" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Domestic or personal expenses</text>
+    <text x="20" y="105" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Income tax paid &amp; tax fines</text>
+    <text x="20" y="135" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Expenses on exempt incomes</text>
+    <text x="20" y="165" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Cash payments > NPR 50,000</text>
+    <text x="20" y="195" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Payments lacking PAN / VAT bill</text>
+  </g>
+  <rect x="180" y="390" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="415" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Statutory Classification of Business Outlays</text>
+
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#ffffff"/>
+  <text x="400" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Box-and-Whisker Plot &amp; Five-Number Summary</text>
+  <text x="400" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">Anatomy of quartile dispersion, skewness detection, and 1.5 × IQR outlier fences</text>
+
+  <!-- Main Axis -->
+  <line x1="80" y1="360" x2="720" y2="360" stroke="#1E293B" stroke-width="2"/>
+  <!-- Axis Ticks &amp; Scale (0 to 100) -->
+  <!-- scale: x = 120 + val * 5.6 -->
+  <!-- 0=120, 20=232, 40=344, 60=456, 80=568, 100=680 -->
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B" text-anchor="middle">
+    <line x1="120" y1="360" x2="120" y2="368" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="120" y="385">0</text>
+    <line x1="232" y1="360" x2="232" y2="368" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="232" y="385">20</text>
+    <line x1="344" y1="360" x2="344" y2="368" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="344" y="385">40</text>
+    <line x1="456" y1="360" x2="456" y2="368" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="456" y="385">60</text>
+    <line x1="568" y1="360" x2="568" y2="368" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="568" y="385">80</text>
+    <line x1="680" y1="360" x2="680" y2="368" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="680" y="385">100</text>
+    <text x="400" y="415" font-size="13" font-weight="bold" fill="#12264F">Monthly Sales Observations Scale (NPR in '000)</text>
+  </g>
+
+  <!-- The Box: Q1 = 35 (x=316), Median = 48 (x=389), Q3 = 68 (x=501) -->
+  <!-- Box height: y=160 to y=260 (height=100) -->
+  <rect x="316" y="160" width="185" height="100" rx="4" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2.5"/>
+
+  <!-- Median Line (at x=389) -->
+  <line x1="389" y1="160" x2="389" y2="260" stroke="#DC2626" stroke-width="3"/>
+
+  <!-- Whiskers -->
+  <!-- Left Whisker: from Min = 18 (x=221) to Q1 (x=316) -->
+  <line x1="221" y1="210" x2="316" y2="210" stroke="#1E293B" stroke-width="2"/>
+  <line x1="221" y1="185" x2="221" y2="235" stroke="#1E293B" stroke-width="2.5"/>
+
+  <!-- Right Whisker: from Q3 (x=501) to Max non-outlier = 88 (x=613) -->
+  <line x1="501" y1="210" x2="613" y2="210" stroke="#1E293B" stroke-width="2"/>
+  <line x1="613" y1="185" x2="613" y2="235" stroke="#1E293B" stroke-width="2.5"/>
+
+  <!-- Outliers: e.g. at x=98 (x=669) -->
+  <circle cx="669" cy="210" r="6" fill="#DC2626" stroke="#B91C1C" stroke-width="1.5"/>
+  <text x="669" y="195" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#DC2626">Outlier (98)</text>
+
+  <!-- Labels for Five-Number Summary -->
+  <!-- Min -->
+  <line x1="221" y1="235" x2="221" y2="310" stroke="#64748B" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="221" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E293B">Min = 18</text>
+
+  <!-- Q1 -->
+  <line x1="316" y1="260" x2="316" y2="310" stroke="#64748B" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="316" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">Q1 = 35</text>
+  <text x="316" y="340" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#2563EB">(25th %ile)</text>
+
+  <!-- Median (Q2) -->
+  <line x1="389" y1="260" x2="389" y2="310" stroke="#DC2626" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="389" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#DC2626">Median = 48</text>
+  <text x="389" y="340" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#DC2626">(50th %ile)</text>
+
+  <!-- Q3 -->
+  <line x1="501" y1="260" x2="501" y2="310" stroke="#64748B" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="501" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">Q3 = 68</text>
+  <text x="501" y="340" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#2563EB">(75th %ile)</text>
+
+  <!-- Max Whisker -->
+  <line x1="613" y1="235" x2="613" y2="310" stroke="#64748B" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="613" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E293B">Max = 88</text>
+
+  <!-- Interquartile Range (IQR) Bracket -->
+  <line x1="316" y1="140" x2="501" y2="140" stroke="#0E9F6E" stroke-width="2"/>
+  <line x1="316" y1="135" x2="316" y2="145" stroke="#0E9F6E" stroke-width="2"/>
+  <line x1="501" y1="135" x2="501" y2="145" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="408" y="130" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#065F46">IQR = Q3 - Q1 = 33 (Middle 50% of Data)</text>
+
+  <!-- Fences Annotation Box -->
+  <rect x="520" y="70" width="230" height="65" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="530" y="88" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#1E293B">Outlier Detection Rules:</text>
+  <text x="530" y="105" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">Upper Fence = Q3 + 1.5 × IQR = 117.5</text>
+  <text x="530" y="122" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">Lower Fence = Q1 - 1.5 × IQR = -14.5</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#ffffff" />
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+  <text x="400" y="55" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">Business Cycles &amp; External Sector Equilibrium</text>
+  <text x="400" y="80" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#64748b">Phases of economic fluctuations and Balance of Payments accounting</text>
+  <g>
+    <rect x="50" y="110" width="210" height="150" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+    <text x="155.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Phases of Business Cycle</text>
+    <text x="62" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Expansion / Recovery: Rising GDP, jobs, &amp; sales</text>
+    <text x="62" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Peak: Capacity constraints, rising inflation</text>
+    <text x="62" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Contraction / Recession: Falling output &amp; demand</text>
+    <text x="62" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Trough: Output hits bottom before revival</text>
+  </g>
+  <g>
+    <rect x="295" y="110" width="210" height="150" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+    <text x="400.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Balance of Payments (BOP)</text>
+    <text x="307" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Current Account: Goods trade, services, remittances</text>
+    <text x="307" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Capital &amp; Financial Account: FDI, foreign loans</text>
+    <text x="307" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Overall BOP Balance = Current + Capital + Financial</text>
+    <text x="307" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Changes in official foreign exchange reserves</text>
+  </g>
+  <g>
+    <rect x="540" y="110" width="210" height="150" rx="8" fill="#faf5ff" stroke="#9333ea" stroke-width="1.5" />
+    <text x="645.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">External Sector Equilibrium</text>
+    <text x="552" y="156" font-family="sans-serif" font-size="11" fill="#334155">• BOP Deficit: Inflows &lt; Outflows (FX reserves drain)</text>
+    <text x="552" y="174" font-family="sans-serif" font-size="11" fill="#334155">• BOP Surplus: Inflows > Outflows (FX reserves build)</text>
+    <text x="552" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Remittance in Nepal: Critical stabilizer funding massive merchandise trade deficits</text>
+  </g>
+  <g>
+    <rect x="150" y="300" width="500" height="140" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+    <text x="400.0" y="324" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Business Cycle Management</text>
+    <text x="162" y="346" font-family="sans-serif" font-size="11" fill="#334155">• Counter-cyclical fiscal policy: Run surpluses in booms, run deficits in recessions.</text>
+    <text x="162" y="364" font-family="sans-serif" font-size="11" fill="#334155">• Counter-cyclical monetary policy: Raise rates during expansions, cut rates during contractions.</text>
+    <text x="162" y="382" font-family="sans-serif" font-size="11" fill="#334155">• Automatic stabilizers: Progressive income taxes and unemployment benefits.</text>
+  </g>
+</svg>

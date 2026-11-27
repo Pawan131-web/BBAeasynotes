@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <rect width="800" height="420" fill="#ffffff"/>
+  <text x="400" y="36" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Term Structure: Yield Curve Shapes</text>
+  <text x="400" y="58" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Relationship Between Yield to Maturity and Term to Maturity</text>
+
+  <!-- Axes -->
+  <line x1="100" y1="340" x2="720" y2="340" stroke="#12264F" stroke-width="2"/>
+  <line x1="100" y1="340" x2="100" y2="90" stroke="#12264F" stroke-width="2"/>
+  <text x="720" y="365" font-family="sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="end">Term to Maturity (Years)</text>
+  <text x="80" y="95" font-family="sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle" transform="rotate(-90 80 95)">Yield (%)</text>
+
+  <!-- Normal Curve (Upward Sloping) -->
+  <path d="M 120 280 Q 300 230 700 150" fill="none" stroke="#0E9F6E" stroke-width="4"/>
+  <circle cx="700" cy="150" r="5" fill="#0E9F6E"/>
+  <text x="680" y="135" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="end">Normal Curve (Upward Sloping)</text>
+
+  <!-- Flat Curve -->
+  <line x1="120" y1="230" x2="700" y2="230" stroke="#D9780A" stroke-width="3" stroke-dasharray="6,4"/>
+  <text x="680" y="220" font-family="sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="end">Flat Curve</text>
+
+  <!-- Inverted Curve (Downward Sloping) -->
+  <path d="M 120 160 Q 300 210 700 290" fill="none" stroke="#DC2626" stroke-width="4"/>
+  <circle cx="700" cy="290" r="5" fill="#DC2626"/>
+  <text x="680" y="315" font-family="sans-serif" font-size="14" font-weight="bold" fill="#DC2626" text-anchor="end">Inverted Curve (Recession Warning)</text>
+
+  <!-- X ticks -->
+  <text x="120" y="360" font-family="sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">91 Days</text>
+  <text x="250" y="360" font-family="sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">1 Year</text>
+  <text x="400" y="360" font-family="sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">5 Years</text>
+  <text x="550" y="360" font-family="sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">10 Years</text>
+  <text x="700" y="360" font-family="sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">20+ Years</text>
+</svg>

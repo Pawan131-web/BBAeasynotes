@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The 360-Degree Performance Feedback Architecture</text>
+  
+  <circle cx="400" cy="180" r="55" fill="#12264F"/>
+  <text x="400" y="175" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold" font-family="sans-serif">Employee</text>
+  <text x="400" y="195" text-anchor="middle" fill="#ffffff" font-size="13" font-family="sans-serif">(Self)</text>
+
+  <rect x="320" y="65" width="160" height="45" rx="6" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="93" text-anchor="middle" fill="#0E9F6E" font-size="14" font-weight="bold" font-family="sans-serif">Supervisors / Managers</text>
+
+  <rect x="580" y="155" width="160" height="45" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="660" y="183" text-anchor="middle" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">Peers &amp; Team Members</text>
+
+  <rect x="320" y="260" width="160" height="45" rx="6" fill="#F4F8FA" stroke="#D9780A" stroke-width="2"/>
+  <text x="400" y="288" text-anchor="middle" fill="#D9780A" font-size="14" font-weight="bold" font-family="sans-serif">Subordinates / Direct Reports</text>
+
+  <rect x="60" y="155" width="160" height="45" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="140" y="183" text-anchor="middle" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">Clients &amp; External Customers</text>
+
+  <line x1="400" y1="110" x2="400" y2="125" stroke="#0E9F6E" stroke-width="2"/>
+  <line x1="580" y1="180" x2="455" y2="180" stroke="#12264F" stroke-width="2"/>
+  <line x1="400" y1="235" x2="400" y2="260" stroke="#D9780A" stroke-width="2"/>
+  <line x1="220" y1="180" x2="345" y2="180" stroke="#12264F" stroke-width="2"/>
+</svg>

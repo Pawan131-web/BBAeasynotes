@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#ffffff" />
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+  <text x="400" y="55" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">Three Measurement Methods of National Income</text>
+  <text x="400" y="80" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#64748b">Product (Value Added), Income, and Expenditure approaches</text>
+  <g>
+    <rect x="50" y="110" width="210" height="150" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+    <text x="155.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Product / Value Added</text>
+    <text x="62" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Gross Value of Output - Intermediate Cost</text>
+    <text x="62" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Sums value added across primary, secondary, and tertiary sectors</text>
+    <text x="62" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Avoids double counting errors</text>
+    <text x="62" y="210" font-family="sans-serif" font-size="11" fill="#334155">• GDP_MP = ∑ GVA_MP</text>
+  </g>
+  <g>
+    <rect x="295" y="110" width="210" height="150" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+    <text x="400.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Income Method</text>
+    <text x="307" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Sums all factor earnings across economy:</text>
+    <text x="307" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Wages &amp; Salaries (Labor)</text>
+    <text x="307" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Rent &amp; Royalties (Land)</text>
+    <text x="307" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Interest (Capital) + Profit (Enterprise)</text>
+    <text x="307" y="228" font-family="sans-serif" font-size="11" fill="#334155">• NDP_FC = COE + OS + MI</text>
+  </g>
+  <g>
+    <rect x="540" y="110" width="210" height="150" rx="8" fill="#faf5ff" stroke="#9333ea" stroke-width="1.5" />
+    <text x="645.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Expenditure Method</text>
+    <text x="552" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Sums total spending on final goods:</text>
+    <text x="552" y="174" font-family="sans-serif" font-size="11" fill="#334155">• C: Private consumption expenditure</text>
+    <text x="552" y="192" font-family="sans-serif" font-size="11" fill="#334155">• I: Gross domestic capital formation</text>
+    <text x="552" y="210" font-family="sans-serif" font-size="11" fill="#334155">• G: Government final consumption</text>
+    <text x="552" y="228" font-family="sans-serif" font-size="11" fill="#334155">• X - M: Net exports balance</text>
+  </g>
+  <g>
+    <rect x="150" y="300" width="500" height="140" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+    <text x="400.0" y="324" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Practical Measurement Difficulties</text>
+    <text x="162" y="346" font-family="sans-serif" font-size="11" fill="#334155">• Double counting of intermediate goods.</text>
+    <text x="162" y="364" font-family="sans-serif" font-size="11" fill="#334155">• Large non-monetized subsistence sector (especially in Nepal).</text>
+    <text x="162" y="382" font-family="sans-serif" font-size="11" fill="#334155">• Black market, smuggling, and underground cash economy.</text>
+    <text x="162" y="400" font-family="sans-serif" font-size="11" fill="#334155">• Inadequate data infrastructure and statistical delays.</text>
+  </g>
+</svg>

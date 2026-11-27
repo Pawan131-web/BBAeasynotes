@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Job Satisfaction: Determinants and Performance Outcomes</text>
+  <text x="400" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">The integrative model connecting workplace facets, satisfaction attitude, and behavioral consequences</text>
+
+  <!-- Left Column: Core Determinants -->
+  <rect x="50" y="90" width="200" height="320" rx="8" fill="#EEF2F6" stroke="#12264F" stroke-width="2"/>
+  <text x="150" y="120" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#12264F">Core Facet</text>
+  <text x="150" y="140" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#12264F">Determinants</text>
+  
+  <rect x="65" y="160" width="170" height="40" rx="4" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="150" y="185" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">1. The Work Itself (Meaning)</text>
+
+  <rect x="65" y="210" width="170" height="40" rx="4" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="150" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">2. Equitable Pay &amp; Rewards</text>
+
+  <rect x="65" y="260" width="170" height="40" rx="4" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="150" y="285" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">3. Promotion Opportunities</text>
+
+  <rect x="65" y="310" width="170" height="40" rx="4" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="150" y="335" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">4. Supportive Supervision</text>
+
+  <rect x="65" y="360" width="170" height="40" rx="4" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="150" y="385" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">5. Friendly Co-workers</text>
+
+  <!-- Center Arrow -->
+  <line x1="255" y1="250" x2="305" y2="250" stroke="#12264F" stroke-width="3"/>
+  <polygon points="305,250 295,245 295,255" fill="#12264F"/>
+
+  <!-- Center Box: Job Satisfaction Attitude -->
+  <rect x="310" y="180" width="180" height="140" rx="10" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="3"/>
+  <text x="400" y="225" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E">JOB</text>
+  <text x="400" y="250" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E">SATISFACTION</text>
+  <text x="400" y="280" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#065F46">Overall Evaluative</text>
+  <text x="400" y="300" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#065F46">State of Mind</text>
+
+  <!-- Right Arrow -->
+  <line x1="495" y1="250" x2="545" y2="250" stroke="#0E9F6E" stroke-width="3"/>
+  <polygon points="545,250 535,245 535,255" fill="#0E9F6E"/>
+
+  <!-- Right Column: Performance Outcomes -->
+  <rect x="550" y="90" width="200" height="320" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+  <text x="650" y="120" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#D9780A">Organizational</text>
+  <text x="650" y="140" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#D9780A">Outcomes</text>
+
+  <rect x="565" y="160" width="170" height="40" rx="4" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="650" y="185" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#15803D">▲ Higher Task Performance</text>
+
+  <rect x="565" y="210" width="170" height="40" rx="4" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="650" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#15803D">▲ Stronger OCB (Citizenship)</text>
+
+  <rect x="565" y="260" width="170" height="40" rx="4" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="650" y="285" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#15803D">▲ Customer Satisfaction</text>
+
+  <rect x="565" y="310" width="170" height="40" rx="4" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="650" y="335" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#B91C1C">▼ Reduced Absenteeism</text>
+
+  <rect x="565" y="360" width="170" height="40" rx="4" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="650" y="385" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#B91C1C">▼ Lower Employee Turnover</text>
+</svg>

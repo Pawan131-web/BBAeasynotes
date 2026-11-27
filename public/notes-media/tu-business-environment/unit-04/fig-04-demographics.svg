@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">Demographic Trends &amp; The Youth Dividend</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Capitalizing on Nepal's Expanding Working-Age Population</text>
+  
+  <g transform="translate(100, 110)">
+    <rect x="50" y="30" width="500" height="50" rx="6" fill="#12264F"/>
+    <text x="300" y="60" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Working-Age Population (15-64 Years): ~65% of Total Population</text>
+    
+    <rect x="50" y="110" width="230" height="120" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="165" y="140" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Demographic Dividend</text>
+    <text x="70" y="170" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Expanding labor force</text>
+    <text x="70" y="195" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• High digital literacy</text>
+    <text x="70" y="215" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Aspirational consumption</text>
+    
+    <rect x="320" y="110" width="230" height="120" rx="8" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <text x="435" y="140" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Structural Challenges</text>
+    <text x="340" y="170" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Domestic job deficit</text>
+    <text x="340" y="195" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Youth out-migration</text>
+    <text x="340" y="215" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Brain drain in tech/finance</text>
+  </g>
+  <rect x="180" y="390" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="415" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Nepal's Demographic Window of Opportunity and Labor Realities</text>
+
+</svg>

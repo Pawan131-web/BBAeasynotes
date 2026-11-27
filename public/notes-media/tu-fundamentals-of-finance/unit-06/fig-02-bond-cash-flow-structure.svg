@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="36" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Coupon Bond Cash Flow Structure</text>
+  <text x="400" y="58" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Periodic Coupon Annuity plus Lump-Sum Par Value at Maturity</text>
+
+  <!-- Timeline -->
+  <line x1="100" y1="200" x2="700" y2="200" stroke="#12264F" stroke-width="4"/>
+
+  <!-- Ticks and Cash Flows -->
+  <!-- t=0 -->
+  <line x1="120" y1="180" x2="120" y2="220" stroke="#12264F" stroke-width="3"/>
+  <text x="120" y="245" font-family="sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Year 0</text>
+  <text x="120" y="160" font-family="sans-serif" font-size="13" font-weight="bold" fill="#DC2626" text-anchor="middle">Price (-V_b)</text>
+
+  <!-- t=1 -->
+  <line x1="250" y1="185" x2="250" y2="215" stroke="#12264F" stroke-width="2"/>
+  <text x="250" y="245" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Year 1</text>
+  <text x="250" y="160" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E" text-anchor="middle">+ INT</text>
+
+  <!-- t=2 -->
+  <line x1="380" y1="185" x2="380" y2="215" stroke="#12264F" stroke-width="2"/>
+  <text x="380" y="245" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Year 2</text>
+  <text x="380" y="160" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E" text-anchor="middle">+ INT</text>
+
+  <!-- t=3 -->
+  <line x1="510" y1="185" x2="510" y2="215" stroke="#12264F" stroke-width="2"/>
+  <text x="510" y="245" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Year 3</text>
+  <text x="510" y="160" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E" text-anchor="middle">+ INT</text>
+
+  <!-- t=N -->
+  <line x1="660" y1="180" x2="660" y2="220" stroke="#12264F" stroke-width="3"/>
+  <text x="660" y="245" font-family="sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Year N (Maturity)</text>
+  <text x="660" y="145" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E" text-anchor="middle">+ INT (Coupon)</text>
+  <text x="660" y="165" font-family="sans-serif" font-size="13" font-weight="bold" fill="#D9780A" text-anchor="middle">+ M (Par Value)</text>
+
+  <!-- Valuation Equation box -->
+  <rect x="180" y="290" width="440" height="70" rx="8" fill="#F8FAFC" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="318" font-family="sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">V_b = INT * [PVIFA_{r_d, N}] + M * [PVIF_{r_d, N}]</text>
+  <text x="400" y="342" font-family="sans-serif" font-size="13" fill="#0E9F6E" text-anchor="middle">Bond Value = PV of Annuity (Coupons) + PV of Lump Sum (Par Value)</text>
+</svg>

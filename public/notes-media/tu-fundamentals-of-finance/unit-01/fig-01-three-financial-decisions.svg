@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">The Three Fundamental Financial Decisions</text>
+  <text x="400" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">The core managerial triad driving shareholder wealth maximization</text>
+
+  <rect x="60" y="100" width="200" height="220" rx="8" fill="#EEF2F6" stroke="#12264F" stroke-width="2"/>
+  <rect x="60" y="100" width="200" height="45" rx="8" fill="#12264F"/>
+  <text x="160" y="128" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">1. Investment Decision</text>
+  <text x="160" y="170" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">Capital Budgeting</text>
+  <text x="160" y="195" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Fixed asset acquisition</text>
+  <text x="160" y="215" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Project appraisal (NPV, IRR)</text>
+  <text x="160" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Working capital size</text>
+  <text x="160" y="275" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#0E9F6E">Where to invest funds?</text>
+
+  <rect x="300" y="100" width="200" height="220" rx="8" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="2"/>
+  <rect x="300" y="100" width="200" height="45" rx="8" fill="#0E9F6E"/>
+  <text x="400" y="128" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">2. Financing Decision</text>
+  <text x="400" y="170" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E">Capital Structure</text>
+  <text x="400" y="195" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Debt vs Equity balance</text>
+  <text x="400" y="215" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Minimizing WACC</text>
+  <text x="400" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Cost of capital calculation</text>
+  <text x="400" y="275" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#12264F">Where to source funds?</text>
+
+  <rect x="540" y="100" width="200" height="220" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+  <rect x="540" y="100" width="200" height="45" rx="8" fill="#D9780A"/>
+  <text x="640" y="128" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">3. Dividend Decision</text>
+  <text x="640" y="170" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#D9780A">Profit Allocation</text>
+  <text x="640" y="195" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Dividend payout ratio</text>
+  <text x="640" y="215" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Retained earnings growth</text>
+  <text x="640" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155">• Cash dividend vs Bonus shares</text>
+  <text x="640" y="275" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#92400E">How much to return?</text>
+
+  <rect x="60" y="345" width="680" height="65" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="400" y="372" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Ultimate Corporate Goal: Shareholder Wealth Maximization (Stock Price)</text>
+  <text x="400" y="394" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">The three decisions operate synergistically to maximize the market value of common stock.</text>
+</svg>

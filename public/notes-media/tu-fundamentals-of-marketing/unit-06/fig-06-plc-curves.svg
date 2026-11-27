@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The Product Life Cycle (PLC): Sales and Profit Curves</text>
+  
+  <line x1="100" y1="280" x2="720" y2="280" stroke="#12264F" stroke-width="2"/>
+  <line x1="120" y1="60" x2="120" y2="300" stroke="#12264F" stroke-width="2"/>
+
+  <!-- Stage Divisions -->
+  <line x1="260" y1="70" x2="260" y2="280" stroke="#CCCCCC" stroke-dasharray="4,4" stroke-width="1.5"/>
+  <line x1="410" y1="70" x2="410" y2="280" stroke="#CCCCCC" stroke-dasharray="4,4" stroke-width="1.5"/>
+  <line x1="570" y1="70" x2="570" y2="280" stroke="#CCCCCC" stroke-dasharray="4,4" stroke-width="1.5"/>
+
+  <text x="190" y="85" text-anchor="middle" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">Introduction</text>
+  <text x="335" y="85" text-anchor="middle" fill="#0E9F6E" font-size="13" font-weight="bold" font-family="sans-serif">Growth</text>
+  <text x="490" y="85" text-anchor="middle" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">Maturity</text>
+  <text x="645" y="85" text-anchor="middle" fill="#D9780A" font-size="13" font-weight="bold" font-family="sans-serif">Decline</text>
+
+  <!-- Sales Curve -->
+  <path d="M 120 270 Q 200 260 260 220 T 410 120 T 570 110 T 700 240" fill="none" stroke="#12264F" stroke-width="3"/>
+  <text x="705" y="235" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">Sales</text>
+
+  <!-- Profit Curve -->
+  <path d="M 120 290 Q 200 295 260 270 T 410 170 T 570 190 T 700 290" fill="none" stroke="#0E9F6E" stroke-width="2.5" stroke-dasharray="6,3"/>
+  <text x="705" y="290" fill="#0E9F6E" font-size="13" font-weight="bold" font-family="sans-serif">Profits</text>
+</svg>

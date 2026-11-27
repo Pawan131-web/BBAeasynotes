@@ -50,7 +50,7 @@ const QUESTION_MARKS = [
   {
     id: 5,
     qNum: "Q5",
-    label: "Verified Content",
+    label: "Content Review",
     x: 72,
     y: 105,
     tilt: 16,
@@ -82,10 +82,10 @@ const HERO_SHOWCASE_SLIDES = [
     tag: "Exam Ready 2026",
     badgeColor: "bg-rose-100/90 text-rose-900 border-rose-300",
     title: "Past Papers & Numerical Solutions",
-    description: "Solved board questions crafted by high-scoring seniors and college toppers across accounting, statistics, and finance.",
+    description: "Past board questions and study notes across accounting, statistics, and finance organized by semester.",
     stats: [
-      { label: "Question Banks", value: "2018 – 2026" },
-      { label: "Solutions", value: "Faculty Verified" },
+      { label: "Question Banks", value: "By Semester" },
+      { label: "Study Notes", value: "Reviewed" },
       { label: "Downloads", value: "Instant PDF" },
     ],
     accentImage: "/images/creator/creator-notes.jpg",
@@ -98,7 +98,7 @@ const HERO_SHOWCASE_SLIDES = [
     title: "One-Click Offline Mobile PDFs",
     description: "Read smoothly in your browser or download complete chapter packs to your phone for zero-data revision anywhere.",
     stats: [
-      { label: "Format", value: "Mobile Optimized" },
+      { label: "Format", value: "Works on mobile" },
       { label: "Speed", value: "Instant Load" },
       { label: "Experience", value: "Zero Popups" },
     ],
@@ -113,7 +113,7 @@ const HERO_SHOWCASE_SLIDES = [
  * - 3 Auto-cycling slides with polaroid-style image frames, washi tape, and doodle accents.
  * - Fades out smoothly when user selects a question, and fades back in when user exits Q&A mode.
  */
-function HeroShowcaseSection({ isVisible }) {
+function HeroShowcaseSection({ isVisible, slides = HERO_SHOWCASE_SLIDES }) {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
 
@@ -121,12 +121,12 @@ function HeroShowcaseSection({ isVisible }) {
   useEffect(() => {
     if (!isVisible || isPaused) return;
     const interval = setInterval(() => {
-      setCurrentSlide((prev) => (prev + 1) % HERO_SHOWCASE_SLIDES.length);
+      setCurrentSlide((prev) => (prev + 1) % slides.length);
     }, 5500);
     return () => clearInterval(interval);
-  }, [isVisible, isPaused]);
+  }, [isVisible, isPaused, slides.length]);
 
-  const slide = HERO_SHOWCASE_SLIDES[currentSlide];
+  const slide = slides[currentSlide % slides.length] || slides[0];
 
   return (
     <div
@@ -180,16 +180,23 @@ function HeroShowcaseSection({ isVisible }) {
 
             {/* 3 Hand-Drawn Stat Pills */}
             <div className="flex flex-wrap gap-1.5 sm:gap-2">
-              {slide.stats.map((s, idx) => (
-                <div
-                  key={idx}
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-slate-50 border border-slate-200 text-slate-800 text-[10.5px] sm:text-[11px] font-semibold shadow-2xs"
-                >
+              {Array.isArray(slide.stats) ? (
+                slide.stats.map((s, idx) => (
+                  <div
+                    key={idx}
+                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-slate-50 border border-slate-200 text-slate-800 text-[10.5px] sm:text-[11px] font-semibold shadow-2xs"
+                  >
+                    <span className="text-emerald-500 font-bold">✓</span>
+                    <span className="font-bold text-slate-900">{s.value}</span>
+                    <span className="text-slate-600">· {s.label}</span>
+                  </div>
+                ))
+              ) : typeof slide.stats === "string" && slide.stats ? (
+                <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-slate-50 border border-slate-200 text-slate-800 text-[10.5px] sm:text-[11px] font-semibold shadow-2xs">
                   <span className="text-emerald-500 font-bold">✓</span>
-                  <span className="font-bold text-slate-900">{s.value}</span>
-                  <span className="text-slate-400">· {s.label}</span>
+                  <span className="font-bold text-slate-900">{slide.stats}</span>
                 </div>
-              ))}
+              ) : null}
             </div>
 
           </div>
@@ -235,7 +242,7 @@ function HeroShowcaseSection({ isVisible }) {
 
           {/* Slide Indicator Dots */}
           <div className="flex items-center gap-1.5">
-            {HERO_SHOWCASE_SLIDES.map((_, i) => (
+            {slides.map((_, i) => (
               <button
                 key={i}
                 onClick={() => setCurrentSlide(i)}
@@ -434,7 +441,7 @@ function DialogueSection({ activeFaq, onClose }) {
               ANSWER
             </span>
             <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#E2F8EC] border border-[#7EC899] text-[#1E6B37] font-comic-bubble font-semibold text-[10.5px] sm:text-[11px] tracking-wide shadow-2xs rotate-1 select-none">
-              <span>Verified Response</span>
+              <span>Quick Answer</span>
             </span>
           </div>
 
@@ -487,7 +494,7 @@ function DialogueSection({ activeFaq, onClose }) {
   );
 }
 
-export default function BeforeYouStartSection() {
+export default function BeforeYouStartSection({ content }) {
   const [isLeftHovered, setIsLeftHovered] = useState(false);
   const [isRightHovered, setIsRightHovered] = useState(false);
 
@@ -495,7 +502,17 @@ export default function BeforeYouStartSection() {
   const [selectedQuestionId, setSelectedQuestionId] = useState(null);
   const [hoveredMarkId, setHoveredMarkId] = useState(null);
 
-  const activeFaq = BEFORE_YOU_START_FAQS.find((f) => f.id === selectedQuestionId);
+  const slides =
+    Array.isArray(content?.showcaseSlides) && content.showcaseSlides.length > 0
+      ? content.showcaseSlides
+      : HERO_SHOWCASE_SLIDES;
+
+  const faqs =
+    Array.isArray(content?.faqs) && content.faqs.length > 0 ? content.faqs : BEFORE_YOU_START_FAQS;
+
+  const activeFaq = faqs.find(
+    (f) => f.id === selectedQuestionId || String(f.id) === String(selectedQuestionId),
+  );
 
   // Both characters peek out if hovered OR if a question mark is actively selected
   const isCharacterActive = isLeftHovered || selectedQuestionId !== null;
@@ -520,6 +537,7 @@ export default function BeforeYouStartSection() {
           {/* LEFT-MIDDLE: WALL-ANCHORED STUDENT CHARACTER                     */}
           {/* =============================================================== */}
           <div
+            role="img"
             onMouseEnter={() => setIsLeftHovered(true)}
             onMouseLeave={() => setIsLeftHovered(false)}
             className="absolute left-0 top-1/2 -translate-y-1/2 z-20 cursor-pointer py-12 pr-6"
@@ -810,7 +828,7 @@ export default function BeforeYouStartSection() {
           {/* =============================================================== */}
           {/* HERO SHOWCASE SLIDESHOW (IDLE MODE: DRAWING-STYLE HERO SECTION)  */}
           {/* =============================================================== */}
-          <HeroShowcaseSection isVisible={!activeFaq} />
+          <HeroShowcaseSection isVisible={!activeFaq} slides={slides} />
 
           {/* =============================================================== */}
           {/* DIALOGUE: QUESTION (STUDENT) & ANSWER (BBA EASY NOTES MENTOR)   */}
@@ -851,7 +869,7 @@ export default function BeforeYouStartSection() {
                 `}
               >
                 <span className="px-2.5 py-0.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-black tracking-wider shadow-2xs rotate-[8deg] whitespace-nowrap">
-                  ✓ Verified Guide
+                  ✓ Study Guide
                 </span>
               </div>
 

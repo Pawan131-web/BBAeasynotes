@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">The Internet of Things (IoT) Architectural Ecosystem</text>
+
+  <!-- Flowchart Layers -->
+  <g transform="translate(60, 110)">
+    <!-- Layer 1: Sensors -->
+    <rect x="0" y="0" width="145" height="180" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="72" y="35" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">1. Sensing Layer</text>
+    <line x1="15" y1="45" x2="130" y2="45" stroke="#12264F" stroke-width="1"/>
+    <text x="15" y="75" font-family="Arial, sans-serif" font-size="13" fill="#333333">• RFID tags</text>
+    <text x="15" y="105" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Temperature</text>
+    <text x="15" y="135" font-family="Arial, sans-serif" font-size="13" fill="#333333">• GPS trackers</text>
+    <text x="15" y="165" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Smart meters</text>
+
+    <!-- Arrow 1 -->
+    <line x1="150" y1="90" x2="180" y2="90" stroke="#12264F" stroke-width="3"/>
+
+    <!-- Layer 2: Network / Gateway -->
+    <rect x="185" y="0" width="145" height="180" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="257" y="35" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">2. Network Layer</text>
+    <line x1="200" y1="45" x2="315" y2="45" stroke="#0E9F6E" stroke-width="1"/>
+    <text x="200" y="75" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Edge gateways</text>
+    <text x="200" y="105" font-family="Arial, sans-serif" font-size="13" fill="#333333">• 4G / 5G / LTE</text>
+    <text x="200" y="135" font-family="Arial, sans-serif" font-size="13" fill="#333333">• LoRaWAN</text>
+    <text x="200" y="165" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Wi-Fi / Zigbee</text>
+
+    <!-- Arrow 2 -->
+    <line x1="335" y1="90" x2="365" y2="90" stroke="#12264F" stroke-width="3"/>
+
+    <!-- Layer 3: Cloud / Data -->
+    <rect x="370" y="0" width="145" height="180" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+    <text x="442" y="35" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#D9780A" text-anchor="middle">3. Cloud Platform</text>
+    <line x1="385" y1="45" x2="500" y2="45" stroke="#D9780A" stroke-width="1"/>
+    <text x="385" y="75" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Big Data storage</text>
+    <text x="385" y="105" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Stream analytics</text>
+    <text x="385" y="135" font-family="Arial, sans-serif" font-size="13" fill="#333333">• AI predictive models</text>
+    <text x="385" y="165" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Security auth</text>
+
+    <!-- Arrow 3 -->
+    <line x1="520" y1="90" x2="550" y2="90" stroke="#12264F" stroke-width="3"/>
+
+    <!-- Layer 4: Application -->
+    <rect x="555" y="0" width="145" height="180" rx="8" fill="#F3E8FF" stroke="#7E22CE" stroke-width="2"/>
+    <text x="627" y="35" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#7E22CE" text-anchor="middle">4. Applications</text>
+    <line x1="570" y1="45" x2="685" y2="45" stroke="#7E22CE" stroke-width="1"/>
+    <text x="570" y="75" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Fleet tracking</text>
+    <text x="570" y="105" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Smart hydro dams</text>
+    <text x="570" y="135" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Cold-chain monitoring</text>
+    <text x="570" y="165" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Smart agriculture</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="400" y="340" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle">Enables Autonomous Visibility, Predictive Maintenance, &amp; Smart Operations</text>
+</svg>

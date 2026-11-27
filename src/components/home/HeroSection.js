@@ -4,6 +4,7 @@ import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
+import { UNIVERSITIES } from "@/constants/universities";
 
 const POPULAR_SUBJECTS = [
   { label: "Financial Accounting", href: "/notes?search=Financial+Accounting" },
@@ -12,12 +13,15 @@ const POPULAR_SUBJECTS = [
   { label: "Marketing", href: "/notes?search=Marketing" },
 ];
 
-const ALL_UNIVERSITIES_OPTION = {
-  id: "",
-  label: "All Universities",
-  short: "All Universities",
-  badge: "ALL",
-};
+const UNIVERSITY_OPTIONS = [
+  { id: "", label: "All Universities", short: "All Universities", badge: "ALL" },
+  ...UNIVERSITIES.map((u) => ({
+    id: u.slug,
+    label: u.heroLabel || u.name,
+    short: u.heroShort || u.shortName,
+    badge: u.heroBadge || u.shortName,
+  })),
+];
 
 const SEMESTERS = [
   { id: "", label: "All Semesters" },
@@ -47,14 +51,14 @@ const POPULAR_SUBJECT_CHOICES = [
 const HERO_CARDS = [
   {
     id: "notes",
-    title: "450+ Chapter Notes",
+    title: "Chapter Notes",
     description: "Unit-by-unit concept breakdowns, formula sheets & numerical guides crafted for high GPA.",
     image: "/slide-welcome.jpg",
   },
   {
     id: "questions",
     title: "Past Papers & Solutions",
-    description: "Comprehensive 10-year collection of university board exam questions with verified step-by-step solutions.",
+    description: "University board exam past questions and model papers organized by semester and subject.",
     image: "/slide-materials.jpg",
   },
   {
@@ -66,7 +70,7 @@ const HERO_CARDS = [
   {
     id: "colleges",
     title: "Top Business Colleges",
-    description: "Explore verified TU, PU, KU, and Purbanchal affiliated business schools, fee structures and placement stats.",
+    description: "Explore TU, PU, KU, and Purbanchal university BBA programs and study guides.",
     image: "/bba-careers.jpg",
   },
   {
@@ -80,7 +84,7 @@ const HERO_CARDS = [
 // 3-set circular buffer for seamless, infinite looping without rewinding
 const EXTENDED_CARDS = [...HERO_CARDS, ...HERO_CARDS, ...HERO_CARDS];
 
-export default function HeroSection({ universities = [], universitiesError = null }) {
+export default function HeroSection({ content }) {
   const router = useRouter();
   const [university, setUniversity] = useState("");
   const [semester, setSemester] = useState("");
@@ -88,18 +92,22 @@ export default function HeroSection({ universities = [], universitiesError = nul
   const [openDropdown, setOpenDropdown] = useState(null); // 'uni' | 'sem' | 'subject' | null
   const [isSearchActive, setIsSearchActive] = useState(false);
 
-  const universityOptions = [
-    ALL_UNIVERSITIES_OPTION,
-    ...(Array.isArray(universities) ? universities : []).map((u) => ({
-      id: u.slug,
-      label: u.shortName ? `${u.name} (${u.shortName})` : u.name,
-      short: u.shortName || u.name,
-      badge: (u.shortName || u.name.slice(0, 3)).toUpperCase(),
-    })),
-  ];
+  const heroTitle = content?.title || "Everything You Need to Ace BBA, in One Place";
+  const heroSubtitle =
+    content?.subtitle ||
+    "Syllabus outlines, chapter notes, past questions, and model papers organized for TU, PU, KU, and Purbanchal University.";
+  const popularSubjects =
+    Array.isArray(content?.popularSubjects) && content.popularSubjects.length > 0
+      ? content.popularSubjects
+      : POPULAR_SUBJECTS;
+  const cards =
+    Array.isArray(content?.cards) && content.cards.length > 0 ? content.cards : HERO_CARDS;
+  const extendedCards = [...cards, ...cards, ...cards];
+
+  const universityOptions = UNIVERSITY_OPTIONS;
   
-  // Continuous circular loop carousel state (starts at middle set index = HERO_CARDS.length)
-  const [currentIndex, setCurrentIndex] = useState(HERO_CARDS.length);
+  // Continuous circular loop carousel state (starts at middle set index = cards.length)
+  const [currentIndex, setCurrentIndex] = useState(cards.length);
   const [isTransitioning, setIsTransitioning] = useState(true);
   const [cardsPerView, setCardsPerView] = useState(3);
   const [isCarouselHovered, setIsCarouselHovered] = useState(false);
@@ -159,21 +167,21 @@ export default function HeroSection({ universities = [], universitiesError = nul
 
   const jumpToSlide = (idx) => {
     setIsTransitioning(true);
-    setCurrentIndex(HERO_CARDS.length + idx);
+    setCurrentIndex(cards.length + idx);
   };
 
   // Instant seamless teleport on transition end when crossing boundary
   const handleTransitionEnd = () => {
-    if (currentIndex >= HERO_CARDS.length * 2) {
+    if (currentIndex >= cards.length * 2) {
       setIsTransitioning(false);
-      setCurrentIndex(currentIndex - HERO_CARDS.length);
-    } else if (currentIndex < HERO_CARDS.length) {
+      setCurrentIndex(currentIndex - cards.length);
+    } else if (currentIndex < cards.length) {
       setIsTransitioning(false);
-      setCurrentIndex(currentIndex + HERO_CARDS.length);
+      setCurrentIndex(currentIndex + cards.length);
     }
   };
 
-  const activeDot = ((currentIndex % HERO_CARDS.length) + HERO_CARDS.length) % HERO_CARDS.length;
+  const activeDot = ((currentIndex % cards.length) + cards.length) % cards.length;
 
   // 5-second inactivity timer helper: restores cards if screen is left untouched
   const resetTimer = () => {
@@ -238,19 +246,23 @@ export default function HeroSection({ universities = [], universitiesError = nul
     setOpenDropdown(null);
     setIsSearchActive(false);
     const params = new URLSearchParams();
-    if (university) params.set("uni", university);
+    if (university) params.set("university", university);
     if (semester) {
-      params.set("sem", semester.startsWith("Semester") ? semester : `Semester ${semester}`);
+      const semNum = String(semester).match(/\d+/)?.[0];
+      if (semNum) params.set("semester", semNum);
     }
     if (query && query.trim()) {
-      params.set("q", query.trim());
+      params.set("search", query.trim());
     }
     const qs = params.toString();
     router.push(qs ? `/notes?${qs}` : `/notes`);
   };
 
   return (
-    <section className="relative overflow-hidden bg-slate-950 text-white -mt-[58px] sm:-mt-[66px] pt-[92px] sm:pt-[110px] lg:pt-[124px] pb-14 sm:pb-20 lg:pb-24 px-4 sm:px-6 lg:px-8 border-b border-white/10 select-none">
+    <section
+      id="hero-section"
+      className="relative overflow-hidden bg-slate-950 text-white -mt-[58px] sm:-mt-[66px] pt-[92px] sm:pt-[110px] lg:pt-[124px] pb-14 sm:pb-20 lg:pb-24 px-4 sm:px-6 lg:px-8 border-b border-white/10 select-none"
+    >
       
       {/* Background Image: business.jpg extending all the way behind transparent header */}
       <div className="absolute inset-0 z-0 overflow-hidden">
@@ -266,6 +278,11 @@ export default function HeroSection({ universities = [], universitiesError = nul
         <div className="absolute inset-0 bg-slate-950/45 sm:bg-slate-950/40" />
         <div className="absolute inset-0 bg-gradient-to-b from-slate-950/75 via-transparent to-slate-950/85" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_30%,_rgba(2,6,23,0.7)_100%)] pointer-events-none" />
+
+        {/* Liquid Glass Caustics & Ambient Light Refraction Orbs */}
+        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] sm:w-[950px] h-[380px] bg-[radial-gradient(ellipse_at_center,rgba(56,189,248,0.22)_0%,rgba(37,99,235,0.10)_45%,transparent_70%)] blur-3xl pointer-events-none -z-0" />
+        <div className="absolute top-1/3 right-10 w-[450px] h-[280px] bg-[radial-gradient(ellipse_at_center,rgba(250,204,21,0.14)_0%,transparent_65%)] blur-3xl pointer-events-none -z-0" />
+        <div className="absolute top-1/3 left-10 w-[400px] h-[260px] bg-[radial-gradient(ellipse_at_center,rgba(168,85,247,0.12)_0%,transparent_65%)] blur-3xl pointer-events-none -z-0" />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto flex flex-col items-center">
@@ -275,15 +292,15 @@ export default function HeroSection({ universities = [], universitiesError = nul
 
           {/* Main Centered Headline */}
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-black tracking-tight text-white leading-[1.14] drop-shadow-[0_4px_24px_rgba(0,0,0,0.8)]">
-            Everything You Need to Ace BBA, in One Place
+            {heroTitle}
           </h1>
 
           {/* Centered Subtitle */}
           <p className="text-sm sm:text-base md:text-lg text-white/85 max-w-2xl mx-auto leading-relaxed mt-3 sm:mt-4 font-normal drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)]">
-            Syllabus outlines, chapter notes, 10-year past questions, and practice model exams verified for TU, PU, KU, and Purbanchal University.
+            {heroSubtitle}
           </p>
 
-          {/* Full-Width Search Console (Winzy-inspired Liquid Glass Capsule) */}
+          {/* Full-Width Search Console (VisionOS-inspired Liquid Glass Capsule) */}
           <div
             ref={containerRef}
             onMouseMove={() => {
@@ -291,24 +308,26 @@ export default function HeroSection({ universities = [], universitiesError = nul
             }}
             className="relative z-40 w-full max-w-4xl mx-auto mt-8 sm:mt-10"
           >
-            <div className="backdrop-blur-2xl bg-white/[0.12] sm:bg-white/[0.16] hover:bg-white/[0.20] p-1.5 sm:p-2 rounded-full border border-white/30 hover:border-white/45 shadow-[inset_0_1.5px_1px_rgba(255,255,255,0.45),0_15px_40px_rgba(0,0,0,0.5)] flex items-center justify-between gap-1 sm:gap-4 lg:gap-6 transition-all duration-300">
+            <div className="relative backdrop-blur-3xl bg-gradient-to-b from-white/[0.18] via-white/[0.08] to-white/[0.03] hover:from-white/[0.22] hover:via-white/[0.11] hover:to-white/[0.05] p-1.5 sm:p-2 rounded-full border border-white/45 hover:border-white/65 shadow-[inset_0_1.5px_1.5px_rgba(255,255,255,0.85),inset_0_3px_6px_rgba(255,255,255,0.22),inset_0_-2px_4px_rgba(0,0,0,0.45),inset_1.5px_0_3px_rgba(255,255,255,0.2),inset_-1.5px_0_3px_rgba(255,255,255,0.2),0_20px_50px_rgba(0,0,0,0.65),0_0_25px_rgba(255,255,255,0.12)] flex items-center justify-between gap-1 sm:gap-2 lg:gap-3 transition-all duration-300">
               
               {/* Item 1: Search university ⌵ */}
               <div className="relative flex-1 min-w-0">
                 <button
                   type="button"
                   onClick={() => handleOpenDropdown("uni")}
-                  className={`w-full flex items-center justify-between gap-1 sm:gap-2 px-3 sm:px-4 py-2 text-white/90 hover:text-white font-medium text-xs sm:text-sm lg:text-[15px] transition-all rounded-full cursor-pointer group ${
-                    openDropdown === "uni" ? "bg-white/15 text-white shadow-inner" : "hover:bg-white/10"
+                  className={`w-full flex items-center justify-between gap-1 sm:gap-2 px-3 sm:px-4 py-2 text-white/95 hover:text-white font-medium text-xs sm:text-sm lg:text-[15px] transition-all rounded-full cursor-pointer group ${
+                    openDropdown === "uni"
+                      ? "bg-white/[0.22] text-white border border-white/40 shadow-[inset_0_1.5px_1px_rgba(255,255,255,0.6),inset_0_-1px_1.5px_rgba(0,0,0,0.3)] backdrop-blur-md"
+                      : "hover:bg-white/[0.12] hover:border hover:border-white/25 hover:shadow-[inset_0_1px_1px_rgba(255,255,255,0.35),inset_0_-1px_1px_rgba(0,0,0,0.2)] border border-transparent"
                   }`}
                 >
-                  <span className="truncate">
+                  <span className="truncate drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)]">
                     {university
                       ? universityOptions.find((u) => u.id === university)?.short || "University"
                       : "Search university"}
                   </span>
                   <svg
-                    className={`w-3.5 h-3.5 text-white/70 group-hover:text-white transition-transform duration-200 shrink-0 ${
+                    className={`w-3.5 h-3.5 text-white/80 group-hover:text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)] transition-transform duration-200 shrink-0 ${
                       openDropdown === "uni" ? "rotate-180" : ""
                     }`}
                     fill="none"
@@ -322,11 +341,11 @@ export default function HeroSection({ universities = [], universitiesError = nul
 
                 {/* University Dropdown Popover */}
                 {openDropdown === "uni" && (
-                  <div className="absolute top-full left-0 mt-3 z-50 w-72 sm:w-80 bg-slate-900/95 backdrop-blur-2xl border border-white/25 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.65),inset_0_1px_1px_rgba(255,255,255,0.3)] p-2 text-left animate-in fade-in zoom-in-95 duration-150">
+                  <div className="absolute top-full left-0 mt-3 z-50 w-72 sm:w-80 bg-slate-900/90 backdrop-blur-3xl border border-white/40 rounded-2xl shadow-[inset_0_1.5px_1.5px_rgba(255,255,255,0.5),inset_0_-1px_2px_rgba(0,0,0,0.4),0_25px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(255,255,255,0.12)] p-2 text-left animate-in fade-in zoom-in-95 duration-150">
                     <div className="px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-white/50 border-b border-white/10 mb-1">
                       Select University
                     </div>
-                    <div className="space-y-1 max-h-64 overflow-y-auto pr-0.5">
+                    <div className="space-y-1">
                       {universityOptions.map((u) => (
                         <button
                           key={u.id || "all"}
@@ -339,7 +358,7 @@ export default function HeroSection({ universities = [], universitiesError = nul
                           }`}
                         >
                           <div className="flex items-center gap-2.5 min-w-0">
-                            <span className="w-9 h-7 px-1 rounded-lg bg-white/10 border border-white/20 flex items-center justify-center text-[10px] font-extrabold text-white shrink-0 tracking-wide truncate">
+                            <span className="w-8 h-7 rounded-lg bg-white/10 border border-white/20 flex items-center justify-center text-[10.5px] font-extrabold text-white shrink-0 tracking-wide">
                               {u.badge}
                             </span>
                             <span className="truncate">{u.label}</span>
@@ -347,35 +366,30 @@ export default function HeroSection({ universities = [], universitiesError = nul
                           {university === u.id && <span className="text-white text-xs font-bold shrink-0">✓</span>}
                         </button>
                       ))}
-                      {universitiesError && (
-                        <p className="px-3 py-2 text-[11px] text-rose-300 leading-snug">
-                          Could not load universities right now.
-                        </p>
-                      )}
-                      {!universitiesError && universityOptions.length === 1 && (
-                        <p className="px-3 py-2 text-[11px] text-white/55 leading-snug">
-                          No universities available yet.
-                        </p>
-                      )}
                     </div>
                   </div>
                 )}
               </div>
+
+              {/* Liquid glass vertical divider */}
+              <div className="hidden sm:block w-[1px] h-7 bg-gradient-to-b from-transparent via-white/35 to-transparent shrink-0 pointer-events-none shadow-[1px_0_0_rgba(0,0,0,0.35)]" />
 
               {/* Item 2: Select semester ⌵ */}
               <div className="relative flex-1 min-w-0">
                 <button
                   type="button"
                   onClick={() => handleOpenDropdown("sem")}
-                  className={`w-full flex items-center justify-between gap-1 sm:gap-2 px-3 sm:px-4 py-2 text-white/90 hover:text-white font-medium text-xs sm:text-sm lg:text-[15px] transition-all rounded-full cursor-pointer group ${
-                    openDropdown === "sem" ? "bg-white/15 text-white shadow-inner" : "hover:bg-white/10"
+                  className={`w-full flex items-center justify-between gap-1 sm:gap-2 px-3 sm:px-4 py-2 text-white/95 hover:text-white font-medium text-xs sm:text-sm lg:text-[15px] transition-all rounded-full cursor-pointer group ${
+                    openDropdown === "sem"
+                      ? "bg-white/[0.22] text-white border border-white/40 shadow-[inset_0_1.5px_1px_rgba(255,255,255,0.6),inset_0_-1px_1.5px_rgba(0,0,0,0.3)] backdrop-blur-md"
+                      : "hover:bg-white/[0.12] hover:border hover:border-white/25 hover:shadow-[inset_0_1px_1px_rgba(255,255,255,0.35),inset_0_-1px_1px_rgba(0,0,0,0.2)] border border-transparent"
                   }`}
                 >
-                  <span className="truncate">
+                  <span className="truncate drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)]">
                     {semester ? `Semester ${semester}` : "Select semester"}
                   </span>
                   <svg
-                    className={`w-3.5 h-3.5 text-white/70 group-hover:text-white transition-transform duration-200 shrink-0 ${
+                    className={`w-3.5 h-3.5 text-white/80 group-hover:text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)] transition-transform duration-200 shrink-0 ${
                       openDropdown === "sem" ? "rotate-180" : ""
                     }`}
                     fill="none"
@@ -389,7 +403,7 @@ export default function HeroSection({ universities = [], universitiesError = nul
 
                 {/* Semester Dropdown Popover */}
                 {openDropdown === "sem" && (
-                  <div className="absolute top-full left-1/2 -translate-x-1/2 mt-3 z-50 w-72 sm:w-80 bg-slate-900/95 backdrop-blur-2xl border border-white/25 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.65),inset_0_1px_1px_rgba(255,255,255,0.3)] p-3 text-left animate-in fade-in zoom-in-95 duration-150">
+                  <div className="absolute top-full left-1/2 -translate-x-1/2 mt-3 z-50 w-72 sm:w-80 bg-slate-900/90 backdrop-blur-3xl border border-white/40 rounded-2xl shadow-[inset_0_1.5px_1.5px_rgba(255,255,255,0.5),inset_0_-1px_2px_rgba(0,0,0,0.4),0_25px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(255,255,255,0.12)] p-3 text-left animate-in fade-in zoom-in-95 duration-150">
                     <div className="px-1 pb-2 text-[11px] font-bold uppercase tracking-wider text-white/50 border-b border-white/10 mb-2">
                       Select Semester
                     </div>
@@ -425,20 +439,25 @@ export default function HeroSection({ universities = [], universitiesError = nul
                 )}
               </div>
 
+              {/* Liquid glass vertical divider */}
+              <div className="hidden sm:block w-[1px] h-7 bg-gradient-to-b from-transparent via-white/35 to-transparent shrink-0 pointer-events-none shadow-[1px_0_0_rgba(0,0,0,0.35)]" />
+
               {/* Item 3: Search subject ⌵ */}
               <div className="relative flex-1 min-w-0">
                 <button
                   type="button"
                   onClick={() => handleOpenDropdown("subject")}
-                  className={`w-full flex items-center justify-between gap-1 sm:gap-2 px-3 sm:px-4 py-2 text-white/90 hover:text-white font-medium text-xs sm:text-sm lg:text-[15px] transition-all rounded-full cursor-pointer group ${
-                    openDropdown === "subject" ? "bg-white/15 text-white shadow-inner" : "hover:bg-white/10"
+                  className={`w-full flex items-center justify-between gap-1 sm:gap-2 px-3 sm:px-4 py-2 text-white/95 hover:text-white font-medium text-xs sm:text-sm lg:text-[15px] transition-all rounded-full cursor-pointer group ${
+                    openDropdown === "subject"
+                      ? "bg-white/[0.22] text-white border border-white/40 shadow-[inset_0_1.5px_1px_rgba(255,255,255,0.6),inset_0_-1px_1.5px_rgba(0,0,0,0.3)] backdrop-blur-md"
+                      : "hover:bg-white/[0.12] hover:border hover:border-white/25 hover:shadow-[inset_0_1px_1px_rgba(255,255,255,0.35),inset_0_-1px_1px_rgba(0,0,0,0.2)] border border-transparent"
                   }`}
                 >
-                  <span className="truncate">
+                  <span className="truncate drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)]">
                     {query ? query : "Search subject"}
                   </span>
                   <svg
-                    className={`w-3.5 h-3.5 text-white/70 group-hover:text-white transition-transform duration-200 shrink-0 ${
+                    className={`w-3.5 h-3.5 text-white/80 group-hover:text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)] transition-transform duration-200 shrink-0 ${
                       openDropdown === "subject" ? "rotate-180" : ""
                     }`}
                     fill="none"
@@ -452,7 +471,7 @@ export default function HeroSection({ universities = [], universitiesError = nul
 
                 {/* Subject Dropdown Popover */}
                 {openDropdown === "subject" && (
-                  <div className="absolute top-full right-0 sm:right-auto sm:left-1/2 sm:-translate-x-1/2 mt-3 z-50 w-72 sm:w-88 bg-slate-900/95 backdrop-blur-2xl border border-white/25 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.65),inset_0_1px_1px_rgba(255,255,255,0.3)] p-3 text-left animate-in fade-in zoom-in-95 duration-150">
+                  <div className="absolute top-full right-0 sm:right-auto sm:left-1/2 sm:-translate-x-1/2 mt-3 z-50 w-72 sm:w-88 bg-slate-900/90 backdrop-blur-3xl border border-white/40 rounded-2xl shadow-[inset_0_1.5px_1.5px_rgba(255,255,255,0.5),inset_0_-1px_2px_rgba(0,0,0,0.4),0_25px_60px_rgba(0,0,0,0.85),0_0_25px_rgba(255,255,255,0.12)] p-3 text-left animate-in fade-in zoom-in-95 duration-150">
                     {/* Search Input inside Dropdown */}
                     <div className="relative mb-2.5">
                       <svg
@@ -521,33 +540,42 @@ export default function HeroSection({ universities = [], universitiesError = nul
                 )}
               </div>
 
-              {/* Action Button: Explore */}
+              {/* Action Button: Explore (Tactile Liquid Glass Pill matching Image 1) */}
               <button
                 type="button"
                 onClick={handleSearch}
-                className="bg-white hover:bg-white/95 active:scale-95 text-slate-950 font-bold text-xs sm:text-sm lg:text-[15px] px-6 sm:px-8 py-2.5 sm:py-3 rounded-full transition-all shrink-0 cursor-pointer shadow-md hover:shadow-lg flex items-center justify-center gap-1.5"
+                className="relative group bg-gradient-to-b from-white/[0.30] via-white/[0.18] to-white/[0.08] hover:from-white/[0.42] hover:via-white/[0.28] hover:to-white/[0.14] active:scale-95 text-white font-extrabold text-xs sm:text-sm lg:text-[15px] px-6 sm:px-8 py-2.5 sm:py-3 rounded-full transition-all shrink-0 cursor-pointer border border-white/70 hover:border-white/90 shadow-[inset_0_1.5px_1.5px_rgba(255,255,255,0.95),inset_0_3px_5px_rgba(255,255,255,0.3),inset_0_-1.5px_2px_rgba(0,0,0,0.4),0_8px_24px_rgba(0,0,0,0.45),0_0_18px_rgba(255,255,255,0.2)] hover:shadow-[inset_0_1.5px_1.5px_rgba(255,255,255,1),inset_0_3px_6px_rgba(255,255,255,0.4),inset_0_-1.5px_2px_rgba(0,0,0,0.4),0_12px_28px_rgba(0,0,0,0.55),0_0_28px_rgba(255,255,255,0.35)] hover:scale-105 flex items-center justify-center gap-2 backdrop-blur-xl"
               >
-                <span>Explore</span>
+                <span className="drop-shadow-[0_1px_2px_rgba(0,0,0,0.7)] tracking-wide">Explore</span>
+                <svg
+                  className="w-4 h-4 text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.7)] transition-transform duration-200 group-hover:translate-x-0.5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  strokeWidth={2.5}
+                >
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
               </button>
             </div>
           </div>
 
-          {/* Popular Search Topics (Minimalist Liquid Glass Pills - fades out smoothly when search is active) */}
+          {/* Popular Search Topics (Liquid Glass Pills matching Image 1) */}
           <div
-            className={`flex flex-wrap items-center justify-center gap-2 mt-5 max-w-3xl relative z-10 transition-all duration-500 ease-in-out ${
+            className={`flex flex-wrap items-center justify-center gap-2.5 mt-5 max-w-3xl relative z-10 transition-all duration-500 ease-in-out ${
               isSearchActive
                 ? "opacity-0 -translate-y-2 pointer-events-none"
                 : "opacity-100 translate-y-0"
             }`}
           >
-            <span className="text-xs sm:text-sm font-medium text-white/70 mr-1 flex items-center gap-1.5">
+            <span className="text-xs sm:text-sm font-medium text-white/75 mr-1 flex items-center gap-1.5 drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)]">
               <span>🔥</span> Popular:
             </span>
-            {POPULAR_SUBJECTS.map((item) => (
+            {popularSubjects.map((item) => (
               <Link
                 key={item.label}
                 href={item.href}
-                className="px-4 py-1.5 rounded-full bg-white/[0.06] hover:bg-white/[0.16] border border-white/20 hover:border-white/40 text-white/85 hover:text-white text-xs font-medium backdrop-blur-xl transition-all shadow-[inset_0_1px_0.5px_rgba(255,255,255,0.25)] hover:scale-105 active:scale-95"
+                className="px-4 py-1.5 rounded-full bg-gradient-to-b from-white/[0.18] via-white/[0.09] to-white/[0.03] hover:from-white/[0.30] hover:via-white/[0.18] hover:to-white/[0.08] border border-white/40 hover:border-white/75 text-white/95 hover:text-white text-xs font-semibold backdrop-blur-2xl transition-all shadow-[inset_0_1.5px_1px_rgba(255,255,255,0.75),inset_0_2px_4px_rgba(255,255,255,0.2),inset_0_-1px_1.5px_rgba(0,0,0,0.4),0_6px_16px_rgba(0,0,0,0.35)] hover:shadow-[inset_0_1.5px_1px_rgba(255,255,255,0.95),inset_0_2px_4px_rgba(255,255,255,0.3),inset_0_-1px_1.5px_rgba(0,0,0,0.45),0_8px_24px_rgba(0,0,0,0.5),0_0_18px_rgba(255,255,255,0.28)] hover:scale-105 active:scale-95 drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)]"
               >
                 {item.label}
               </Link>
@@ -566,26 +594,26 @@ export default function HeroSection({ universities = [], universitiesError = nul
               : "opacity-100 translate-y-0 visible"
           }`}
         >
-          {/* Left Arrow Button */}
+          {/* Left Arrow Button (Circular Liquid Glass matching Image 1) */}
           <button
             type="button"
             onClick={handlePrevSlide}
-            className="absolute -left-3 sm:-left-6 top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-slate-900/85 hover:bg-slate-900 active:scale-95 backdrop-blur-2xl border border-white/30 text-white flex items-center justify-center shadow-2xl transition-all hover:scale-110 cursor-pointer"
+            className="absolute -left-3 sm:-left-6 top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-b from-white/[0.28] via-white/[0.14] to-white/[0.05] hover:from-white/[0.40] hover:via-white/[0.22] hover:to-white/[0.09] active:scale-95 backdrop-blur-3xl border border-white/65 hover:border-white/90 text-white flex items-center justify-center shadow-[inset_0_1.5px_1.5px_rgba(255,255,255,0.95),inset_0_3px_5px_rgba(255,255,255,0.25),inset_0_-1.5px_2px_rgba(0,0,0,0.4),0_15px_35px_rgba(0,0,0,0.65),0_0_18px_rgba(255,255,255,0.2)] hover:shadow-[inset_0_1.5px_1.5px_rgba(255,255,255,1),inset_0_3px_6px_rgba(255,255,255,0.35),inset_0_-1.5px_2px_rgba(0,0,0,0.45),0_18px_40px_rgba(0,0,0,0.7),0_0_28px_rgba(255,255,255,0.35)] transition-all hover:scale-110 cursor-pointer group"
             aria-label="Previous slide"
           >
-            <svg className="w-5 h-5 -ml-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+            <svg className="w-5 h-5 -ml-0.5 drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)] transition-transform duration-200 group-hover:-translate-x-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
             </svg>
           </button>
 
-          {/* Right Arrow Button */}
+          {/* Right Arrow Button (Circular Liquid Glass matching Image 1) */}
           <button
             type="button"
             onClick={handleNextSlide}
-            className="absolute -right-3 sm:-right-6 top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-slate-900/85 hover:bg-slate-900 active:scale-95 backdrop-blur-2xl border border-white/30 text-white flex items-center justify-center shadow-2xl transition-all hover:scale-110 cursor-pointer"
+            className="absolute -right-3 sm:-right-6 top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-b from-white/[0.28] via-white/[0.14] to-white/[0.05] hover:from-white/[0.40] hover:via-white/[0.22] hover:to-white/[0.09] active:scale-95 backdrop-blur-3xl border border-white/65 hover:border-white/90 text-white flex items-center justify-center shadow-[inset_0_1.5px_1.5px_rgba(255,255,255,0.95),inset_0_3px_5px_rgba(255,255,255,0.25),inset_0_-1.5px_2px_rgba(0,0,0,0.4),0_15px_35px_rgba(0,0,0,0.65),0_0_18px_rgba(255,255,255,0.2)] hover:shadow-[inset_0_1.5px_1.5px_rgba(255,255,255,1),inset_0_3px_6px_rgba(255,255,255,0.35),inset_0_-1.5px_2px_rgba(0,0,0,0.45),0_18px_40px_rgba(0,0,0,0.7),0_0_28px_rgba(255,255,255,0.35)] transition-all hover:scale-110 cursor-pointer group"
             aria-label="Next slide"
           >
-            <svg className="w-5 h-5 -mr-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+            <svg className="w-5 h-5 -mr-0.5 drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)] transition-transform duration-200 group-hover:translate-x-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
             </svg>
           </button>
@@ -600,13 +628,16 @@ export default function HeroSection({ universities = [], universitiesError = nul
               }}
               onTransitionEnd={handleTransitionEnd}
             >
-              {EXTENDED_CARDS.map((card, idx) => (
+              {extendedCards.map((card, idx) => (
                 <div
                   key={`${card.id}-${idx}`}
                   style={{ width: `${100 / cardsPerView}%` }}
                   className="shrink-0 p-2 sm:p-2.5"
                 >
-                  <div className="relative h-[310px] sm:h-[340px] lg:h-[370px] rounded-3xl overflow-hidden border border-white/20 hover:border-white/50 shadow-[inset_0_1.5px_1px_rgba(255,255,255,0.35),0_20px_50px_rgba(0,0,0,0.5)] group transition-all duration-300 hover:scale-[1.02] backdrop-blur-xl bg-white/[0.06] hover:bg-white/[0.12]">
+                  <div className="relative h-[310px] sm:h-[340px] lg:h-[370px] rounded-3xl overflow-hidden border border-white/25 hover:border-white/60 shadow-[inset_0_1.5px_2px_rgba(255,255,255,0.45),0_25px_60px_rgba(0,0,0,0.6),0_0_20px_rgba(255,255,255,0.08)] group transition-all duration-300 hover:scale-[1.02] backdrop-blur-2xl bg-gradient-to-b from-white/[0.14] via-white/[0.04] to-slate-950/85 hover:from-white/[0.20] hover:via-white/[0.08]">
+                    {/* Top liquid reflection sheen */}
+                    <div className="absolute inset-x-0 top-0 h-[40%] bg-gradient-to-b from-white/25 via-white/5 to-transparent pointer-events-none z-10" />
+
                     {/* Full Background Photograph with Zoom Effect */}
                     <Image
                       src={card.image}
@@ -639,7 +670,7 @@ export default function HeroSection({ universities = [], universitiesError = nul
 
           {/* Dot Indicators */}
           <div className="flex items-center justify-center gap-2 mt-5">
-            {HERO_CARDS.map((card, idx) => (
+            {cards.map((card, idx) => (
               <button
                 key={card.id}
                 type="button"

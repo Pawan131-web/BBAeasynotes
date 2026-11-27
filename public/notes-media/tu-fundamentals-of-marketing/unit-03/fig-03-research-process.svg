@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The Six-Step Marketing Research Process</text>
+  
+  <rect x="50" y="80" width="100" height="210" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="100" y="110" text-anchor="middle" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">Step 1</text>
+  <text x="100" y="150" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Define the</text>
+  <text x="100" y="170" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Problem &amp;</text>
+  <text x="100" y="190" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Objectives</text>
+
+  <rect x="170" y="80" width="100" height="210" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="220" y="110" text-anchor="middle" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">Step 2</text>
+  <text x="220" y="150" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Develop the</text>
+  <text x="220" y="170" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Research</text>
+  <text x="220" y="190" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Plan</text>
+
+  <rect x="290" y="80" width="100" height="210" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="340" y="110" text-anchor="middle" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">Step 3</text>
+  <text x="340" y="150" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Collect the</text>
+  <text x="340" y="170" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Information</text>
+  <text x="340" y="190" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">&amp; Data</text>
+
+  <rect x="410" y="80" width="100" height="210" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="460" y="110" text-anchor="middle" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">Step 4</text>
+  <text x="460" y="150" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Analyze the</text>
+  <text x="460" y="170" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Data via</text>
+  <text x="460" y="190" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Statistics</text>
+
+  <rect x="530" y="80" width="100" height="210" rx="6" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="580" y="110" text-anchor="middle" fill="#0E9F6E" font-size="13" font-weight="bold" font-family="sans-serif">Step 5</text>
+  <text x="580" y="150" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Present the</text>
+  <text x="580" y="170" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Findings to</text>
+  <text x="580" y="190" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Management</text>
+
+  <rect x="650" y="80" width="100" height="210" rx="6" fill="#12264F"/>
+  <text x="700" y="110" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold" font-family="sans-serif">Step 6</text>
+  <text x="700" y="150" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">Make the</text>
+  <text x="700" y="170" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">Marketing</text>
+  <text x="700" y="190" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">Decision</text>
+</svg>

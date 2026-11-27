@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#12264F" text-anchor="middle">The Four Pillars of Feasibility Analysis</text>
+  
+  <rect x="60" y="100" width="310" height="140" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="215" y="130" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0E9F6E" text-anchor="middle">1. Product / Service Feasibility</text>
+  <text x="215" y="155" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Concept testing &amp; customer desirability</text>
+  <text x="215" y="178" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Usability testing &amp; prototype trials</text>
+  <text x="215" y="201" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Value proposition validation</text>
+  
+  <rect x="430" y="100" width="310" height="140" rx="8" fill="#FEF08A" stroke="#D9780A" stroke-width="2"/>
+  <text x="585" y="130" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#D9780A" text-anchor="middle">2. Industry &amp; Target Market Feasibility</text>
+  <text x="585" y="155" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Industry attractiveness &amp; lifecycle stage</text>
+  <text x="585" y="178" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Porter's Five Forces assessment</text>
+  <text x="585" y="201" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Target niche market size &amp; growth</text>
+  
+  <rect x="60" y="270" width="310" height="140" rx="8" fill="#E1EFFE" stroke="#12264F" stroke-width="2"/>
+  <text x="215" y="300" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#12264F" text-anchor="middle">3. Organizational Feasibility</text>
+  <text x="215" y="325" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Management prowess &amp; core team skills</text>
+  <text x="215" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Resource sufficiency (labor, IP, networks)</text>
+  <text x="215" y="371" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Execution capability &amp; passion</text>
+  
+  <rect x="430" y="270" width="310" height="140" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+  <text x="585" y="300" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#64748B" text-anchor="middle">4. Financial Feasibility</text>
+  <text x="585" y="325" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Total start-up cash needed</text>
+  <text x="585" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Financial performance of similar businesses</text>
+  <text x="585" y="371" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Projected profitability, break-even &amp; cash</text>
+  
+  <text x="400" y="445" font-family="system-ui, sans-serif" font-size="13" fill="#6B7280" text-anchor="middle">Filtering business ideas before drafting full business plans to conserve entrepreneurial capital</text>
+</svg>

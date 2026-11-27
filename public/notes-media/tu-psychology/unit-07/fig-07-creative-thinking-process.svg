@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Stages of Creative Thinking (Wallas Model)</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Four Progressive Phases of Creative Problem Resolution</text>
+
+  <rect x="50" y="140" width="150" height="140" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="125" y="180" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">1. Preparation</text>
+  <text x="125" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Gathering data,</text>
+  <text x="125" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">researching facts,</text>
+  <text x="125" y="265" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">defining problem</text>
+
+  <rect x="235" y="140" width="150" height="140" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="310" y="180" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#D9780A" text-anchor="middle">2. Incubation</text>
+  <text x="310" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Subconscious</text>
+  <text x="310" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">processing without</text>
+  <text x="310" y="265" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">direct effort</text>
+
+  <rect x="415" y="140" width="150" height="140" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="490" y="180" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">3. Illumination</text>
+  <text x="490" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">The 'Aha!' moment,</text>
+  <text x="490" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">sudden insight &amp;</text>
+  <text x="490" y="265" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">breakthrough</text>
+
+  <rect x="600" y="140" width="150" height="140" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="675" y="180" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">4. Verification</text>
+  <text x="675" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Critical testing,</text>
+  <text x="675" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">refining idea,</text>
+  <text x="675" y="265" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">validating logic</text>
+
+  <line x1="200" y1="210" x2="235" y2="210" stroke="#6B7280" stroke-width="2"/>
+  <line x1="385" y1="210" x2="415" y2="210" stroke="#6B7280" stroke-width="2"/>
+  <line x1="565" y1="210" x2="600" y2="210" stroke="#6B7280" stroke-width="2"/>
+</svg>

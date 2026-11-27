@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#FFFFFF"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F">The Rational Decision-Making Process</text>
+  <rect x="40" y="70" width="200" height="65" rx="6" fill="#12264F"/>
+  <text x="140" y="98" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">1. Define the Problem</text>
+  <text x="140" y="120" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Diagnose gap &amp; root causes</text>
+  <line x1="240" y1="102" x2="290" y2="102" stroke="#0E9F6E" stroke-width="3"/>
+  <polygon points="298,102 286,96 286,108" fill="#0E9F6E"/>
+  <rect x="300" y="70" width="200" height="65" rx="6" fill="#0E9F6E"/>
+  <text x="400" y="98" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">2. Identify Criteria</text>
+  <text x="400" y="120" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Determine relevant parameters</text>
+  <line x1="500" y1="102" x2="550" y2="102" stroke="#0E9F6E" stroke-width="3"/>
+  <polygon points="558,102 546,96 546,108" fill="#0E9F6E"/>
+  <rect x="560" y="70" width="200" height="65" rx="6" fill="#12264F"/>
+  <text x="660" y="98" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">3. Allocate Weights</text>
+  <text x="660" y="120" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Prioritize criteria importance</text>
+  <line x1="660" y1="135" x2="660" y2="190" stroke="#0E9F6E" stroke-width="3"/>
+  <polygon points="660,198 654,186 666,186" fill="#0E9F6E"/>
+  <rect x="560" y="205" width="200" height="65" rx="6" fill="#0E9F6E"/>
+  <text x="660" y="233" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">4. Develop Alternatives</text>
+  <text x="660" y="255" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Brainstorm feasible paths</text>
+  <line x1="560" y1="237" x2="510" y2="237" stroke="#0E9F6E" stroke-width="3"/>
+  <polygon points="502,237 514,231 514,243" fill="#0E9F6E"/>
+  <rect x="300" y="205" width="200" height="65" rx="6" fill="#12264F"/>
+  <text x="400" y="233" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">5. Evaluate Alternatives</text>
+  <text x="400" y="255" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Score against criteria weights</text>
+  <line x1="300" y1="237" x2="250" y2="237" stroke="#0E9F6E" stroke-width="3"/>
+  <polygon points="242,237 254,231 254,243" fill="#0E9F6E"/>
+  <rect x="40" y="205" width="200" height="65" rx="6" fill="#D9780A"/>
+  <text x="140" y="233" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">6. Select &amp; Implement</text>
+  <text x="140" y="255" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Choose optimal solution</text>
+  <line x1="140" y1="270" x2="140" y2="330" stroke="#12264F" stroke-width="3"/>
+  <polygon points="140,338 134,326 146,326" fill="#12264F"/>
+  <rect x="250" y="340" width="300" height="60" rx="6" fill="#12264F"/>
+  <text x="400" y="367" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">7. Monitor &amp; Evaluate Results</text>
+  <text x="400" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Measure outcomes &amp; feedback loop</text>
+  <path d="M 140 370 L 240 370" stroke="#12264F" stroke-width="3" fill="none"/>
+  <polygon points="248,370 236,364 236,376" fill="#12264F"/>
+  <path d="M 550 370 L 760 370 L 760 40 L 140 40 L 140 60" stroke="#D9780A" stroke-width="2" stroke-dasharray="6,4" fill="none"/>
+  <polygon points="140,68 135,56 145,56" fill="#D9780A"/>
+  <text x="400" y="445" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#12264F">Figure 4.1: Systematic stages of the classical rational decision-making model</text>
+</svg>

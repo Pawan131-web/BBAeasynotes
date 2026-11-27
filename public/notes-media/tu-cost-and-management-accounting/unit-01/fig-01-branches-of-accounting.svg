@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="36" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Branches of Accounting: Financial, Cost, and Management</text>
+  <text x="400" y="58" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Scope, Target Users, and Decision Orientations</text>
+
+  <!-- Financial Accounting -->
+  <rect x="50" y="100" width="210" height="260" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <rect x="50" y="100" width="210" height="40" rx="8" fill="#12264F"/>
+  <text x="155" y="125" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Financial Accounting</text>
+  <text x="70" y="165" font-family="sans-serif" font-size="13" fill="#12264F">• External Users (Shareholders,</text>
+  <text x="70" y="185" font-family="sans-serif" font-size="13" fill="#12264F">  tax authorities, banks)</text>
+  <text x="70" y="215" font-family="sans-serif" font-size="13" fill="#12264F">• Historical financial data</text>
+  <text x="70" y="245" font-family="sans-serif" font-size="13" fill="#12264F">• Mandatory by company law</text>
+  <text x="70" y="275" font-family="sans-serif" font-size="13" fill="#12264F">• Strict GAAP / NFRS compliance</text>
+  <text x="70" y="305" font-family="sans-serif" font-size="13" fill="#12264F">• Periodic corporate reports</text>
+  <text x="155" y="338" font-family="sans-serif" font-size="12" font-weight="bold" fill="#12264F" text-anchor="middle">Stewardship Focus</text>
+
+  <!-- Cost Accounting -->
+  <rect x="295" y="100" width="210" height="260" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <rect x="295" y="100" width="210" height="40" rx="8" fill="#D9780A"/>
+  <text x="400" y="125" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Cost Accounting</text>
+  <text x="315" y="165" font-family="sans-serif" font-size="13" fill="#B45309">• Internal operational managers</text>
+  <text x="315" y="195" font-family="sans-serif" font-size="13" fill="#B45309">• Past &amp; present cost records</text>
+  <text x="315" y="225" font-family="sans-serif" font-size="13" fill="#B45309">• Product unit cost calculation</text>
+  <text x="315" y="255" font-family="sans-serif" font-size="13" fill="#B45309">• Cost control &amp; reduction</text>
+  <text x="315" y="285" font-family="sans-serif" font-size="13" fill="#B45309">• Selling price determination</text>
+  <text x="400" y="338" font-family="sans-serif" font-size="12" font-weight="bold" fill="#D9780A" text-anchor="middle">Cost Control Focus</text>
+
+  <!-- Management Accounting -->
+  <rect x="540" y="100" width="210" height="260" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <rect x="540" y="100" width="210" height="40" rx="8" fill="#0E9F6E"/>
+  <text x="645" y="125" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Management Acct.</text>
+  <text x="560" y="165" font-family="sans-serif" font-size="13" fill="#0E9F6E">• Internal executive leaders</text>
+  <text x="560" y="195" font-family="sans-serif" font-size="13" fill="#0E9F6E">• Forward-looking projections</text>
+  <text x="560" y="225" font-family="sans-serif" font-size="13" fill="#0E9F6E">• Strategic decision-making</text>
+  <text x="560" y="255" font-family="sans-serif" font-size="13" fill="#0E9F6E">• Budgets &amp; variance analysis</text>
+  <text x="560" y="285" font-family="sans-serif" font-size="13" fill="#0E9F6E">• Flexible non-GAAP formats</text>
+  <text x="645" y="338" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Planning &amp; Strategy Focus</text>
+</svg>

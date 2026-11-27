@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="36" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Material Variance Graphical Matrix</text>
+  <text x="400" y="58" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Decomposing Standard Cost vs. Actual Cost into Price and Quantity Effects</text>
+
+  <!-- Outer Actual Rectangle -->
+  <rect x="150" y="100" width="480" height="230" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="390" y="130" font-family="sans-serif" font-size="14" font-weight="bold" fill="#DC2626" text-anchor="middle">Total Actual Cost = Actual Quantity (AQ) * Actual Price (AP)</text>
+
+  <!-- Standard Rectangle inside -->
+  <rect x="150" y="190" width="300" height="140" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="300" y="265" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Standard Cost</text>
+  <text x="300" y="285" font-family="sans-serif" font-size="12" fill="#0E9F6E" text-anchor="middle">SQ * SP</text>
+
+  <!-- MPV strip -->
+  <rect x="150" y="100" width="480" height="90" fill="#EFF6FF" stroke="#12264F" stroke-width="1"/>
+  <text x="390" y="150" font-family="sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Material Price Variance (MPV) = (SP - AP) * AQ</text>
+
+  <!-- MUV strip -->
+  <rect x="450" y="190" width="180" height="140" fill="#FFFBEB" stroke="#D9780A" stroke-width="1"/>
+  <text x="540" y="265" font-family="sans-serif" font-size="13" font-weight="bold" fill="#D9780A" text-anchor="middle">Material Usage</text>
+  <text x="540" y="285" font-family="sans-serif" font-size="13" font-weight="bold" fill="#D9780A" text-anchor="middle">Variance (MUV)</text>
+
+  <!-- Legend -->
+  <text x="150" y="350" font-family="sans-serif" font-size="12" fill="#4B5563">Favorable Variance (F): Actual &lt; Standard</text>
+  <text x="630" y="350" font-family="sans-serif" font-size="12" fill="#4B5563" text-anchor="end">Adverse Variance (A): Actual &gt; Standard</text>
+</svg>

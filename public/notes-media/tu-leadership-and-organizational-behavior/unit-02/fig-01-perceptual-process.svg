@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">The Perceptual Process and Influencing Factors</text>
+  <text x="400" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">From environmental input to behavioral output: Selection, Organization, and Interpretation</text>
+
+  <!-- Stage 1: Environmental Stimuli -->
+  <rect x="50" y="100" width="140" height="110" rx="8" fill="#EEF2F6" stroke="#12264F" stroke-width="2"/>
+  <text x="120" y="135" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#12264F">1. Environmental</text>
+  <text x="120" y="155" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#12264F">Stimuli</text>
+  <text x="120" y="180" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">Sights, Sounds, Objects, Colleagues</text>
+
+  <!-- Arrow -->
+  <line x1="190" y1="155" x2="230" y2="155" stroke="#12264F" stroke-width="3"/>
+  <polygon points="230,155 220,150 220,160" fill="#12264F"/>
+
+  <!-- Stage 2: Perceptual Filter &amp; Selection -->
+  <rect x="235" y="100" width="150" height="110" rx="8" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="310" y="135" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E">2. Perceptual</text>
+  <text x="310" y="155" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E">Selection</text>
+  <text x="310" y="180" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">Internal &amp; External Attention Filters</text>
+
+  <!-- Arrow -->
+  <line x1="385" y1="155" x2="425" y2="155" stroke="#0E9F6E" stroke-width="3"/>
+  <polygon points="425,155 415,150 415,160" fill="#0E9F6E"/>
+
+  <!-- Stage 3: Organization &amp; Interpretation -->
+  <rect x="430" y="100" width="150" height="110" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+  <text x="505" y="135" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#D9780A">3. Organization &amp;</text>
+  <text x="505" y="155" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#D9780A">Interpretation</text>
+  <text x="505" y="180" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">Attribution, Categorization, Meaning</text>
+
+  <!-- Arrow -->
+  <line x1="580" y1="155" x2="620" y2="155" stroke="#D9780A" stroke-width="3"/>
+  <polygon points="620,155 610,150 610,160" fill="#D9780A"/>
+
+  <!-- Stage 4: Behavioral Output -->
+  <rect x="625" y="100" width="130" height="110" rx="8" fill="#EEF2F6" stroke="#12264F" stroke-width="2"/>
+  <text x="690" y="135" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#12264F">4. Behavioral</text>
+  <text x="690" y="155" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#12264F">Output</text>
+  <text x="690" y="180" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">Decisions, Attitudes, Actions</text>
+
+  <!-- Lower Panel: Three Factor Clusters -->
+  <rect x="50" y="240" width="705" height="180" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="400" y="265" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#12264F">Three Clusters Influencing Perceptual Selection</text>
+
+  <rect x="75" y="280" width="200" height="120" rx="6" fill="#ffffff" stroke="#E2E8F0"/>
+  <text x="175" y="305" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">Perceiver Factors</text>
+  <text x="175" y="330" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">• Attitudes &amp; Motives</text>
+  <text x="175" y="350" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">• Interests &amp; Values</text>
+  <text x="175" y="370" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">• Past Experience &amp; Expectation</text>
+
+  <rect x="300" y="280" width="200" height="120" rx="6" fill="#ffffff" stroke="#E2E8F0"/>
+  <text x="400" y="305" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E">Target Factors</text>
+  <text x="400" y="330" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">• Novelty &amp; Contrast</text>
+  <text x="400" y="350" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">• Motion &amp; Sounds</text>
+  <text x="400" y="370" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">• Size, Background &amp; Proximity</text>
+
+  <rect x="525" y="280" width="205" height="120" rx="6" fill="#ffffff" stroke="#E2E8F0"/>
+  <text x="627" y="305" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#D9780A">Situation Factors</text>
+  <text x="627" y="330" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">• Time of Interaction</text>
+  <text x="627" y="350" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">• Work Setting / Climate</text>
+  <text x="627" y="370" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">• Social Context &amp; Formality</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The Five Stages of the Consumer Buying Decision Process</text>
+  
+  <rect x="50" y="80" width="120" height="210" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="110" y="110" text-anchor="middle" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">1. Need</text>
+  <text x="110" y="130" text-anchor="middle" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">Recognition</text>
+  <text x="110" y="170" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Triggered by</text>
+  <text x="110" y="190" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">internal stimuli</text>
+  <text x="110" y="210" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">or external</text>
+  <text x="110" y="230" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">marketing ads</text>
+
+  <rect x="195" y="80" width="120" height="210" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="255" y="110" text-anchor="middle" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">2. Information</text>
+  <text x="255" y="130" text-anchor="middle" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">Search</text>
+  <text x="255" y="170" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Personal, public</text>
+  <text x="255" y="190" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">&amp; commercial</text>
+  <text x="255" y="210" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">sources;</text>
+  <text x="255" y="230" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">online reviews</text>
+
+  <rect x="340" y="80" width="120" height="210" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="110" text-anchor="middle" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">3. Evaluation</text>
+  <text x="400" y="130" text-anchor="middle" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">of Alternatives</text>
+  <text x="400" y="170" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Comparing</text>
+  <text x="400" y="190" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">brand attributes,</text>
+  <text x="400" y="210" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">features, prices</text>
+  <text x="400" y="230" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">&amp; beliefs</text>
+
+  <rect x="485" y="80" width="120" height="210" rx="6" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="545" y="110" text-anchor="middle" fill="#0E9F6E" font-size="13" font-weight="bold" font-family="sans-serif">4. Purchase</text>
+  <text x="545" y="130" text-anchor="middle" fill="#0E9F6E" font-size="13" font-weight="bold" font-family="sans-serif">Decision</text>
+  <text x="545" y="170" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Buying the</text>
+  <text x="545" y="190" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">preferred brand;</text>
+  <text x="545" y="210" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">moderated by</text>
+  <text x="545" y="230" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">unforeseen risk</text>
+
+  <rect x="630" y="80" width="120" height="210" rx="6" fill="#12264F"/>
+  <text x="690" y="110" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold" font-family="sans-serif">5. Postpurchase</text>
+  <text x="690" y="130" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold" font-family="sans-serif">Behavior</text>
+  <text x="690" y="170" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">Satisfaction or</text>
+  <text x="690" y="190" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">Cognitive</text>
+  <text x="690" y="210" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">Dissonance</text>
+  <text x="690" y="230" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">(Buyer Regret)</text>
+</svg>

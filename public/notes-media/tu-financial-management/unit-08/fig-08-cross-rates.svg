@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">Cross Rate Calculation and Currency Triangular Arbitrage</text>
+  
+  <rect x="70" y="90" width="180" height="80" rx="8" fill="#12264F"/>
+  <text x="160" y="125" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold" font-family="sans-serif">USD ($)</text>
+  <text x="160" y="150" text-anchor="middle" fill="#ffffff" font-size="13" font-family="sans-serif">Base Currency</text>
+
+  <rect x="550" y="90" width="180" height="80" rx="8" fill="#0E9F6E"/>
+  <text x="640" y="125" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold" font-family="sans-serif">EUR (€)</text>
+  <text x="640" y="150" text-anchor="middle" fill="#ffffff" font-size="13" font-family="sans-serif">Foreign Currency</text>
+
+  <rect x="310" y="240" width="180" height="80" rx="8" fill="#D9780A"/>
+  <text x="400" y="275" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold" font-family="sans-serif">NPR (रु)</text>
+  <text x="400" y="300" text-anchor="middle" fill="#ffffff" font-size="13" font-family="sans-serif">Domestic Currency</text>
+
+  <path d="M 250 130 L 550 130" stroke="#12264F" stroke-width="2.5"/>
+  <text x="400" y="120" text-anchor="middle" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">EUR / USD Rate</text>
+
+  <path d="M 160 170 L 310 260" stroke="#12264F" stroke-width="2.5"/>
+  <text x="210" y="225" text-anchor="middle" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">USD / NPR Rate</text>
+
+  <path d="M 640 170 L 490 260" stroke="#0E9F6E" stroke-width="2.5"/>
+  <text x="590" y="225" text-anchor="middle" fill="#0E9F6E" font-size="13" font-weight="bold" font-family="sans-serif">Cross Rate: EUR / NPR</text>
+</svg>

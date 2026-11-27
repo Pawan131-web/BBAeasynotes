@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#12264F" text-anchor="middle">Eight Unique Features of E-Commerce Technology (Laudon)</text>
+  
+  <rect x="50" y="90" width="160" height="75" rx="6" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="1.5"/>
+  <text x="130" y="115" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0E9F6E" text-anchor="middle">1. Ubiquity</text>
+  <text x="130" y="135" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">Available anywhere,</text>
+  <text x="130" y="150" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">anytime; marketplace</text>
+  
+  <rect x="230" y="90" width="160" height="75" rx="6" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="1.5"/>
+  <text x="310" y="115" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0E9F6E" text-anchor="middle">2. Global Reach</text>
+  <text x="310" y="135" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">Transverse national</text>
+  <text x="310" y="150" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">&amp; geographic borders</text>
+  
+  <rect x="410" y="90" width="160" height="75" rx="6" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="1.5"/>
+  <text x="490" y="115" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0E9F6E" text-anchor="middle">3. Universal Standards</text>
+  <text x="490" y="135" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">Shared Internet tech</text>
+  <text x="490" y="150" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">lowers entry cost</text>
+  
+  <rect x="590" y="90" width="160" height="75" rx="6" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="1.5"/>
+  <text x="670" y="115" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0E9F6E" text-anchor="middle">4. Information Richness</text>
+  <text x="670" y="135" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">Video, audio, text</text>
+  <text x="670" y="150" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">messages integrated</text>
+  
+  <rect x="50" y="185" width="160" height="75" rx="6" fill="#FEF08A" stroke="#D9780A" stroke-width="1.5"/>
+  <text x="130" y="210" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#D9780A" text-anchor="middle">5. Interactivity</text>
+  <text x="130" y="230" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">Two-way real-time</text>
+  <text x="130" y="245" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">merchant dialogue</text>
+  
+  <rect x="230" y="185" width="160" height="75" rx="6" fill="#FEF08A" stroke="#D9780A" stroke-width="1.5"/>
+  <text x="310" y="210" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#D9780A" text-anchor="middle">6. Information Density</text>
+  <text x="310" y="230" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">Vast price transparency,</text>
+  <text x="310" y="245" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">lower search costs</text>
+  
+  <rect x="410" y="185" width="160" height="75" rx="6" fill="#FEF08A" stroke="#D9780A" stroke-width="1.5"/>
+  <text x="490" y="210" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#D9780A" text-anchor="middle">7. Personalization</text>
+  <text x="490" y="230" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">Tailored targeting</text>
+  <text x="490" y="245" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">&amp; custom products</text>
+  
+  <rect x="590" y="185" width="160" height="75" rx="6" fill="#FEF08A" stroke="#D9780A" stroke-width="1.5"/>
+  <text x="670" y="210" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#D9780A" text-anchor="middle">8. Social Technology</text>
+  <text x="670" y="230" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">User-generated</text>
+  <text x="670" y="245" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">reviews &amp; sharing</text>
+  
+  <!-- Summary Box -->
+  <rect x="100" y="290" width="600" height="130" rx="8" fill="#E1EFFE" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="325" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#12264F" text-anchor="middle">Disruptive Impact of Digital Commercial Features</text>
+  <text x="400" y="355" font-family="system-ui, sans-serif" font-size="13" fill="#1E429F" text-anchor="middle">Reduces information asymmetry • Enables dynamic real-time price discovery</text>
+  <text x="400" y="380" font-family="system-ui, sans-serif" font-size="13" fill="#1E429F" text-anchor="middle">Disintermediates traditional middlemen • Expands global market access for local sellers</text>
+  
+  <text x="400" y="450" font-family="system-ui, sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">Kenneth C. Laudon &amp; Carol Guercio Traver fundamental dimensions of e-commerce</text>
+</svg>

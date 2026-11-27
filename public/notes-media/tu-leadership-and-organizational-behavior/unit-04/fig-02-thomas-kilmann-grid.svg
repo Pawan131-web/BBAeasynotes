@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Thomas-Kilmann Conflict Handling Grid</text>
+  <text x="400" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">Five conflict management styles mapped across Assertiveness and Cooperativeness</text>
+
+  <!-- Grid Axes -->
+  <line x1="120" y1="360" x2="720" y2="360" stroke="#12264F" stroke-width="2"/>
+  <line x1="120" y1="360" x2="120" y2="90" stroke="#12264F" stroke-width="2"/>
+  <text x="420" y="395" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Cooperativeness (Attempting to satisfy other's concerns: Low → High)</text>
+  <text x="80" y="225" text-anchor="middle" transform="rotate(-90 80 225)" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Assertiveness (Own concerns: Low → High)</text>
+
+  <!-- Quadrant 1: Competing (Top Left) -->
+  <rect x="150" y="110" width="220" height="85" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="260" y="135" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#DC2626">Competing (Win-Lose)</text>
+  <text x="260" y="155" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">High Assertive, Low Cooperative</text>
+  <text x="260" y="175" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748B">Useful in emergency / vital decisions</text>
+
+  <!-- Quadrant 2: Collaborating (Top Right) -->
+  <rect x="470" y="110" width="220" height="85" rx="6" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="580" y="135" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E">Collaborating (Win-Win)</text>
+  <text x="580" y="155" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">High Assertive, High Cooperative</text>
+  <text x="580" y="175" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748B">Integrative synergy, mutual consensus</text>
+
+  <!-- Center: Compromising (Middle) -->
+  <rect x="310" y="215" width="220" height="80" rx="6" fill="#FEF3C7" stroke="#D9780A" stroke-width="1.5"/>
+  <text x="420" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#D9780A">Compromising</text>
+  <text x="420" y="260" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">Moderate Assertive &amp; Cooperative</text>
+  <text x="420" y="278" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748B">Both parties give up something</text>
+
+  <!-- Quadrant 3: Avoiding (Bottom Left) -->
+  <rect x="150" y="260" width="220" height="85" rx="6" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5"/>
+  <text x="260" y="285" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#475569">Avoiding (Lose-Lose)</text>
+  <text x="260" y="305" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">Low Assertive, Low Cooperative</text>
+  <text x="260" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748B">Withdrawing from trivial issues</text>
+
+  <!-- Quadrant 4: Accommodating (Bottom Right) -->
+  <rect x="470" y="260" width="220" height="85" rx="6" fill="#EEF2F6" stroke="#12264F" stroke-width="1.5"/>
+  <text x="580" y="285" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#12264F">Accommodating (Lose-Win)</text>
+  <text x="580" y="305" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">Low Assertive, High Cooperative</text>
+  <text x="580" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748B">Yielding to preserve relationship</text>
+</svg>

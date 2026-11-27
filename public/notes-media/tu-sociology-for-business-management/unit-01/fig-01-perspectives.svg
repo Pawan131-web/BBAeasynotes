@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">The Three Core Sociological Paradigms</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Comparing Macro and Micro Theoretical Frameworks in Management</text>
+  
+  <g transform="translate(50, 130)">
+    <rect x="0" y="0" width="210" height="270" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect x="0" y="0" width="210" height="40" rx="8" fill="#12264F"/>
+    <text x="105" y="26" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Functionalism</text>
+    <text x="15" y="70" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Macro Perspective</text>
+    <text x="15" y="95" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Society as Living Organ</text>
+    <text x="15" y="120" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Parts work for stability</text>
+    <text x="15" y="145" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Social equilibrium</text>
+    <text x="15" y="175" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#0E9F6E">Business Application:</text>
+    <text x="15" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Organizations function through</text>
+    <text x="15" y="220" font-family="system-ui, sans-serif" font-size="12" fill="#475569">specialized division of labor</text>
+    <text x="15" y="240" font-family="system-ui, sans-serif" font-size="12" fill="#475569">and shared values.</text>
+  </g>
+  <g transform="translate(295, 130)">
+    <rect x="0" y="0" width="210" height="270" rx="8" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <rect x="0" y="0" width="210" height="40" rx="8" fill="#D9780A"/>
+    <text x="105" y="26" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Conflict Theory</text>
+    <text x="15" y="70" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#D9780A">Macro Perspective</text>
+    <text x="15" y="95" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Struggle for resources</text>
+    <text x="15" y="120" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Inequality and power</text>
+    <text x="15" y="145" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Inevitable social change</text>
+    <text x="15" y="175" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#D9780A">Business Application:</text>
+    <text x="15" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Capital vs labor relations,</text>
+    <text x="15" y="220" font-family="system-ui, sans-serif" font-size="12" fill="#475569">wage bargaining, trade unions,</text>
+    <text x="15" y="240" font-family="system-ui, sans-serif" font-size="12" fill="#475569">corporate exploitation.</text>
+  </g>
+  <g transform="translate(540, 130)">
+    <rect x="0" y="0" width="210" height="270" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect x="0" y="0" width="210" height="40" rx="8" fill="#0E9F6E"/>
+    <text x="105" y="26" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Interactionism</text>
+    <text x="15" y="70" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">Micro Perspective</text>
+    <text x="15" y="95" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Shared symbols &amp; words</text>
+    <text x="15" y="120" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Face-to-face exchanges</text>
+    <text x="15" y="145" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Meaning constructed daily</text>
+    <text x="15" y="175" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#12264F">Business Application:</text>
+    <text x="15" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Branding, corporate rituals,</text>
+    <text x="15" y="220" font-family="system-ui, sans-serif" font-size="12" fill="#475569">office micro-politics, status</text>
+    <text x="15" y="240" font-family="system-ui, sans-serif" font-size="12" fill="#475569">symbols in the workplace.</text>
+  </g>
+
+</svg>

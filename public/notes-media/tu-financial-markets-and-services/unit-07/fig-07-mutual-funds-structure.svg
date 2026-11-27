@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Open-End vs. Closed-End Mutual Funds in Nepal</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Contrasting Capital Structures, Pricing Mechanism, and Liquidity Routes</text>
+
+  <!-- Open-End -->
+  <rect x="70" y="110" width="310" height="260" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="225" y="150" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Open-End Mutual Funds</text>
+  <text x="225" y="185" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Variable capital (units created/redeemed)</text>
+  <text x="225" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• No fixed maturity termination date</text>
+  <text x="225" y="245" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Transacted directly with Fund Manager</text>
+  <text x="225" y="275" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Price = Exact Net Asset Value (NAV)</text>
+  <text x="225" y="330" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Continuous Direct Liquidity</text>
+
+  <!-- Closed-End -->
+  <rect x="420" y="110" width="310" height="260" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="575" y="150" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#12264F" text-anchor="middle">Closed-End Mutual Funds</text>
+  <text x="575" y="185" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Fixed number of initial units issued</text>
+  <text x="575" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Fixed lifespan (e.g., 5, 7, 10 years)</text>
+  <text x="575" y="245" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Traded on secondary market (NEPSE)</text>
+  <text x="575" y="275" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Price = Market supply/demand (Discount)</text>
+  <text x="575" y="330" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Exchange-Traded Liquidity</text>
+</svg>

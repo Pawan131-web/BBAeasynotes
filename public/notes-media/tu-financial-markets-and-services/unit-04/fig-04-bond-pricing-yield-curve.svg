@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Bond Yield Curve Configurations</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Term Structure of Interest Rates Across Maturity Horizons</text>
+
+  <!-- Axes -->
+  <line x1="100" y1="360" x2="720" y2="360" stroke="#12264F" stroke-width="2"/>
+  <line x1="100" y1="360" x2="100" y2="100" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="400" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Term to Maturity (Years)</text>
+  <text x="50" y="230" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle" transform="rotate(-90 50 230)">Yield (%)</text>
+
+  <!-- Curve 1: Normal Upward Sloping -->
+  <path d="M 100 300 Q 300 200 700 150" fill="none" stroke="#0E9F6E" stroke-width="3"/>
+  <text x="540" y="140" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">Normal (Upward Sloping)</text>
+
+  <!-- Curve 2: Inverted -->
+  <path d="M 100 140 Q 300 220 700 310" fill="none" stroke="#EF4444" stroke-width="3"/>
+  <text x="540" y="325" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#EF4444">Inverted (Recession Signal)</text>
+
+  <!-- Curve 3: Flat -->
+  <line x1="100" y1="220" x2="700" y2="220" stroke="#D9780A" stroke-width="2" stroke-dasharray="6"/>
+  <text x="540" y="210" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#D9780A">Flat (Transitional)</text>
+</svg>

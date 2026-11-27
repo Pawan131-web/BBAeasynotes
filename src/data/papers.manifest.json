@@ -1,0 +1,1760 @@
+{
+  "universities": {
+    "tu": {
+      "semesters": {
+        "1": {
+          "past": [
+            {
+              "name": "Business Mathematics I",
+              "slug": "business-mathematics-i",
+              "papers": [
+                {
+                  "id": "business-mathematics-i-2024",
+                  "label": "May 2024",
+                  "year": 2024,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-1/past/business-mathematics-i/business-mathematics-i-2024-p1.webp",
+                      "width": 1100,
+                      "height": 1812
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-1/past/business-mathematics-i/business-mathematics-i-2024-thumb.webp"
+                },
+                {
+                  "id": "business-mathematics-i-2023",
+                  "label": "May - June 2023",
+                  "year": 2023,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-1/past/business-mathematics-i/business-mathematics-i-2023-p1.webp",
+                      "width": 1100,
+                      "height": 1812
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/business-mathematics-i/business-mathematics-i-2023-p2.webp",
+                      "width": 1100,
+                      "height": 1812
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-1/past/business-mathematics-i/business-mathematics-i-2023-thumb.webp"
+                }
+              ]
+            },
+            {
+              "name": "English I",
+              "slug": "english-i",
+              "papers": [
+                {
+                  "id": "english-i-2026",
+                  "label": "May 2026",
+                  "year": 2026,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-1/past/english-i/english-i-2026-p1.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/english-i/english-i-2026-p2.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/english-i/english-i-2026-p3.webp",
+                      "width": 1100,
+                      "height": 1424
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-1/past/english-i/english-i-2026-thumb.webp"
+                },
+                {
+                  "id": "english-i-2024",
+                  "label": "April 2024",
+                  "year": 2024,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-1/past/english-i/english-i-2024-p1.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/english-i/english-i-2024-p2.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/english-i/english-i-2024-p3.webp",
+                      "width": 1100,
+                      "height": 1424
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-1/past/english-i/english-i-2024-thumb.webp"
+                },
+                {
+                  "id": "english-i-2023",
+                  "label": "May - June 2023",
+                  "year": 2023,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-1/past/english-i/english-i-2023-p1.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/english-i/english-i-2023-p2.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/english-i/english-i-2023-p3.webp",
+                      "width": 1100,
+                      "height": 1424
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-1/past/english-i/english-i-2023-thumb.webp"
+                },
+                {
+                  "id": "english-i-2022",
+                  "label": "August 2022",
+                  "year": 2022,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-1/past/english-i/english-i-2022-p1.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/english-i/english-i-2022-p2.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/english-i/english-i-2022-p3.webp",
+                      "width": 1100,
+                      "height": 1424
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-1/past/english-i/english-i-2022-thumb.webp"
+                },
+                {
+                  "id": "english-i-2019",
+                  "label": "April 2019 (BBM)",
+                  "year": 2019,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-1/past/english-i/english-i-2019-p1.webp",
+                      "width": 1100,
+                      "height": 1557
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-1/past/english-i/english-i-2019-thumb.webp"
+                }
+              ]
+            },
+            {
+              "name": "Foundations of Business Management",
+              "slug": "foundations-of-business-management",
+              "papers": [
+                {
+                  "id": "foundations-of-business-management-2025",
+                  "label": "April - May 2025",
+                  "year": 2025,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-1/past/foundations-of-business-management/foundations-of-business-management-2025-p1.webp",
+                      "width": 1100,
+                      "height": 1812
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/foundations-of-business-management/foundations-of-business-management-2025-p2.webp",
+                      "width": 1100,
+                      "height": 1812
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-1/past/foundations-of-business-management/foundations-of-business-management-2025-thumb.webp"
+                },
+                {
+                  "id": "foundations-of-business-management-2024",
+                  "label": "May 2024",
+                  "year": 2024,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-1/past/foundations-of-business-management/foundations-of-business-management-2024-p1.webp",
+                      "width": 1100,
+                      "height": 1812
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/foundations-of-business-management/foundations-of-business-management-2024-p2.webp",
+                      "width": 1100,
+                      "height": 1812
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-1/past/foundations-of-business-management/foundations-of-business-management-2024-thumb.webp"
+                },
+                {
+                  "id": "foundations-of-business-management-2023",
+                  "label": "May - June 2023",
+                  "year": 2023,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-1/past/foundations-of-business-management/foundations-of-business-management-2023-p1.webp",
+                      "width": 1100,
+                      "height": 1812
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/foundations-of-business-management/foundations-of-business-management-2023-p2.webp",
+                      "width": 1100,
+                      "height": 1812
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/foundations-of-business-management/foundations-of-business-management-2023-p3.webp",
+                      "width": 1100,
+                      "height": 1812
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-1/past/foundations-of-business-management/foundations-of-business-management-2023-thumb.webp"
+                },
+                {
+                  "id": "foundations-of-business-management-2022",
+                  "label": "August 2022",
+                  "year": 2022,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-1/past/foundations-of-business-management/foundations-of-business-management-2022-p1.webp",
+                      "width": 1100,
+                      "height": 1812
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/foundations-of-business-management/foundations-of-business-management-2022-p2.webp",
+                      "width": 1100,
+                      "height": 1812
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-1/past/foundations-of-business-management/foundations-of-business-management-2022-thumb.webp"
+                }
+              ]
+            },
+            {
+              "name": "IT and Applications",
+              "slug": "it-and-applications",
+              "papers": [
+                {
+                  "id": "it-and-applications-2024",
+                  "label": "May 2024",
+                  "year": 2024,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-1/past/it-and-applications/it-and-applications-2024-p1.webp",
+                      "width": 1100,
+                      "height": 1700
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-1/past/it-and-applications/it-and-applications-2024-thumb.webp"
+                }
+              ]
+            },
+            {
+              "name": "Microeconomics for Business",
+              "slug": "microeconomics-for-business",
+              "papers": [
+                {
+                  "id": "microeconomics-for-business-2024",
+                  "label": "May 2024",
+                  "year": 2024,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-1/past/microeconomics-for-business/microeconomics-for-business-2024-p1.webp",
+                      "width": 1100,
+                      "height": 1557
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-1/past/microeconomics-for-business/microeconomics-for-business-2024-thumb.webp"
+                },
+                {
+                  "id": "microeconomics-for-business-2023",
+                  "label": "May - June 2023",
+                  "year": 2023,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-1/past/microeconomics-for-business/microeconomics-for-business-2023-p1.webp",
+                      "width": 1100,
+                      "height": 1812
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/microeconomics-for-business/microeconomics-for-business-2023-p2.webp",
+                      "width": 1100,
+                      "height": 1812
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/past/microeconomics-for-business/microeconomics-for-business-2023-p3.webp",
+                      "width": 1100,
+                      "height": 1812
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-1/past/microeconomics-for-business/microeconomics-for-business-2023-thumb.webp"
+                }
+              ]
+            }
+          ],
+          "model": [
+            {
+              "name": "Model Question Collection",
+              "slug": "model-question-collection",
+              "papers": [
+                {
+                  "id": "tu-model-question-1st-sem-2022",
+                  "label": "TU Model Question 2022",
+                  "year": 2022,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p1.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p2.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p3.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p4.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p5.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p6.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p7.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p8.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p9.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p10.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p11.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p12.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p13.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p14.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p15.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p16.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p17.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p18.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p19.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p20.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p21.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p22.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p23.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p24.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p25.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p26.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p27.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p28.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p29.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p30.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p31.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p32.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p33.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p34.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p35.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-p36.webp",
+                      "width": 1100,
+                      "height": 1424
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-1/model/model-question-collection/tu-model-question-1st-sem-2022-thumb.webp"
+                }
+              ]
+            }
+          ]
+        },
+        "2": {
+          "past": [],
+          "model": [
+            {
+              "name": "Model Question Collection",
+              "slug": "model-question-collection",
+              "papers": [
+                {
+                  "id": "tu-bba-2nd-sem-model-question-1",
+                  "label": "TU BBA 2nd Sem Model Question Set 1",
+                  "year": 2024,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-1-p1.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-1-p2.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-1-p3.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-1-p4.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-1-p5.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-1-p6.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-1-p7.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-1-p8.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-1-p9.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-1-p10.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-1-p11.webp",
+                      "width": 1100,
+                      "height": 1555
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-1-thumb.webp"
+                },
+                {
+                  "id": "tu-bba-2nd-sem-model-question-2",
+                  "label": "TU BBA & BBM 2nd Sem Model Question Set 2",
+                  "year": 2023,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-2-p1.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-2-p2.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-2-p3.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-2-p4.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-2-p5.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-2-p6.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-2-p7.webp",
+                      "width": 1100,
+                      "height": 1555
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-2/model/model-question-collection/tu-bba-2nd-sem-model-question-2-thumb.webp"
+                }
+              ]
+            }
+          ]
+        },
+        "3": {
+          "past": [],
+          "model": [
+            {
+              "name": "Model Question Collection",
+              "slug": "model-question-collection",
+              "papers": [
+                {
+                  "id": "tu-model-question-3rd-sem-2023",
+                  "label": "TU Model Question 2023",
+                  "year": 2023,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p1.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p2.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p3.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p4.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p5.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p6.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p7.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p8.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p9.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p10.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p11.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p12.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p13.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p14.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p15.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p16.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p17.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p18.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p19.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p20.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-p21.webp",
+                      "width": 1100,
+                      "height": 1424
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-3/model/model-question-collection/tu-model-question-3rd-sem-2023-thumb.webp"
+                }
+              ]
+            }
+          ]
+        },
+        "4": {
+          "past": [],
+          "model": [
+            {
+              "name": "Model Question Collection",
+              "slug": "model-question-collection",
+              "papers": [
+                {
+                  "id": "tu-model-question-4th-sem-2024",
+                  "label": "TU Model Question 2024",
+                  "year": 2024,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p1.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p2.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p3.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p4.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p5.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p6.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p7.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p8.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p9.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p10.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p11.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p12.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p13.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p14.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p15.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-p16.webp",
+                      "width": 1100,
+                      "height": 1424
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-4/model/model-question-collection/tu-model-question-4th-sem-2024-thumb.webp"
+                }
+              ]
+            }
+          ]
+        },
+        "5": {
+          "past": [],
+          "model": [
+            {
+              "name": "Model Question Collection",
+              "slug": "model-question-collection",
+              "papers": [
+                {
+                  "id": "tu-model-question-5th-sem-2024",
+                  "label": "TU Model Question 2024",
+                  "year": 2024,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p1.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p2.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p3.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p4.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p5.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p6.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p7.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p8.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p9.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p10.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p11.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p12.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p13.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p14.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p15.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p16.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-p17.webp",
+                      "width": 1100,
+                      "height": 1424
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-5/model/model-question-collection/tu-model-question-5th-sem-2024-thumb.webp"
+                }
+              ]
+            }
+          ]
+        },
+        "6": {
+          "past": [
+            {
+              "name": "Entrepreneurship & Business Resource Mapping",
+              "slug": "entrepreneurship-business-resource-mapping",
+              "papers": [
+                {
+                  "id": "entrepreneurship-business-resource-mapping-2025-april",
+                  "label": "April 2025",
+                  "year": 2025,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-6/past/entrepreneurship-business-resource-mapping/entrepreneurship-business-resource-mapping-2025-april-p1.webp?v=2",
+                      "width": 644,
+                      "height": 878
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/past/entrepreneurship-business-resource-mapping/entrepreneurship-business-resource-mapping-2025-april-p2.webp?v=2",
+                      "width": 636,
+                      "height": 872
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/past/entrepreneurship-business-resource-mapping/entrepreneurship-business-resource-mapping-2025-april-p3.webp?v=2",
+                      "width": 610,
+                      "height": 793
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-6/past/entrepreneurship-business-resource-mapping/entrepreneurship-business-resource-mapping-2025-april-thumb.webp?v=2"
+                },
+                {
+                  "id": "entrepreneurship-business-resource-mapping-2025-december",
+                  "label": "December 2025",
+                  "year": 2025,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-6/past/entrepreneurship-business-resource-mapping/entrepreneurship-business-resource-mapping-2025-december-p1.webp?v=2",
+                      "width": 720,
+                      "height": 1100
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/past/entrepreneurship-business-resource-mapping/entrepreneurship-business-resource-mapping-2025-december-p2.webp?v=2",
+                      "width": 720,
+                      "height": 1045
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-6/past/entrepreneurship-business-resource-mapping/entrepreneurship-business-resource-mapping-2025-december-thumb.webp?v=2"
+                }
+              ]
+            },
+            {
+              "name": "E-Commerce",
+              "slug": "e-commerce",
+              "papers": [
+                {
+                  "id": "e-commerce-2025-april",
+                  "label": "April 2025",
+                  "year": 2025,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-6/past/e-commerce/e-commerce-2025-april-p1.webp?v=2",
+                      "width": 629,
+                      "height": 847
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/past/e-commerce/e-commerce-2025-april-p2.webp?v=2",
+                      "width": 624,
+                      "height": 820
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-6/past/e-commerce/e-commerce-2025-april-thumb.webp?v=2"
+                },
+                {
+                  "id": "e-commerce-2025-december",
+                  "label": "December 2025",
+                  "year": 2025,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-6/past/e-commerce/e-commerce-2025-december-p1.webp?v=2",
+                      "width": 720,
+                      "height": 1081
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/past/e-commerce/e-commerce-2025-december-p2.webp?v=2",
+                      "width": 720,
+                      "height": 1043
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-6/past/e-commerce/e-commerce-2025-december-thumb.webp?v=2"
+                }
+              ]
+            },
+            {
+              "name": "Business Research Methods",
+              "slug": "business-research-methods",
+              "papers": [
+                {
+                  "id": "business-research-methods-2025-april",
+                  "label": "April 2025",
+                  "year": 2025,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-6/past/business-research-methods/business-research-methods-2025-april-p1.webp?v=2",
+                      "width": 634,
+                      "height": 857
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/past/business-research-methods/business-research-methods-2025-april-p2.webp?v=2",
+                      "width": 662,
+                      "height": 855
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-6/past/business-research-methods/business-research-methods-2025-april-thumb.webp?v=2"
+                },
+                {
+                  "id": "business-research-methods-2025-december",
+                  "label": "December 2025",
+                  "year": 2025,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-6/past/business-research-methods/business-research-methods-2025-december-p1.webp?v=2",
+                      "width": 720,
+                      "height": 1090
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/past/business-research-methods/business-research-methods-2025-december-p2.webp?v=2",
+                      "width": 720,
+                      "height": 1075
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-6/past/business-research-methods/business-research-methods-2025-december-thumb.webp?v=2"
+                }
+              ]
+            },
+            {
+              "name": "Nepalese History and Politics",
+              "slug": "nepalese-history-and-politics",
+              "papers": [
+                {
+                  "id": "nepalese-history-and-politics-2025-april",
+                  "label": "April 2025",
+                  "year": 2025,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-6/past/nepalese-history-and-politics/nepalese-history-and-politics-2025-april-p1.webp?v=2",
+                      "width": 627,
+                      "height": 849
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/past/nepalese-history-and-politics/nepalese-history-and-politics-2025-april-p2.webp?v=2",
+                      "width": 630,
+                      "height": 840
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-6/past/nepalese-history-and-politics/nepalese-history-and-politics-2025-april-thumb.webp?v=2"
+                },
+                {
+                  "id": "nepalese-history-and-politics-2025-december",
+                  "label": "December 2025",
+                  "year": 2025,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-6/past/nepalese-history-and-politics/nepalese-history-and-politics-2025-december-p1.webp?v=2",
+                      "width": 720,
+                      "height": 1052
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/past/nepalese-history-and-politics/nepalese-history-and-politics-2025-december-p2.webp?v=2",
+                      "width": 720,
+                      "height": 1082
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-6/past/nepalese-history-and-politics/nepalese-history-and-politics-2025-december-thumb.webp?v=2"
+                }
+              ]
+            },
+            {
+              "name": "Financial Markets and Services",
+              "slug": "financial-markets-and-services",
+              "papers": [
+                {
+                  "id": "financial-markets-and-services-2025-april",
+                  "label": "April 2025",
+                  "year": 2025,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-6/past/financial-markets-and-services/financial-markets-and-services-2025-april-p1.webp?v=2",
+                      "width": 637,
+                      "height": 874
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/past/financial-markets-and-services/financial-markets-and-services-2025-april-p2.webp?v=2",
+                      "width": 586,
+                      "height": 848
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/past/financial-markets-and-services/financial-markets-and-services-2025-april-p3.webp?v=2",
+                      "width": 573,
+                      "height": 868
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/past/financial-markets-and-services/financial-markets-and-services-2025-april-p4.webp?v=2",
+                      "width": 594,
+                      "height": 726
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-6/past/financial-markets-and-services/financial-markets-and-services-2025-april-thumb.webp?v=2"
+                },
+                {
+                  "id": "financial-markets-and-services-2025-december",
+                  "label": "December 2025",
+                  "year": 2025,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-6/past/financial-markets-and-services/financial-markets-and-services-2025-december-p1.webp?v=2",
+                      "width": 720,
+                      "height": 1078
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/past/financial-markets-and-services/financial-markets-and-services-2025-december-p2.webp?v=2",
+                      "width": 720,
+                      "height": 1063
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/past/financial-markets-and-services/financial-markets-and-services-2025-december-p3.webp?v=2",
+                      "width": 720,
+                      "height": 1065
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/past/financial-markets-and-services/financial-markets-and-services-2025-december-p4.webp?v=2",
+                      "width": 720,
+                      "height": 1065
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-6/past/financial-markets-and-services/financial-markets-and-services-2025-december-thumb.webp?v=2"
+                }
+              ]
+            }
+          ],
+          "model": [
+            {
+              "name": "Model Question Collection",
+              "slug": "model-question-collection",
+              "papers": [
+                {
+                  "id": "tu-model-question-6th-sem-2025",
+                  "label": "TU Model Question 2025",
+                  "year": 2025,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-6/model/model-question-collection/tu-model-question-6th-sem-2025-p1.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/model/model-question-collection/tu-model-question-6th-sem-2025-p2.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/model/model-question-collection/tu-model-question-6th-sem-2025-p3.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/model/model-question-collection/tu-model-question-6th-sem-2025-p4.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/model/model-question-collection/tu-model-question-6th-sem-2025-p5.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/model/model-question-collection/tu-model-question-6th-sem-2025-p6.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/model/model-question-collection/tu-model-question-6th-sem-2025-p7.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/model/model-question-collection/tu-model-question-6th-sem-2025-p8.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-6/model/model-question-collection/tu-model-question-6th-sem-2025-p9.webp",
+                      "width": 1100,
+                      "height": 1424
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-6/model/model-question-collection/tu-model-question-6th-sem-2025-thumb.webp"
+                }
+              ]
+            }
+          ]
+        },
+        "7": {
+          "past": [],
+          "model": [
+            {
+              "name": "Model Question Collection",
+              "slug": "model-question-collection",
+              "papers": [
+                {
+                  "id": "tu-model-question-7th-sem-2025",
+                  "label": "TU Model Question 2025",
+                  "year": 2025,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p1.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p2.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p3.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p4.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p5.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p6.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p7.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p8.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p9.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p10.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p11.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p12.webp",
+                      "width": 840,
+                      "height": 1191
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p13.webp",
+                      "width": 840,
+                      "height": 1191
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p14.webp",
+                      "width": 840,
+                      "height": 1191
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p15.webp",
+                      "width": 840,
+                      "height": 1191
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p16.webp",
+                      "width": 840,
+                      "height": 1191
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p17.webp",
+                      "width": 840,
+                      "height": 1191
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p18.webp",
+                      "width": 840,
+                      "height": 1191
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p19.webp",
+                      "width": 840,
+                      "height": 1191
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p20.webp",
+                      "width": 840,
+                      "height": 1191
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p21.webp",
+                      "width": 840,
+                      "height": 1191
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p22.webp",
+                      "width": 840,
+                      "height": 1191
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p23.webp",
+                      "width": 840,
+                      "height": 1191
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p24.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p25.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p26.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p27.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p28.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p29.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p30.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p31.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p32.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p33.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p34.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p35.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p36.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p37.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p38.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p39.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p40.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p41.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p42.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p43.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p44.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-p45.webp",
+                      "width": 1100,
+                      "height": 1424
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-7/model/model-question-collection/tu-model-question-7th-sem-2025-thumb.webp"
+                }
+              ]
+            }
+          ]
+        },
+        "8": {
+          "past": [
+            {
+              "name": "Corporate Financing Decision",
+              "slug": "corporate-financing-decision",
+              "papers": [
+                {
+                  "id": "corporate-financing-decision-2026",
+                  "label": "April 2026",
+                  "year": 2026,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-8/past/corporate-financing-decision/corporate-financing-decision-2026-p1.webp",
+                      "width": 720,
+                      "height": 1019
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/past/corporate-financing-decision/corporate-financing-decision-2026-p2.webp",
+                      "width": 720,
+                      "height": 1019
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/past/corporate-financing-decision/corporate-financing-decision-2026-p3.webp",
+                      "width": 720,
+                      "height": 1019
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/past/corporate-financing-decision/corporate-financing-decision-2026-p4.webp",
+                      "width": 720,
+                      "height": 1019
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-8/past/corporate-financing-decision/corporate-financing-decision-2026-thumb.webp"
+                }
+              ]
+            },
+            {
+              "name": "Financial Derivatives",
+              "slug": "financial-derivatives",
+              "papers": [
+                {
+                  "id": "financial-derivatives-2026",
+                  "label": "April 2026",
+                  "year": 2026,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-8/past/financial-derivatives/financial-derivatives-2026-p1.webp",
+                      "width": 720,
+                      "height": 1019
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/past/financial-derivatives/financial-derivatives-2026-p2.webp",
+                      "width": 720,
+                      "height": 1019
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/past/financial-derivatives/financial-derivatives-2026-p3.webp",
+                      "width": 720,
+                      "height": 1019
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/past/financial-derivatives/financial-derivatives-2026-p4.webp",
+                      "width": 720,
+                      "height": 1019
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-8/past/financial-derivatives/financial-derivatives-2026-thumb.webp"
+                }
+              ]
+            },
+            {
+              "name": "Strategic Management",
+              "slug": "strategic-management",
+              "papers": [
+                {
+                  "id": "strategic-management-2026",
+                  "label": "April 2026",
+                  "year": 2026,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-8/past/strategic-management/strategic-management-2026-p1.webp",
+                      "width": 720,
+                      "height": 1019
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/past/strategic-management/strategic-management-2026-p2.webp",
+                      "width": 720,
+                      "height": 1019
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/past/strategic-management/strategic-management-2026-p3.webp",
+                      "width": 720,
+                      "height": 1019
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-8/past/strategic-management/strategic-management-2026-thumb.webp"
+                }
+              ]
+            }
+          ],
+          "model": [
+            {
+              "name": "Model Question Collection",
+              "slug": "model-question-collection",
+              "papers": [
+                {
+                  "id": "tu-model-question-8th-sem-2025",
+                  "label": "TU Model Question 2025",
+                  "year": 2025,
+                  "pages": [
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p1.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p2.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p3.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p4.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p5.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p6.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p7.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p8.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p9.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p10.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p11.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p12.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p13.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p14.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p15.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p16.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p17.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p18.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p19.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p20.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p21.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p22.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p23.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p24.webp",
+                      "width": 1100,
+                      "height": 1555
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p25.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p26.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p27.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p28.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p29.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p30.webp",
+                      "width": 1100,
+                      "height": 1424
+                    },
+                    {
+                      "src": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-p31.webp",
+                      "width": 1100,
+                      "height": 1424
+                    }
+                  ],
+                  "thumb": "/papers/tu/semester-8/model/model-question-collection/tu-model-question-8th-sem-2025-thumb.webp"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

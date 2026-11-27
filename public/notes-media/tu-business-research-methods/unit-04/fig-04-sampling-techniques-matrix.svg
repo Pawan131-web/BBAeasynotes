@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Taxonomy of Sampling Designs</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Probability (Random) vs. Non-Probability (Non-Random) Techniques</text>
+
+  <!-- Probability Sampling -->
+  <rect x="60" y="110" width="310" height="260" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="215" y="145" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#12264F" text-anchor="middle">Probability Sampling</text>
+  <text x="215" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Simple Random Sampling (SRS)</text>
+  <text x="215" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Systematic Sampling ($k = N/n$)</text>
+  <text x="215" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Stratified Random Sampling</text>
+  <text x="215" y="270" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Cluster &amp; Multi-Stage Sampling</text>
+  <text x="215" y="325" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Known Non-Zero Probability</text>
+
+  <!-- Non-Probability Sampling -->
+  <rect x="430" y="110" width="310" height="260" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="585" y="145" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#D9780A" text-anchor="middle">Non-Probability Sampling</text>
+  <text x="585" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Convenience Sampling</text>
+  <text x="585" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Judgmental (Purposive) Sampling</text>
+  <text x="585" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Quota Sampling</text>
+  <text x="585" y="270" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Snowball (Network) Sampling</text>
+  <text x="585" y="325" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Subjective Selection</text>
+</svg>

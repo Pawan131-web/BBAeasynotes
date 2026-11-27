@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">The Hungarian Method Algorithmic Flowchart</text>
+
+  <g transform="translate(100, 90)">
+    <!-- Step 1 -->
+    <rect x="0" y="0" width="600" height="50" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="300" y="30" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Step 1: Row Reduction (Subtract minimum element of each row from all elements in that row)</text>
+
+    <!-- Down Arrow -->
+    <line x1="300" y1="50" x2="300" y2="70" stroke="#12264F" stroke-width="2"/>
+
+    <!-- Step 2 -->
+    <rect x="0" y="70" width="600" height="50" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="300" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Step 2: Column Reduction (Subtract minimum element of each column from all elements in that column)</text>
+
+    <!-- Down Arrow -->
+    <line x1="300" y1="120" x2="300" y2="140" stroke="#12264F" stroke-width="2"/>
+
+    <!-- Step 3 -->
+    <rect x="0" y="140" width="600" height="50" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+    <text x="300" y="170" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Step 3: Test for Optimality (Draw minimum number of lines to cover all zeros: N)</text>
+
+    <!-- Down Arrow -->
+    <line x1="300" y1="190" x2="300" y2="210" stroke="#12264F" stroke-width="2"/>
+
+    <!-- Condition: If N == order of matrix n -->
+    <rect x="0" y="210" width="280" height="80" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="140" y="240" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">If N = n (Optimal)</text>
+    <text x="140" y="265" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">Make unique zero assignments</text>
+
+    <rect x="320" y="210" width="280" height="80" rx="8" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+    <text x="460" y="240" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#EF4444" text-anchor="middle">If N &lt; n (Not Optimal)</text>
+    <text x="460" y="265" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">Subtract min uncovered &amp; add to intersections</text>
+  </g>
+</svg>

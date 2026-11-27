@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Primary vs. Secondary Data Architecture</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Source Characteristics, Cost Dynamics, and Analytical Utility</text>
+
+  <!-- Primary Data -->
+  <rect x="70" y="110" width="300" height="260" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="220" y="150" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Primary Data Sources</text>
+  <text x="220" y="190" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Tailored to exact research problem</text>
+  <text x="220" y="220" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Surveys, structured interviews</text>
+  <text x="220" y="250" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Direct field observation</text>
+  <text x="220" y="280" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Higher time &amp; monetary cost</text>
+  <text x="220" y="330" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">High Currency &amp; Fit</text>
+
+  <!-- Secondary Data -->
+  <rect x="430" y="110" width="300" height="260" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="580" y="150" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#12264F" text-anchor="middle">Secondary Data Sources</text>
+  <text x="580" y="190" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Collected for another original goal</text>
+  <text x="580" y="220" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• NRB bulletins, CBS reports, NEPSE</text>
+  <text x="580" y="250" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Corporate annual balance sheets</text>
+  <text x="580" y="280" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Low cost, rapid acquisition</text>
+  <text x="580" y="330" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Baseline Context &amp; Benchmarks</text>
+</svg>

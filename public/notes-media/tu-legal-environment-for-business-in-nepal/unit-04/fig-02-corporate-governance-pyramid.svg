@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="36" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Corporate Governance Hierarchy in Nepal</text>
+  <text x="400" y="58" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Division of Control, Supervision, and Management under the Company Act 2063</text>
+
+  <!-- Shareholders (Top Supreme Authority) -->
+  <rect x="150" y="90" width="500" height="65" rx="8" fill="#12264F"/>
+  <text x="400" y="120" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Shareholders (General Meeting / AGM / EGM)</text>
+  <text x="400" y="142" font-family="sans-serif" font-size="12" fill="#E5E7EB" text-anchor="middle">Supreme Power • Elects Directors • Approves Accounts &amp; Dividends • Appoints Auditors</text>
+
+  <line x1="400" y1="155" x2="400" y2="185" stroke="#12264F" stroke-width="3"/>
+
+  <!-- Board of Directors -->
+  <rect x="180" y="185" width="440" height="65" rx="8" fill="#0E9F6E"/>
+  <text x="400" y="215" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Board of Directors (BOD)</text>
+  <text x="400" y="237" font-family="sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">Strategic Policy Formulation • Fiduciary Oversight • Formulates Corporate Direction</text>
+
+  <line x1="400" y1="250" x2="400" y2="280" stroke="#12264F" stroke-width="3"/>
+
+  <!-- Managing Director / CEO -->
+  <rect x="220" y="280" width="360" height="65" rx="8" fill="#D9780A"/>
+  <text x="400" y="310" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Managing Director / CEO &amp; Officers</text>
+  <text x="400" y="332" font-family="sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">Day-to-Day Executive Administration • Operations • Internal Financial Control</text>
+</svg>

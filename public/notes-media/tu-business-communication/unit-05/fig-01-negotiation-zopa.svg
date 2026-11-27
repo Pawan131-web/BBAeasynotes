@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <rect width="800" height="420" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="380" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Zone of Possible Agreement (ZOPA) &amp; BATNA Framework</text>
+  
+  <!-- Main Continuum Axis Line -->
+  <line x1="80" y1="210" x2="720" y2="210" stroke="#94A3B8" stroke-width="4"/>
+  <polygon points="720,205 730,210 720,215" fill="#94A3B8"/>
+  <polygon points="80,205 70,210 80,215" fill="#94A3B8"/>
+  <text x="735" y="215" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#64748B">Higher Price</text>
+  <text x="25" y="215" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#64748B">Lower Price</text>
+  
+  <!-- Seller Range Block (Top) -->
+  <rect x="220" y="90" width="460" height="40" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="450" y="115" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF">Seller's Acceptable Range (NPR 120k to 200k+)</text>
+  
+  <!-- Buyer Range Block (Bottom) -->
+  <rect x="120" y="290" width="400" height="40" rx="6" fill="#FEF3C7" stroke="#D9780A" stroke-width="1.5"/>
+  <text x="320" y="315" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#92400E">Buyer's Acceptable Range (NPR 80k to 150k)</text>
+  
+  <!-- Seller Reservation Point -->
+  <circle cx="220" cy="210" r="8" fill="#12264F"/>
+  <line x1="220" y1="130" x2="220" y2="210" stroke="#12264F" stroke-width="2" stroke-dasharray="4,3"/>
+  <rect x="135" y="145" width="170" height="48" rx="6" fill="#12264F"/>
+  <text x="220" y="165" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Seller Reservation ($R_s$)</text>
+  <text x="220" y="182" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#93C5FD">Min: NPR 120,000</text>
+  
+  <!-- Buyer Reservation Point -->
+  <circle cx="520" cy="210" r="8" fill="#D9780A"/>
+  <line x1="520" y1="210" x2="520" y2="290" stroke="#D9780A" stroke-width="2" stroke-dasharray="4,3"/>
+  <rect x="435" y="235" width="170" height="48" rx="6" fill="#D9780A"/>
+  <text x="520" y="255" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Buyer Reservation ($R_b$)</text>
+  <text x="520" y="272" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#FEF3C7">Max: NPR 150,000</text>
+  
+  <!-- The ZOPA Span Box -->
+  <rect x="220" y="195" width="300" height="30" rx="6" fill="#0E9F6E" fill-opacity="0.25" stroke="#0E9F6E" stroke-width="2.5"/>
+  <text x="370" y="215" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#065F46">ZOPA (Surplus = NPR 30,000)</text>
+  
+  <!-- Negotiated Agreement Point -->
+  <circle cx="400" cy="210" r="10" fill="#EF4444" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="400" y="200" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#B91C1C">Agreement Point</text>
+  <text x="400" y="226" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="bold" fill="#B91C1C">NPR 138,000</text>
+  
+  <!-- BATNA Labels -->
+  <rect x="50" y="355" width="320" height="30" rx="6" fill="#F1F5F9" stroke="#64748B" stroke-width="1"/>
+  <text x="210" y="375" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155"><tspan font-weight="bold">Buyer BATNA:</tspan> Lease alternate suburban depot</text>
+  
+  <rect x="430" y="355" width="320" height="30" rx="6" fill="#F1F5F9" stroke="#64748B" stroke-width="1"/>
+  <text x="590" y="375" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#334155"><tspan font-weight="bold">Seller BATNA:</tspan> Divide commercial space into kiosks</text>
+</svg>

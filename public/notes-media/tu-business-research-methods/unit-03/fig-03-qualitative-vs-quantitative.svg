@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Qualitative vs. Quantitative Research Paradigms</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Contrasting Epistemological Assumptions and Analytical Protocols</text>
+
+  <rect x="60" y="110" width="310" height="260" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="215" y="150" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#12264F" text-anchor="middle">Qualitative Paradigm</text>
+  <text x="215" y="190" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Exploratory, subjective meaning</text>
+  <text x="215" y="220" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Words, narratives, images</text>
+  <text x="215" y="250" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Purposive small sample size</text>
+  <text x="215" y="280" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Thematic &amp; content analysis</text>
+  <text x="215" y="330" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Depth &amp; Context Richness</text>
+
+  <rect x="430" y="110" width="310" height="260" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="585" y="150" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Quantitative Paradigm</text>
+  <text x="585" y="190" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Confirmatory, objective testing</text>
+  <text x="585" y="220" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Numerical metrics &amp; stats</text>
+  <text x="585" y="250" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Large probability samples</text>
+  <text x="585" y="280" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Regression, ANOVA, SEM</text>
+  <text x="585" y="330" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Generalizability &amp; Precision</text>
+</svg>

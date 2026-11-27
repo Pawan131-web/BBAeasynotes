@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">Primary vs. Secondary Social Groups</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Charles Horton Cooley's Classification in Corporate Workplaces</text>
+  
+  <g transform="translate(60, 120)">
+    <rect x="0" y="0" width="310" height="240" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect x="0" y="0" width="310" height="40" rx="8" fill="#0E9F6E"/>
+    <text x="155" y="26" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Primary Groups (Cooley)</text>
+    <text x="20" y="75" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Small, intimate, face-to-face</text>
+    <text x="20" y="105" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Emotional, multi-faceted bonds</text>
+    <text x="20" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Long-term, enduring loyalty</text>
+    <text x="20" y="165" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• End in themselves (expressive)</text>
+    <text x="20" y="205" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#0E9F6E">Workplace Example: Close office cliques</text>
+  </g>
+  <g transform="translate(430, 120)">
+    <rect x="0" y="0" width="310" height="240" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect x="0" y="0" width="310" height="40" rx="8" fill="#12264F"/>
+    <text x="155" y="26" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Secondary Groups</text>
+    <text x="20" y="75" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Large, impersonal, formal</text>
+    <text x="20" y="105" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Task-oriented, contractual ties</text>
+    <text x="20" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Transitory, membership based on role</text>
+    <text x="20" y="165" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Means to an end (instrumental)</text>
+    <text x="20" y="205" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#12264F">Workplace Example: Corporate divisions</text>
+  </g>
+  <rect x="230" y="390" width="340" height="45" rx="6" fill="#D9780A"/>
+  <text x="400" y="418" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Integration: Informal Groups Power Formal Organizations</text>
+
+</svg>

@@ -211,7 +211,7 @@ export default function RealTimeCosmicClock() {
           </p>
 
           <p className="text-xs sm:text-sm text-slate-300/80 italic font-light pt-1">
-            &ldquo;Great things take a little time to craft. Every note verified, every result connected.&rdquo;
+            &ldquo;Great things take a little time to craft. Notes are reviewed before they are published.&rdquo;
           </p>
 
           {/* Social Icons Row (Exact Match to Reference Image Row) */}

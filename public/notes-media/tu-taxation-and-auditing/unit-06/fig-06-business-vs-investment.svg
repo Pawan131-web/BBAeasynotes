@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">Distinguishing Business Income from Investment Income</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Active Commercial Venture vs Passive Asset Ownership</text>
+  
+  <g transform="translate(60, 120)">
+    <rect x="0" y="0" width="310" height="230" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect x="0" y="0" width="310" height="40" rx="8" fill="#12264F"/>
+    <text x="155" y="26" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Business Income (Sec. 7)</text>
+    <text x="20" y="75" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Continuous, organized activity</text>
+    <text x="20" y="105" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Active commercial risk &amp; management</text>
+    <text x="20" y="135" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• COGS, overheads, full depreciation</text>
+    <text x="20" y="165" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Loss offset against any business</text>
+    <text x="20" y="195" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#12264F">Standard rate: 25% (corporate)</text>
+  </g>
+  <g transform="translate(430, 120)">
+    <rect x="0" y="0" width="310" height="230" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect x="0" y="0" width="310" height="40" rx="8" fill="#0E9F6E"/>
+    <text x="155" y="26" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Investment Income (Sec. 9)</text>
+    <text x="20" y="75" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Passive asset holding</text>
+    <text x="20" y="105" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Returns derived from capital itself</text>
+    <text x="20" y="135" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Direct expenses only (interest on loan)</text>
+    <text x="20" y="165" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Loss cannot offset business profit</text>
+    <text x="20" y="195" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#0E9F6E">Taxed at individual slabs or flat rates</text>
+  </g>
+  <rect x="180" y="390" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="415" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Statutory Criteria Separating Active Commerce from Passive Capital</text>
+
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">Consumer Marketing Channel Levels (Direct to Indirect)</text>
+  
+  <rect x="50" y="70" width="700" height="45" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="1.5"/>
+  <text x="70" y="98" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">Channel Level 0 (Direct):</text>
+  <text x="280" y="98" fill="#12264F" font-size="13" font-family="sans-serif">Manufacturer</text>
+  <text x="450" y="98" fill="#0E9F6E" font-size="16" font-weight="bold" font-family="sans-serif">→</text>
+  <text x="580" y="98" fill="#0E9F6E" font-size="13" font-weight="bold" font-family="sans-serif">Consumer</text>
+
+  <rect x="50" y="130" width="700" height="45" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="1.5"/>
+  <text x="70" y="158" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">Channel Level 1 (1-Tier):</text>
+  <text x="240" y="158" fill="#12264F" font-size="13" font-family="sans-serif">Manufacturer</text>
+  <text x="360" y="158" fill="#12264F" font-size="16" font-weight="bold" font-family="sans-serif">→</text>
+  <text x="440" y="158" fill="#12264F" font-size="13" font-family="sans-serif">Retailer</text>
+  <text x="540" y="158" fill="#0E9F6E" font-size="16" font-weight="bold" font-family="sans-serif">→</text>
+  <text x="620" y="158" fill="#0E9F6E" font-size="13" font-weight="bold" font-family="sans-serif">Consumer</text>
+
+  <rect x="50" y="190" width="700" height="45" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="1.5"/>
+  <text x="70" y="218" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">Channel Level 2 (2-Tier):</text>
+  <text x="210" y="218" fill="#12264F" font-size="12" font-family="sans-serif">Manufacturer</text>
+  <text x="310" y="218" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">→</text>
+  <text x="370" y="218" fill="#12264F" font-size="12" font-family="sans-serif">Wholesaler</text>
+  <text x="460" y="218" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">→</text>
+  <text x="520" y="218" fill="#12264F" font-size="12" font-family="sans-serif">Retailer</text>
+  <text x="600" y="218" fill="#0E9F6E" font-size="14" font-weight="bold" font-family="sans-serif">→</text>
+  <text x="660" y="218" fill="#0E9F6E" font-size="12" font-weight="bold" font-family="sans-serif">Consumer</text>
+
+  <rect x="50" y="250" width="700" height="45" rx="6" fill="#F4F8FA" stroke="#12264F" stroke-width="1.5"/>
+  <text x="70" y="278" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">Channel Level 3 (3-Tier):</text>
+  <text x="200" y="278" fill="#12264F" font-size="11" font-family="sans-serif">Manufacturer</text>
+  <text x="280" y="278" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">→</text>
+  <text x="330" y="278" fill="#12264F" font-size="11" font-family="sans-serif">Distributor</text>
+  <text x="400" y="278" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">→</text>
+  <text x="460" y="278" fill="#12264F" font-size="11" font-family="sans-serif">Wholesaler</text>
+  <text x="530" y="278" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">→</text>
+  <text x="580" y="278" fill="#12264F" font-size="11" font-family="sans-serif">Retailer</text>
+  <text x="640" y="278" fill="#0E9F6E" font-size="14" font-weight="bold" font-family="sans-serif">→</text>
+  <text x="690" y="278" fill="#0E9F6E" font-size="11" font-weight="bold" font-family="sans-serif">Consumer</text>
+
+  <text x="400" y="335" text-anchor="middle" fill="#0E9F6E" font-size="14" font-weight="bold" font-family="sans-serif">Longer channels increase market coverage but reduce manufacturer control</text>
+</svg>

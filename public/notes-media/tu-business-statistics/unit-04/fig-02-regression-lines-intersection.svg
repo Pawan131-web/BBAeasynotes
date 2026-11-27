@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#ffffff"/>
+  <text x="400" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Intersection and Angular Relationship of the Two Regression Lines</text>
+  <text x="400" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">Lines intersect uniquely at (X̄, Ȳ); angle θ narrows as correlation |r| approaches 1.0</text>
+
+  <!-- Axes -->
+  <line x1="120" y1="400" x2="700" y2="400" stroke="#1E293B" stroke-width="2"/>
+  <line x1="120" y1="400" x2="120" y2="80" stroke="#1E293B" stroke-width="2"/>
+  <text x="710" y="405" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">X</text>
+  <text x="110" y="75" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">Y</text>
+
+  <!-- Mean Point: X_bar = 400, Y_bar = 240 -->
+  <line x1="120" y1="240" x2="400" y2="240" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <line x1="400" y1="400" x2="400" y2="240" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <text x="110" y="244" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#64748B">Ȳ</text>
+  <text x="400" y="420" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#64748B">X̄</text>
+
+  <!-- Regression Line of Y on X (slope b_yx = 0.6) -->
+  <!-- Passes through (400, 240); y - 240 = -0.6 (x - 400) in SVG coords -->
+  <line x1="160" y1="384" x2="640" y2="96" stroke="#1D4ED8" stroke-width="3"/>
+  <text x="650" y="92" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">Line of Y on X: (Y - Ȳ) = b_yx(X - X̄)</text>
+
+  <!-- Regression Line of X on Y (slope 1/b_xy; steep slope in Y: x - 400 = -1.2 (y - 240)) -->
+  <line x1="220" y1="390" x2="580" y2="90" stroke="#D9780A" stroke-width="3"/>
+  <text x="590" y="85" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#D9780A">Line of X on Y: (X - X̄) = b_xy(Y - Ȳ)</text>
+
+  <!-- Intersection Center Dot -->
+  <circle cx="400" cy="240" r="7" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="400" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#DC2626">Intersection (X̄, Ȳ)</text>
+
+  <!-- Acute Angle Theta marker -->
+  <path d="M 430 222 A 35 35 0 0 0 422 205" fill="none" stroke="#0E9F6E" stroke-width="2.5"/>
+  <text x="445" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">θ</text>
+
+  <!-- Summary Box -->
+  <rect x="140" y="100" width="220" height="90" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="150" y="122" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#1E293B">Properties of the Two Lines:</text>
+  <text x="150" y="140" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">• Intersect at means (X̄, Ȳ)</text>
+  <text x="150" y="156" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">• If r = ±1: Lines coincide (θ = 0°)</text>
+  <text x="150" y="172" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">• If r = 0: Lines perpendicular (θ = 90°)</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">Tax Accounting: Cash vs Accrual Basis</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Section 22 and 24 Statutory Accounting Mandates</text>
+  
+  <g transform="translate(60, 120)">
+    <rect x="0" y="0" width="310" height="230" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect x="0" y="0" width="310" height="40" rx="8" fill="#0E9F6E"/>
+    <text x="155" y="26" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Cash Basis (Sec. 23)</text>
+    <text x="20" y="75" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Recognized only when cash received</text>
+    <text x="20" y="110" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Expenses deducted when actually paid</text>
+    <text x="20" y="145" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Permitted for natural individuals</text>
+    <text x="20" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Employment income accounting</text>
+  </g>
+  <g transform="translate(430, 120)">
+    <rect x="0" y="0" width="310" height="230" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect x="0" y="0" width="310" height="40" rx="8" fill="#12264F"/>
+    <text x="155" y="26" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Accrual Basis (Sec. 24)</text>
+    <text x="20" y="75" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Recognized when right to receive arises</text>
+    <text x="20" y="110" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Deducted when legal liability incurred</text>
+    <text x="20" y="145" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Mandatory for corporate entities</text>
+    <text x="20" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Business &amp; investment income</text>
+  </g>
+  <rect x="180" y="390" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="415" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Statutory Accounting Basis Dictating Income Recognition</text>
+
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">Core Financial Ratio Categories</text>
+  
+  <rect x="50" y="80" width="160" height="210" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="130" y="115" text-anchor="middle" fill="#12264F" font-size="16" font-weight="bold" font-family="sans-serif">Liquidity</text>
+  <text x="130" y="150" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Current Ratio</text>
+  <text x="130" y="180" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Quick Ratio</text>
+  <text x="130" y="210" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Cash Ratio</text>
+  <text x="130" y="260" text-anchor="middle" fill="#0E9F6E" font-size="12" font-weight="bold" font-family="sans-serif">Short-term Solvency</text>
+
+  <rect x="230" y="80" width="160" height="210" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="310" y="115" text-anchor="middle" fill="#12264F" font-size="16" font-weight="bold" font-family="sans-serif">Leverage</text>
+  <text x="310" y="150" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Debt-to-Equity</text>
+  <text x="310" y="180" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Debt Ratio</text>
+  <text x="310" y="210" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Interest Coverage</text>
+  <text x="310" y="260" text-anchor="middle" fill="#0E9F6E" font-size="12" font-weight="bold" font-family="sans-serif">Long-term Solvency</text>
+
+  <rect x="410" y="80" width="160" height="210" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="490" y="115" text-anchor="middle" fill="#12264F" font-size="16" font-weight="bold" font-family="sans-serif">Activity</text>
+  <text x="490" y="150" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Inventory Turn</text>
+  <text x="490" y="180" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• DSO (Days Sales)</text>
+  <text x="490" y="210" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Fixed Asset Turn</text>
+  <text x="490" y="260" text-anchor="middle" fill="#0E9F6E" font-size="12" font-weight="bold" font-family="sans-serif">Asset Efficiency</text>
+
+  <rect x="590" y="80" width="160" height="210" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="670" y="115" text-anchor="middle" fill="#12264F" font-size="16" font-weight="bold" font-family="sans-serif">Profitability</text>
+  <text x="670" y="150" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Gross Margin</text>
+  <text x="670" y="180" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Net Margin</text>
+  <text x="670" y="210" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• ROA &amp; ROE</text>
+  <text x="670" y="260" text-anchor="middle" fill="#0E9F6E" font-size="12" font-weight="bold" font-family="sans-serif">Operating Return</text>
+</svg>

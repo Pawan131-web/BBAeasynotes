@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">Role-Based Access Control in HR Database Systems</text>
+  
+  <rect x="50" y="80" width="210" height="220" rx="8" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="155" y="115" text-anchor="middle" fill="#0E9F6E" font-size="16" font-weight="bold" font-family="sans-serif">Employee Portal (ESS)</text>
+  <text x="155" y="150" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• View personal payslips</text>
+  <text x="155" y="175" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Apply for leave &amp; travel</text>
+  <text x="155" y="200" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Update emergency contact</text>
+  <text x="155" y="225" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• View personal appraisal</text>
+  <text x="155" y="270" text-anchor="middle" fill="#0E9F6E" font-size="12" font-weight="bold" font-family="sans-serif">Restricted: Self-Data Only</text>
+
+  <rect x="295" y="80" width="210" height="220" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="115" text-anchor="middle" fill="#12264F" font-size="16" font-weight="bold" font-family="sans-serif">Manager Portal (MSS)</text>
+  <text x="400" y="150" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Approve subordinate leave</text>
+  <text x="400" y="175" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• View team attendance</text>
+  <text x="400" y="200" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Input performance ratings</text>
+  <text x="400" y="225" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Track project time logs</text>
+  <text x="400" y="270" text-anchor="middle" fill="#12264F" font-size="12" font-weight="bold" font-family="sans-serif">Scoped: Direct Reports</text>
+
+  <rect x="540" y="80" width="210" height="220" rx="8" fill="#F4F8FA" stroke="#D9780A" stroke-width="2"/>
+  <text x="645" y="115" text-anchor="middle" fill="#D9780A" font-size="16" font-weight="bold" font-family="sans-serif">HR Administrator</text>
+  <text x="645" y="150" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Enterprise salary master</text>
+  <text x="645" y="175" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Full talent database</text>
+  <text x="645" y="200" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• System audit logs</text>
+  <text x="645" y="225" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Statutory tax reports</text>
+  <text x="645" y="270" text-anchor="middle" fill="#D9780A" font-size="12" font-weight="bold" font-family="sans-serif">Full System Access</text>
+</svg>

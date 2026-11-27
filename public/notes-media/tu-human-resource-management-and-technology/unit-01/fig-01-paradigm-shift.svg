@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">Paradigm Shift: Personnel Management vs Modern HRM</text>
+  
+  <rect x="60" y="75" width="310" height="230" rx="8" fill="#F4F8FA" stroke="#555555" stroke-width="2"/>
+  <text x="215" y="110" text-anchor="middle" fill="#555555" font-size="16" font-weight="bold" font-family="sans-serif">Traditional Personnel Management</text>
+  <text x="215" y="145" text-anchor="middle" fill="#12264F" font-size="14" font-family="sans-serif">• Routine, clerical &amp; administrative focus</text>
+  <text x="215" y="175" text-anchor="middle" fill="#12264F" font-size="14" font-family="sans-serif">• Employees viewed as cost burden</text>
+  <text x="215" y="205" text-anchor="middle" fill="#12264F" font-size="14" font-family="sans-serif">• Reactive response to labor disputes</text>
+  <text x="215" y="235" text-anchor="middle" fill="#12264F" font-size="14" font-family="sans-serif">• Separate, isolated department</text>
+  <text x="215" y="275" text-anchor="middle" fill="#D9780A" font-size="13" font-weight="bold" font-family="sans-serif">Operational &amp; Rule-Bound</text>
+
+  <rect x="430" y="75" width="310" height="230" rx="8" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="585" y="110" text-anchor="middle" fill="#0E9F6E" font-size="16" font-weight="bold" font-family="sans-serif">Modern Strategic HRM</text>
+  <text x="585" y="145" text-anchor="middle" fill="#12264F" font-size="14" font-family="sans-serif">• Strategic, visionary &amp; proactive</text>
+  <text x="585" y="175" text-anchor="middle" fill="#12264F" font-size="14" font-family="sans-serif">• Employees viewed as capital assets</text>
+  <text x="585" y="205" text-anchor="middle" fill="#12264F" font-size="14" font-family="sans-serif">• Integrated with corporate strategy</text>
+  <text x="585" y="235" text-anchor="middle" fill="#12264F" font-size="14" font-family="sans-serif">• Digitalized via HRIS &amp; e-HR</text>
+  <text x="585" y="275" text-anchor="middle" fill="#0E9F6E" font-size="13" font-weight="bold" font-family="sans-serif">Value-Adding Business Partner</text>
+</svg>

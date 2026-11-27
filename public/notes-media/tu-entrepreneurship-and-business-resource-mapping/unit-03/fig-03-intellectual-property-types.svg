@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#12264F" text-anchor="middle">Intellectual Property Protection for Entrepreneurs</text>
+  
+  <rect x="60" y="90" width="310" height="150" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="215" y="120" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0E9F6E" text-anchor="middle">Patents (Inventions)</text>
+  <text x="215" y="145" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Exclusive monopoly for novel inventions</text>
+  <text x="215" y="168" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Must involve inventive step &amp; industrial use</text>
+  <text x="215" y="191" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Duration: 7 years, renewable up to 21 years</text>
+  <text x="215" y="214" font-family="system-ui, sans-serif" font-size="12" fill="#03543F" text-anchor="middle">Registered at Dept. of Industry (DOI)</text>
+  
+  <rect x="430" y="90" width="310" height="150" rx="8" fill="#FEF08A" stroke="#D9780A" stroke-width="2"/>
+  <text x="585" y="120" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#D9780A" text-anchor="middle">Trademarks (Brand Identity)</text>
+  <text x="585" y="145" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Distinctive signs, logos, words, symbols</text>
+  <text x="585" y="168" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Distinguishes goods from competitors</text>
+  <text x="585" y="191" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Renewable indefinitely every 7 years</text>
+  <text x="585" y="214" font-family="system-ui, sans-serif" font-size="12" fill="#78350F" text-anchor="middle">Shields goodwill &amp; consumer recognition</text>
+  
+  <rect x="60" y="270" width="310" height="150" rx="8" fill="#E1EFFE" stroke="#12264F" stroke-width="2"/>
+  <text x="215" y="300" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#12264F" text-anchor="middle">Copyrights (Original Expression)</text>
+  <text x="215" y="325" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Literary, artistic, musical, software code</text>
+  <text x="215" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Automatic protection upon creation</text>
+  <text x="215" y="371" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Life of author + 50 years after death</text>
+  <text x="215" y="394" font-family="system-ui, sans-serif" font-size="12" fill="#1E429F" text-anchor="middle">Governed by Copyright Act 2059</text>
+  
+  <rect x="430" y="270" width="310" height="150" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+  <text x="585" y="300" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#64748B" text-anchor="middle">Industrial Design &amp; Trade Secrets</text>
+  <text x="585" y="325" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Ornamental or aesthetic shape/pattern</text>
+  <text x="585" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Trade Secrets: Confidential recipes &amp; code</text>
+  <text x="585" y="371" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Protected by non-disclosure agreements (NDAs)</text>
+  <text x="585" y="394" font-family="system-ui, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Vital for competitive moat</text>
+  
+  <text x="400" y="450" font-family="system-ui, sans-serif" font-size="13" fill="#6B7280" text-anchor="middle">Patent, Design and Trade Mark Act 2022 &amp; Copyright Act 2059 frameworks in Nepal</text>
+</svg>

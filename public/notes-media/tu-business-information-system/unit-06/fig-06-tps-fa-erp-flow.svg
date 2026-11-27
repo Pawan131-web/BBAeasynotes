@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Data Flow from Operational TPS to ERP System</text>
+
+  <!-- Left: Business Transactions -->
+  <g transform="translate(60, 100)">
+    <rect x="0" y="0" width="150" height="50" rx="6" fill="#F8FAFC" stroke="#64748B"/>
+    <text x="75" y="30" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Customer Cash Order</text>
+
+    <rect x="0" y="65" width="150" height="50" rx="6" fill="#F8FAFC" stroke="#64748B"/>
+    <text x="75" y="95" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Vendor Invoice</text>
+
+    <rect x="0" y="130" width="150" height="50" rx="6" fill="#F8FAFC" stroke="#64748B"/>
+    <text x="75" y="160" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Employee Timesheet</text>
+
+    <rect x="0" y="195" width="150" height="50" rx="6" fill="#F8FAFC" stroke="#64748B"/>
+    <text x="75" y="225" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Inventory Scan</text>
+  </g>
+
+  <!-- Arrow -->
+  <line x1="225" y1="220" x2="275" y2="220" stroke="#12264F" stroke-width="3"/>
+
+  <!-- Center: Transaction Processing System (TPS) -->
+  <rect x="285" y="110" width="180" height="220" rx="10" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="375" y="145" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Transaction</text>
+  <text x="375" y="170" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Processing (TPS)</text>
+  <text x="375" y="210" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">• Batch Processing</text>
+  <text x="375" y="240" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">• Online OLTP</text>
+  <text x="375" y="270" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">• ACID Guarantees</text>
+  <text x="375" y="300" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">• Error Rollback</text>
+
+  <!-- Arrow -->
+  <line x1="475" y1="220" x2="525" y2="220" stroke="#12264F" stroke-width="3"/>
+
+  <!-- Right: ERP &amp; Functional Area Systems -->
+  <rect x="535" y="110" width="200" height="220" rx="10" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="635" y="145" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Integrated ERP</text>
+  <text x="635" y="170" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Central Database</text>
+  <text x="635" y="210" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">• Real-Time Ledgers</text>
+  <text x="635" y="240" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">• Automated Inventory</text>
+  <text x="635" y="270" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">• Payroll Calculation</text>
+  <text x="635" y="300" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">• Executive Dashboards</text>
+
+  <text x="400" y="390" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Eliminates Information Silos across Accounting, HR, Operations, and Sales</text>
+</svg>

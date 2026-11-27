@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-export default function AboutUsSection() {
+export default function AboutUsSection({ content }) {
   // 8 Curated Mosaic Cards reflecting the Creator's Journey, Coding, Design & Vision
   const mosaicImages = [
     {
@@ -59,14 +59,14 @@ export default function AboutUsSection() {
       id: "creator-8",
       src: "/images/creator/creator-vision.jpg",
       alt: "Digital tablet roadmap for education in Nepal",
-      caption: "Empowering 150+ BBA Colleges",
+      caption: "Built for BBA Students Across Nepal",
       span: "w-[340px] sm:w-[410px] lg:w-[460px] xl:w-[490px] h-[220px] sm:h-[260px] lg:h-[290px] xl:h-[310px]",
     },
   ];
 
   // Core Numbers
   const stats = [
-    { number: "150+", label: "Colleges Reached Across Nepal" },
+    { number: "8", label: "Semesters Organized Clearly" },
     { number: "100%", label: "Free & Open Access for Students" },
     { number: "1", label: "Solo Developer & Creator Vision" },
     { number: "0", label: "Distracting Popups or Paid Paywalls" },
@@ -272,14 +272,14 @@ export default function AboutUsSection() {
               <strong>BBA Easy Notes</strong> was born from a simple yet urgent conviction: that access to world-class,
               comprehensive management education in Nepal should never be gatekept by expensive coaching centers or lost in
               faded photocopy stacks. As a student navigating the demanding Bachelor of Business Administration curriculum,
-              I observed firsthand the struggle my peers faced—inconsistent syllabi, unverified notes filled with typos,
+              I observed firsthand the struggle my peers faced—inconsistent syllabi, messy notes filled with typos,
               and outdated exam solutions scattered across unorganized Facebook groups and dusty campus corners.
             </p>
 
             <p>
               As a solo builder, student, and software craftsman, I set out to engineer a lasting solution. Combining a deep
               passion for modern web architecture with rigorous academic curation, I spent hundreds of late nights mapping
-              every semester, verifying core textbook concepts, and writing full-stack code to build this platform from the ground up.
+              every semester, reviewing core textbook concepts, and writing full-stack code to build this platform from the ground up.
               Every line of code and every study resource here was created with one single objective: to give every Nepali student—whether
               studying in the heart of Kathmandu, Pokhara, Biratnagar, or Chitwan—the exact clarity, confidence, and tools required to excel.
             </p>
@@ -318,7 +318,7 @@ export default function AboutUsSection() {
             Crafted with intention. <span className="font-semibold text-amber-300">Line by line.</span>
           </h3>
           <p className="text-xs sm:text-sm text-slate-300 mt-2 font-normal">
-            Every note verified, every semester mapped, every line drawn with purpose.
+            Notes are reviewed before they are published.
           </p>
         </div>
 
@@ -396,7 +396,7 @@ export default function AboutUsSection() {
 
           {/* 4 Editorial Serif Numbers */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 sm:gap-12 lg:gap-16">
-            {stats.map((stat, idx) => (
+            {(Array.isArray(content?.stats) && content.stats.length > 0 ? content.stats : stats).map((stat, idx) => (
               <div key={idx} className="flex flex-col items-center">
                 <span className="text-4xl sm:text-5xl lg:text-6xl font-serif text-slate-900 tracking-tight font-normal">
                   {stat.number}
@@ -422,7 +422,7 @@ export default function AboutUsSection() {
           </h3>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 sm:gap-10 lg:gap-8 items-start">
-            {philosophies.map((val, idx) => (
+            {(Array.isArray(content?.philosophies) && content.philosophies.length > 0 ? content.philosophies : philosophies).map((val, idx) => (
               <div key={idx} className="flex flex-col items-center sm:items-start text-center sm:text-left group">
                 
                 {/* Minimalist Artwork Graphic */}
@@ -491,7 +491,7 @@ export default function AboutUsSection() {
 
           {/* Clean Editorial Policy Grid (No tacky multicolor boxes, pure elegant typography) */}
           <div className="space-y-12 sm:space-y-16">
-            {policies.map((policy) => (
+            {(Array.isArray(content?.policies) && content.policies.length > 0 ? content.policies : policies).map((policy) => (
               <div
                 key={policy.number}
                 className="pt-8 border-t border-slate-200/80 grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-start"
@@ -536,7 +536,7 @@ export default function AboutUsSection() {
               Last Updated: 2026. Governed by the laws of Nepal and international digital property treaties.
             </p>
             <div className="flex items-center gap-4 text-slate-700 font-medium">
-              <span>Contact: admin@bbaeasynotes.com</span>
+              <span>Contact: bbaeasynotess@gmail.com</span>
               <span>•</span>
               <Link href="/notes" className="text-blue-600 hover:underline">
                 Explore Notes
@@ -562,7 +562,7 @@ export default function AboutUsSection() {
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <a
-              href="mailto:admin@bbaeasynotes.com"
+              href="mailto:bbaeasynotess@gmail.com"
               className="px-6 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-medium text-sm transition shadow-xs"
             >
               Email Creator Directly

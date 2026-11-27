@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#FFFFFF"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F">Linear Market Model: Demand and Supply Intersections</text>
+  <line x1="100" y1="400" x2="720" y2="400" stroke="#12264F" stroke-width="3"/>
+  <polygon points="728,400 716,394 716,406" fill="#12264F"/>
+  <text x="670" y="430" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F">Quantity (Q)</text>
+  <line x1="100" y1="400" x2="100" y2="70" stroke="#12264F" stroke-width="3"/>
+  <polygon points="100,62 94,74 106,74" fill="#12264F"/>
+  <text x="40" y="90" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F">Price (P)</text>
+  <line x1="100" y1="100" x2="680" y2="390" stroke="#12264F" stroke-width="3.5"/>
+  <text x="610" y="365" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F">P = a - bQ (Demand)</text>
+  <line x1="100" y1="360" x2="680" y2="120" stroke="#0E9F6E" stroke-width="3.5"/>
+  <text x="610" y="145" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E">P = c + dQ (Supply)</text>
+  <circle cx="390" cy="245" r="7" fill="#D9780A"/>
+  <text x="405" y="240" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F">Equilibrium (P*, Q*)</text>
+  <line x1="100" y1="245" x2="390" y2="245" stroke="#12264F" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="65" y="250" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F">P*</text>
+  <line x1="390" y1="245" x2="390" y2="400" stroke="#12264F" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="385" y="425" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F">Q*</text>
+  <text x="400" y="465" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#12264F">Figure 1.1: Linear functional equations determining unique market equilibrium coordinates</text>
+</svg>

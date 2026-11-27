@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#ffffff"/>
+  <text x="400" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">The Normal Distribution and Empirical 68-95-99.7 Rule</text>
+  <text x="400" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">Symmetrical bell curve parameterized by Mean (μ) and Standard Deviation (σ)</text>
+
+  <!-- Horizontal Axis -->
+  <line x1="80" y1="360" x2="720" y2="360" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Bell Curve Shaded Bands -->
+  <!-- 3-sigma band: 130 to 670 -->
+  <path d="M 130 360 Q 220 355 270 310 Q 340 230 400 100 Q 460 230 530 310 Q 580 355 670 360 Z" fill="#EFF6FF"/>
+  <!-- 2-sigma band: 220 to 580 -->
+  <path d="M 220 360 Q 260 330 310 270 Q 360 180 400 100 Q 440 180 490 270 Q 540 330 580 360 Z" fill="#DBEAFE"/>
+  <!-- 1-sigma band: 310 to 490 -->
+  <path d="M 310 360 Q 355 240 400 100 Q 445 240 490 360 Z" fill="#93C5FD"/>
+
+  <!-- Bell Curve Outline -->
+  <path d="M 100 360 Q 220 358 270 310 Q 340 230 400 100 Q 460 230 530 310 Q 580 358 700 360" fill="none" stroke="#1D4ED8" stroke-width="3"/>
+
+  <!-- Center Line (Mean μ) -->
+  <line x1="400" y1="100" x2="400" y2="360" stroke="#12264F" stroke-width="2.5"/>
+  <circle cx="400" cy="100" r="4" fill="#12264F"/>
+
+  <!-- Standard Deviation Markers &amp; Ticks -->
+  <!-- μ - 3σ: x = 130 -->
+  <line x1="130" y1="360" x2="130" y2="370" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="130" y="388" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#475569">μ - 3σ</text>
+  <text x="130" y="404" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#64748B">Z = -3</text>
+
+  <!-- μ - 2σ: x = 220 -->
+  <line x1="220" y1="360" x2="220" y2="370" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="220" y="388" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#475569">μ - 2σ</text>
+  <text x="220" y="404" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#64748B">Z = -2</text>
+
+  <!-- μ - 1σ: x = 310 -->
+  <line x1="310" y1="360" x2="310" y2="370" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="310" y="388" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#475569">μ - 1σ</text>
+  <text x="310" y="404" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#64748B">Z = -1</text>
+
+  <!-- μ: x = 400 -->
+  <line x1="400" y1="360" x2="400" y2="370" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="400" y="388" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">μ (Mean)</text>
+  <text x="400" y="404" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#12264F">Z = 0</text>
+
+  <!-- μ + 1σ: x = 490 -->
+  <line x1="490" y1="360" x2="490" y2="370" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="490" y="388" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#475569">μ + 1σ</text>
+  <text x="490" y="404" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#64748B">Z = +1</text>
+
+  <!-- μ + 2σ: x = 580 -->
+  <line x1="580" y1="360" x2="580" y2="370" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="580" y="388" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#475569">μ + 2σ</text>
+  <text x="580" y="404" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#64748B">Z = +2</text>
+
+  <!-- μ + 3σ: x = 670 -->
+  <line x1="670" y1="360" x2="670" y2="370" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="670" y="388" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#475569">μ + 3σ</text>
+  <text x="670" y="404" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#64748B">Z = +3</text>
+
+  <!-- Percentage Annotation Brackets -->
+  <!-- 68.26% -->
+  <line x1="310" y1="180" x2="490" y2="180" stroke="#065F46" stroke-width="2"/>
+  <circle cx="310" cy="180" r="3" fill="#065F46"/>
+  <circle cx="490" cy="180" r="3" fill="#065F46"/>
+  <rect x="355" y="168" width="90" height="24" rx="4" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="400" y="184" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#065F46">68.26%</text>
+
+  <!-- 95.44% -->
+  <line x1="220" y1="230" x2="580" y2="230" stroke="#1E40AF" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <rect x="355" y="218" width="90" height="24" rx="4" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="400" y="234" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF">95.44%</text>
+
+  <!-- 99.74% -->
+  <line x1="130" y1="280" x2="670" y2="280" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <rect x="355" y="268" width="90" height="24" rx="4" fill="#FFFBEB" stroke="#FDE68A"/>
+  <text x="400" y="284" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#B45309">99.74%</text>
+
+  <!-- Z-Formula Callout -->
+  <rect x="100" y="90" width="180" height="45" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="190" y="112" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#12264F">Z = (X - μ) / σ</text>
+  <text x="190" y="127" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#64748B">Standard Normal Transformation</text>
+</svg>

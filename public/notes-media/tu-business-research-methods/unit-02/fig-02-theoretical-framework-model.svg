@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Conceptual Research Framework Architecture</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Interaction of Independent, Mediating, Moderating, and Dependent Variables</text>
+
+  <!-- Moderating Variable (Top) -->
+  <rect x="300" y="90" width="200" height="70" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="400" y="120" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Moderating Variable</text>
+  <text x="400" y="145" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">(e.g., Firm Size)</text>
+  <line x1="400" y1="160" x2="400" y2="230" stroke="#D9780A" stroke-width="2" stroke-dasharray="4"/>
+
+  <!-- Independent Variable (Left) -->
+  <rect x="50" y="200" width="180" height="100" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="140" y="240" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Independent Variable</text>
+  <text x="140" y="270" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">(e.g., Digital Training)</text>
+
+  <!-- Mediating Variable (Center) -->
+  <rect x="310" y="200" width="180" height="100" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="240" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Mediating Variable</text>
+  <text x="400" y="270" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">(e.g., Employee Efficacy)</text>
+
+  <!-- Dependent Variable (Right) -->
+  <rect x="570" y="200" width="180" height="100" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="660" y="240" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Dependent Variable</text>
+  <text x="660" y="270" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">(e.g., Sales Productivity)</text>
+
+  <!-- Connectors -->
+  <line x1="230" y1="250" x2="310" y2="250" stroke="#0E9F6E" stroke-width="3"/>
+  <line x1="490" y1="250" x2="570" y2="250" stroke="#0E9F6E" stroke-width="3"/>
+  <path d="M 140 300 Q 400 370 660 300" fill="none" stroke="#12264F" stroke-width="2" stroke-dasharray="6"/>
+  <text x="400" y="380" font-family="system-ui, sans-serif" font-size="14" fill="#12264F" text-anchor="middle">Direct Path (Without Mediator)</text>
+</svg>

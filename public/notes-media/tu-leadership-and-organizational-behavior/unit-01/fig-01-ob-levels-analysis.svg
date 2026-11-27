@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Three Levels of Organizational Behavior Analysis</text>
+  <text x="400" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">The integrative OB framework linking Individual, Group, and Organizational System levels</text>
+
+  <!-- Level 3: Organizational System (Top) -->
+  <rect x="150" y="90" width="500" height="90" rx="8" fill="#EEF2F6" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="120" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#12264F">3. Organizational System Level</text>
+  <text x="400" y="142" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">Organizational Culture, Structure, Human Resource Policies, Change Management</text>
+  <text x="400" y="162" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">Macro perspective: Shaping institutional context and environmental adaptation</text>
+
+  <!-- Down/Up Arrows -->
+  <line x1="400" y1="180" x2="400" y2="205" stroke="#12264F" stroke-width="3"/>
+  <polygon points="400,210 395,200 405,200" fill="#12264F"/>
+
+  <!-- Level 2: Group Level (Middle) -->
+  <rect x="150" y="210" width="500" height="90" rx="8" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E">2. Group / Team Level</text>
+  <text x="400" y="262" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#065F46">Group Dynamics, Communication Networks, Leadership, Conflict, Negotiation, Power</text>
+  <text x="400" y="282" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">Meso perspective: Interpersonal interaction and team synergy</text>
+
+  <!-- Down/Up Arrows -->
+  <line x1="400" y1="300" x2="400" y2="325" stroke="#0E9F6E" stroke-width="3"/>
+  <polygon points="400,330 395,320 405,320" fill="#0E9F6E"/>
+
+  <!-- Level 1: Individual Level (Bottom) -->
+  <rect x="150" y="330" width="500" height="90" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+  <text x="400" y="360" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#D9780A">1. Individual Level (Building Block)</text>
+  <text x="400" y="382" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#92400E">Perception, Personality, Attitudes, Values, Motivation, Learning, Emotions</text>
+  <text x="400" y="402" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">Micro perspective: The fundamental human foundation of all organizational action</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">The Circular Economy Framework</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Closing Material Loops through Redesign, Reuse, and Recycling</text>
+  
+  <g transform="translate(100, 110)">
+    <circle cx="300" cy="140" r="130" fill="#F8FAFC" stroke="#0E9F6E" stroke-width="2"/>
+    
+    <rect x="220" y="30" width="160" height="45" rx="6" fill="#12264F"/>
+    <text x="300" y="58" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1. Sustainable Design</text>
+    
+    <rect x="420" y="120" width="160" height="45" rx="6" fill="#0E9F6E"/>
+    <text x="500" y="148" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2. Clean Production</text>
+    
+    <rect x="340" y="220" width="160" height="45" rx="6" fill="#D9780A"/>
+    <text x="420" y="248" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3. Extended Product Life</text>
+    
+    <rect x="100" y="160" width="160" height="45" rx="6" fill="#0E9F6E"/>
+    <text x="180" y="188" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4. Recycling &amp; Reuse</text>
+  </g>
+  <rect x="180" y="390" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="415" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">The Circular Economy: Replacing Linear "Take-Make-Waste"</text>
+
+</svg>

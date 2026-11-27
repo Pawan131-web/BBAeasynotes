@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Structure and Classification of Financial Markets</text>
+  <text x="400" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">Categorization by maturity (Money vs Capital) and issuance (Primary vs Secondary)</text>
+
+  <rect x="50" y="95" width="330" height="150" rx="8" fill="#EEF2F6" stroke="#12264F" stroke-width="2"/>
+  <text x="215" y="125" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#12264F">Money Market (Maturity &amp;le; 1 Year)</text>
+  <text x="75" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">• Focus: Short-term liquidity and cash flow balancing</text>
+  <text x="75" y="180" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">• Instruments: Treasury Bills, Commercial Paper, CDs</text>
+  <text x="75" y="205" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">• Characteristics: High liquidity, low default risk, low yield</text>
+  <text x="75" y="230" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E">Regulator: Nepal Rastra Bank (NRB)</text>
+
+  <rect x="420" y="95" width="330" height="150" rx="8" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="585" y="125" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E">Capital Market (Maturity &gt; 1 Year)</text>
+  <text x="445" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">• Focus: Long-term fixed capital formation and investing</text>
+  <text x="445" y="180" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">• Instruments: Common Stock, Debentures, Mutual Funds</text>
+  <text x="445" y="205" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">• Characteristics: Higher expected return, market price risk</text>
+  <text x="445" y="230" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#12264F">Regulator: Securities Board of Nepal (SEBON)</text>
+
+  <rect x="50" y="270" width="330" height="150" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+  <text x="215" y="300" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#D9780A">Primary Market (New Issues)</text>
+  <text x="75" y="330" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">• Transaction: Issuer sells new securities directly to investors</text>
+  <text x="75" y="355" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">• Mechanism: Initial Public Offerings (IPOs), Rights Issues</text>
+  <text x="75" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">• Cash Flow: Funds flow directly to issuing corporation</text>
+  <text x="75" y="405" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#92400E">Intermediary: Merchant Banking Issue Managers</text>
+
+  <rect x="420" y="270" width="330" height="150" rx="8" fill="#EEF2F6" stroke="#12264F" stroke-width="2"/>
+  <text x="585" y="300" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#12264F">Secondary Market (Existing Trades)</text>
+  <text x="445" y="330" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">• Transaction: Investors trade existing shares among themselves</text>
+  <text x="445" y="355" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">• Mechanism: Nepal Stock Exchange (NEPSE) trading system</text>
+  <text x="445" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">• Cash Flow: Zero new capital to firm; provides liquidity</text>
+  <text x="445" y="405" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#12264F">Settlement: CDS and Clearing Limited (CDSC)</text>
+</svg>

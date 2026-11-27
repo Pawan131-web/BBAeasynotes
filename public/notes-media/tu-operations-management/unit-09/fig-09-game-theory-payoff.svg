@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Two-Person Zero-Sum Game: Saddle Point Identification</text>
+
+  <!-- Table Matrix -->
+  <g transform="translate(180, 100)">
+    <!-- Player B Label -->
+    <text x="210" y="0" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Player B (Minimizer Strategies)</text>
+    <rect x="130" y="15" width="80" height="35" fill="#12264F"/>
+    <text x="170" y="38" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">B1</text>
+    <rect x="210" y="15" width="80" height="35" fill="#12264F"/>
+    <text x="250" y="38" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">B2</text>
+    <rect x="290" y="15" width="100" height="35" fill="#64748B"/>
+    <text x="340" y="38" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Row Min</text>
+
+    <!-- Player A Label -->
+    <text x="-30" y="100" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" transform="rotate(-90 -30 100)" text-anchor="middle">Player A (Maximizer)</text>
+
+    <!-- Row A1 -->
+    <rect x="50" y="50" width="80" height="50" fill="#0E9F6E"/>
+    <text x="90" y="80" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A1</text>
+    <rect x="130" y="50" width="80" height="50" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="170" y="80" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">4 *</text>
+    <rect x="210" y="50" width="80" height="50" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="250" y="80" font-family="Arial, sans-serif" font-size="16" fill="#333333" text-anchor="middle">6</text>
+    <rect x="290" y="50" width="100" height="50" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="340" y="80" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">4 (Maximin)</text>
+
+    <!-- Row A2 -->
+    <rect x="50" y="100" width="80" height="50" fill="#0E9F6E"/>
+    <text x="90" y="130" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A2</text>
+    <rect x="130" y="100" width="80" height="50" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="170" y="130" font-family="Arial, sans-serif" font-size="16" fill="#333333" text-anchor="middle">2</text>
+    <rect x="210" y="100" width="80" height="50" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="250" y="130" font-family="Arial, sans-serif" font-size="16" fill="#333333" text-anchor="middle">1</text>
+    <rect x="290" y="100" width="100" height="50" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="340" y="130" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle">1</text>
+
+    <!-- Col Max Row -->
+    <rect x="50" y="150" width="80" height="40" fill="#64748B"/>
+    <text x="90" y="175" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Col Max</text>
+    <rect x="130" y="150" width="80" height="40" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="170" y="175" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">4 (Minimax)</text>
+    <rect x="210" y="150" width="80" height="40" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="250" y="175" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle">6</text>
+  </g>
+
+  <!-- Result Banner -->
+  <rect x="150" y="340" width="500" height="50" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="370" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Saddle Point Exists at (A1, B1): Maximin (4) = Minimax (4) → Game Value V = 4</text>
+</svg>

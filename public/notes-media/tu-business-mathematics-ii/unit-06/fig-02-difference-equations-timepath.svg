@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#ffffff" />
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+  <text x="400" y="55" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">Discrete Time Paths &amp; Macroeconomic Dynamics</text>
+  <text x="400" y="80" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#64748b">Lagged Keynesian multiplier-accelerator model and duopoly price adjustment</text>
+  <g>
+    <rect x="50" y="110" width="210" height="150" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+    <text x="155.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">General First-Order Form</text>
+    <text x="62" y="156" font-family="sans-serif" font-size="11" fill="#334155">• y_t + a*y_(t-1) = c</text>
+    <text x="62" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Homogeneous solution: y_c = A*(-a)^t</text>
+    <text x="62" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Particular solution: y_p = c/(1 + a) (if a ≠ -1)</text>
+    <text x="62" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Complete time path: y_t = y_c + y_p</text>
+  </g>
+  <g>
+    <rect x="295" y="110" width="210" height="150" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />
+    <text x="400.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Time Path Trajectories</text>
+    <text x="307" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Base b = -a:</text>
+    <text x="307" y="174" font-family="sans-serif" font-size="11" fill="#334155">• If b > 0: Non-oscillatory (Monotonic)</text>
+    <text x="307" y="192" font-family="sans-serif" font-size="11" fill="#334155">• If b &lt; 0: Oscillatory (Alternates signs)</text>
+    <text x="307" y="210" font-family="sans-serif" font-size="11" fill="#334155">• If |b| &lt; 1: Dynamically stable (Convergent)</text>
+    <text x="307" y="228" font-family="sans-serif" font-size="11" fill="#334155">• If |b| > 1: Dynamically unstable (Divergent)</text>
+  </g>
+  <g>
+    <rect x="540" y="110" width="210" height="150" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5" />
+    <text x="645.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Keynesian Dynamic Model</text>
+    <text x="552" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Y_t = C_t + I_t + G_0</text>
+    <text x="552" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Consumption lagged: C_t = a + c*Y_(t-1)</text>
+    <text x="552" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Y_t - c*Y_(t-1) = a + I_0 + G_0</text>
+    <text x="552" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Dynamic Multiplier: Y* = (a + I_0 + G_0)/(1 - c)</text>
+  </g>
+  <g>
+    <rect x="150" y="300" width="500" height="140" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+    <text x="400.0" y="324" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Duopoly Price Adjustment</text>
+    <text x="162" y="346" font-family="sans-serif" font-size="11" fill="#334155">• Firms adjust prices based on competitors' previous period choices.</text>
+    <text x="162" y="364" font-family="sans-serif" font-size="11" fill="#334155">• Cournot and Bertrand discrete dynamic reaction functions converge to Nash equilibrium if reaction slopes &lt; 1.</text>
+  </g>
+</svg>

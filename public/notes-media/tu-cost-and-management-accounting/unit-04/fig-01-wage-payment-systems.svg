@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="36" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Wage Payment Systems Framework</text>
+  <text x="400" y="58" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Comparison of Time Rate, Piece Rate, and Premium Bonus Systems</text>
+
+  <!-- Box 1: Time Rate -->
+  <rect x="50" y="90" width="210" height="270" rx="8" fill="#F8FAFC" stroke="#12264F" stroke-width="2"/>
+  <rect x="50" y="90" width="210" height="40" rx="8" fill="#12264F"/>
+  <text x="155" y="115" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Time Wage System</text>
+  <text x="155" y="155" font-family="sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Earnings = T * R</text>
+  <text x="70" y="190" font-family="sans-serif" font-size="12" fill="#374151">• Paid based on hours</text>
+  <text x="70" y="210" font-family="sans-serif" font-size="12" fill="#374151">  spent on the job</text>
+  <text x="70" y="240" font-family="sans-serif" font-size="12" fill="#374151">• Guaranteed security</text>
+  <text x="70" y="260" font-family="sans-serif" font-size="12" fill="#374151">• Focus on craftsmanship</text>
+  <text x="70" y="290" font-family="sans-serif" font-size="12" fill="#DC2626">• No incentive for speed</text>
+  <text x="70" y="310" font-family="sans-serif" font-size="12" fill="#DC2626">• Strict supervision needed</text>
+
+  <!-- Box 2: Piece Rate -->
+  <rect x="295" y="90" width="210" height="270" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <rect x="295" y="90" width="210" height="40" rx="8" fill="#0E9F6E"/>
+  <text x="400" y="115" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Piece Wage System</text>
+  <text x="400" y="155" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Earnings = N * R_p</text>
+  <text x="315" y="190" font-family="sans-serif" font-size="12" fill="#374151">• Paid based on units</text>
+  <text x="315" y="210" font-family="sans-serif" font-size="12" fill="#374151">  produced (output)</text>
+  <text x="315" y="240" font-family="sans-serif" font-size="12" fill="#374151">• Strong speed incentive</text>
+  <text x="315" y="260" font-family="sans-serif" font-size="12" fill="#374151">• Fixed unit labor cost</text>
+  <text x="315" y="290" font-family="sans-serif" font-size="12" fill="#DC2626">• Risk of product defects</text>
+  <text x="315" y="310" font-family="sans-serif" font-size="12" fill="#DC2626">• Insecurity during illness</text>
+
+  <!-- Box 3: Premium Bonus -->
+  <rect x="540" y="90" width="210" height="270" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <rect x="540" y="90" width="210" height="40" rx="8" fill="#D9780A"/>
+  <text x="645" y="115" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Premium Bonus Plans</text>
+  <text x="645" y="155" font-family="sans-serif" font-size="13" font-weight="bold" fill="#D9780A" text-anchor="middle">Time Wage + Bonus</text>
+  <text x="560" y="190" font-family="sans-serif" font-size="12" fill="#374151">• Guaranteed base wage</text>
+  <text x="560" y="220" font-family="sans-serif" font-size="12" fill="#374151">• Bonus shared for</text>
+  <text x="560" y="240" font-family="sans-serif" font-size="12" fill="#374151">  saving standard time</text>
+  <text x="560" y="270" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E">• Halsey: 50% Time Saved</text>
+  <text x="560" y="295" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E">• Rowan: (TS / S) * T * R</text>
+</svg>

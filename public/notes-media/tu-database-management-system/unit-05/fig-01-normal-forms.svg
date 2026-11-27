@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#ffffff" />
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+  <text x="400" y="55" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">Hierarchy of Relational Normal Forms</text>
+  <text x="400" y="80" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#64748b">Step-by-step elimination of update, insertion, and deletion anomalies</text>
+  <g>
+    <rect x="50" y="110" width="160" height="160" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" />
+    <text x="130.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">1NF (Atomicity)</text>
+    <text x="62" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Atomic values only</text>
+    <text x="62" y="174" font-family="sans-serif" font-size="11" fill="#334155">• No repeating groups</text>
+    <text x="62" y="192" font-family="sans-serif" font-size="11" fill="#334155">• No multivalued attributes</text>
+    <text x="62" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Defined primary key</text>
+  </g>
+  <g>
+    <rect x="230" y="110" width="160" height="160" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+    <text x="310.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">2NF (Full FD)</text>
+    <text x="242" y="156" font-family="sans-serif" font-size="11" fill="#334155">• In 1NF</text>
+    <text x="242" y="174" font-family="sans-serif" font-size="11" fill="#334155">• No partial dependencies</text>
+    <text x="242" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Every non-key attribute fully dependent on whole PK</text>
+  </g>
+  <g>
+    <rect x="410" y="110" width="160" height="160" rx="8" fill="#fefce8" stroke="#eab308" stroke-width="1.5" />
+    <text x="490.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">3NF (No Transitive)</text>
+    <text x="422" y="156" font-family="sans-serif" font-size="11" fill="#334155">• In 2NF</text>
+    <text x="422" y="174" font-family="sans-serif" font-size="11" fill="#334155">• No transitive dependencies</text>
+    <text x="422" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Non-key cannot determine non-key (X -> Y: X superkey or Y prime)</text>
+  </g>
+  <g>
+    <rect x="590" y="110" width="160" height="160" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5" />
+    <text x="670.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">BCNF (Strict 3NF)</text>
+    <text x="602" y="156" font-family="sans-serif" font-size="11" fill="#334155">• In 3NF</text>
+    <text x="602" y="174" font-family="sans-serif" font-size="11" fill="#334155">• For every FD X -> Y, X must be a superkey</text>
+    <text x="602" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Removes overlapping candidate key anomalies</text>
+  </g>
+  <g>
+    <rect x="150" y="310" width="500" height="130" rx="8" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.5" />
+    <text x="400.0" y="334" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Normalization Goal in Database Design</text>
+    <text x="162" y="356" font-family="sans-serif" font-size="11" fill="#334155">• Eliminates redundancy and saves storage space.</text>
+    <text x="162" y="374" font-family="sans-serif" font-size="11" fill="#334155">• Prevents Insertion, Deletion, and Update anomalies.</text>
+    <text x="162" y="392" font-family="sans-serif" font-size="11" fill="#334155">• Ensures Lossless Join and Dependency Preservation during decomposition.</text>
+  </g>
+</svg>

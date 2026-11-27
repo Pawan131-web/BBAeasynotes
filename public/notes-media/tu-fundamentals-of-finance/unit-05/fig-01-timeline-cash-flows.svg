@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="36" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Time Value of Money: Compounding and Discounting</text>
+  <text x="400" y="58" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Moving Value Across Time: FV = PV(1 + i)^n and PV = FV / (1 + i)^n</text>
+
+  <!-- Timeline Line -->
+  <line x1="120" y1="200" x2="680" y2="200" stroke="#12264F" stroke-width="4"/>
+
+  <!-- Ticks -->
+  <line x1="150" y1="180" x2="150" y2="220" stroke="#12264F" stroke-width="3"/>
+  <text x="150" y="245" font-family="sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Year 0 (Today)</text>
+  <text x="150" y="270" font-family="sans-serif" font-size="14" fill="#0E9F6E" text-anchor="middle">PV = NPR 100,000</text>
+
+  <line x1="320" y1="185" x2="320" y2="215" stroke="#12264F" stroke-width="2"/>
+  <text x="320" y="245" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Year 1</text>
+
+  <line x1="490" y1="185" x2="490" y2="215" stroke="#12264F" stroke-width="2"/>
+  <text x="490" y="245" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Year 2</text>
+
+  <line x1="650" y1="180" x2="650" y2="220" stroke="#12264F" stroke-width="3"/>
+  <text x="650" y="245" font-family="sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Year 3 (Future)</text>
+  <text x="650" y="270" font-family="sans-serif" font-size="14" fill="#D9780A" text-anchor="middle">FV = NPR 133,100</text>
+
+  <!-- Compounding Arrow (Forward) -->
+  <path d="M 160 160 Q 400 80 640 160" fill="none" stroke="#D9780A" stroke-width="3" marker-end="url(#arrow-orange)"/>
+  <text x="400" y="105" font-family="sans-serif" font-size="15" font-weight="bold" fill="#D9780A" text-anchor="middle">Compounding: Moving Forward (i = 10%)</text>
+  <text x="400" y="125" font-family="sans-serif" font-size="13" fill="#374151" text-anchor="middle">FV = 100,000 * (1 + 0.10)^3 = 133,100</text>
+
+  <!-- Discounting Arrow (Backward) -->
+  <path d="M 640 295 Q 400 370 160 295" fill="none" stroke="#0E9F6E" stroke-width="3"/>
+  <text x="400" y="340" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Discounting: Moving Backward (i = 10%)</text>
+  <text x="400" y="360" font-family="sans-serif" font-size="13" fill="#374151" text-anchor="middle">PV = 133,100 / (1 + 0.10)^3 = 100,000</text>
+</svg>

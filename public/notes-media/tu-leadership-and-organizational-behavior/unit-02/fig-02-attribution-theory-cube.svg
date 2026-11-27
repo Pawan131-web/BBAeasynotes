@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Harold Kelley's Attribution Theory Model</text>
+  <text x="400" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">Determining whether employee behavior is attributed to Internal or External causes</text>
+
+  <!-- Observation Box -->
+  <rect x="300" y="85" width="200" height="50" rx="8" fill="#12264F"/>
+  <text x="400" y="115" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#ffffff">Observed Behavior</text>
+
+  <!-- Connectors -->
+  <line x1="400" y1="135" x2="400" y2="160" stroke="#12264F" stroke-width="2"/>
+  <line x1="160" y1="160" x2="640" y2="160" stroke="#12264F" stroke-width="2"/>
+  <line x1="160" y1="160" x2="160" y2="185" stroke="#12264F" stroke-width="2"/>
+  <line x1="400" y1="160" x2="400" y2="185" stroke="#12264F" stroke-width="2"/>
+  <line x1="640" y1="160" x2="640" y2="185" stroke="#12264F" stroke-width="2"/>
+
+  <!-- Three Criteria Columns -->
+  <!-- 1. Distinctiveness -->
+  <rect x="70" y="185" width="180" height="75" rx="6" fill="#EEF2F6" stroke="#12264F" stroke-width="1.5"/>
+  <text x="160" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Distinctiveness</text>
+  <text x="160" y="230" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">Does person act differently</text>
+  <text x="160" y="246" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">in different situations?</text>
+
+  <!-- 2. Consensus -->
+  <rect x="310" y="185" width="180" height="75" rx="6" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="1.5"/>
+  <text x="400" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">Consensus</text>
+  <text x="400" y="230" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">Does everyone in same</text>
+  <text x="400" y="246" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">situation act this way?</text>
+
+  <!-- 3. Consistency -->
+  <rect x="550" y="185" width="180" height="75" rx="6" fill="#FEF3C7" stroke="#D9780A" stroke-width="1.5"/>
+  <text x="640" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#D9780A">Consistency</text>
+  <text x="640" y="230" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">Does person respond</text>
+  <text x="640" y="246" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">same way over time?</text>
+
+  <!-- Outcome Grid Box -->
+  <rect x="70" y="280" width="660" height="145" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="400" y="305" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Attribution Outcome Rules</text>
+
+  <!-- Internal Attribution Row -->
+  <rect x="90" y="320" width="620" height="42" rx="4" fill="#FEF2F2" stroke="#EF4444"/>
+  <text x="110" y="346" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#991B1B">INTERNAL Attribution (Ability / Effort):</text>
+  <text x="400" y="346" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">Low Distinctiveness + Low Consensus + High Consistency</text>
+
+  <!-- External Attribution Row -->
+  <rect x="90" y="370" width="620" height="42" rx="4" fill="#F0FDF4" stroke="#22C55E"/>
+  <text x="110" y="396" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#166534">EXTERNAL Attribution (Task / Luck / Climate):</text>
+  <text x="400" y="396" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">High Distinctiveness + High Consensus + Low/High Consistency</text>
+</svg>

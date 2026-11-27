@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The Systematic Training Needs Assessment (TNA) Model</text>
+  
+  <rect x="50" y="80" width="210" height="230" rx="8" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="155" y="115" text-anchor="middle" fill="#0E9F6E" font-size="16" font-weight="bold" font-family="sans-serif">1. Organization Analysis</text>
+  <rect x="70" y="135" width="170" height="45" rx="6" fill="#0E9F6E"/>
+  <text x="155" y="162" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold" font-family="sans-serif">Strategic Priorities</text>
+  <text x="155" y="210" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Corporate vision &amp; goals</text>
+  <text x="155" y="235" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Technology readiness</text>
+  <text x="155" y="260" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Resource availability</text>
+  <text x="155" y="285" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Organizational culture</text>
+
+  <rect x="295" y="80" width="210" height="230" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="115" text-anchor="middle" fill="#12264F" font-size="16" font-weight="bold" font-family="sans-serif">2. Task / Job Analysis</text>
+  <rect x="315" y="135" width="170" height="45" rx="6" fill="#12264F"/>
+  <text x="400" y="162" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold" font-family="sans-serif">KSA Requirements</text>
+  <text x="400" y="210" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Duties &amp; work standards</text>
+  <text x="400" y="235" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Technical knowledge</text>
+  <text x="400" y="260" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Operational skills</text>
+  <text x="400" y="285" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Safety procedures</text>
+
+  <rect x="540" y="80" width="210" height="230" rx="8" fill="#F4F8FA" stroke="#D9780A" stroke-width="2"/>
+  <text x="645" y="115" text-anchor="middle" fill="#D9780A" font-size="16" font-weight="bold" font-family="sans-serif">3. Person Analysis</text>
+  <rect x="560" y="135" width="170" height="45" rx="6" fill="#D9780A"/>
+  <text x="645" y="162" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold" font-family="sans-serif">Individual Competency</text>
+  <text x="645" y="210" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Current performance</text>
+  <text x="645" y="235" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Skill gap evaluation</text>
+  <text x="645" y="260" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Learning styles</text>
+  <text x="645" y="285" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Who needs training?</text>
+</svg>

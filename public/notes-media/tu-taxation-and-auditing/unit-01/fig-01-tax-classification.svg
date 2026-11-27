@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">Classification of Taxes: Direct vs Indirect</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Incidence, Impact, and Administrative Mechanics</text>
+  
+  <g transform="translate(60, 120)">
+    <rect x="0" y="0" width="310" height="240" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect x="0" y="0" width="310" height="40" rx="8" fill="#12264F"/>
+    <text x="155" y="26" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Direct Taxes</text>
+    <text x="20" y="75" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Impact &amp; Incidence on same person</text>
+    <text x="20" y="105" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Cannot be shifted to others</text>
+    <text x="20" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Progressive: based on ability to pay</text>
+    <text x="20" y="165" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• High civic consciousness</text>
+    <text x="20" y="205" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#12264F">Examples: Income Tax, Corporate Tax</text>
+  </g>
+  <g transform="translate(430, 120)">
+    <rect x="0" y="0" width="310" height="240" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect x="0" y="0" width="310" height="40" rx="8" fill="#0E9F6E"/>
+    <text x="155" y="26" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Indirect Taxes</text>
+    <text x="20" y="75" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Impact on seller, incidence on buyer</text>
+    <text x="20" y="105" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Easily shifted along supply chain</text>
+    <text x="20" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Regressive: equal rate on all buyers</text>
+    <text x="20" y="165" font-family="system-ui, sans-serif" font-size="14" fill="#1E293B">• Hidden in retail product prices</text>
+    <text x="20" y="205" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#0E9F6E">Examples: VAT (13%), Customs, Excise</text>
+  </g>
+  <rect x="180" y="390" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="415" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Structural Division of Public Revenue Generation</text>
+
+</svg>

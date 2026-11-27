@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Gardner's Theory of Multiple Intelligences</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Eight Distinct Cognitive Modalities Beyond Traditional IQ</text>
+
+  <rect x="50" y="95" width="150" height="90" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="125" y="135" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Linguistic</text>
+  <text x="125" y="160" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Verbal eloquence</text>
+
+  <rect x="230" y="95" width="150" height="90" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="305" y="135" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Logical-Math</text>
+  <text x="305" y="160" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Reasoning &amp; calc</text>
+
+  <rect x="410" y="95" width="150" height="90" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="485" y="135" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#D9780A" text-anchor="middle">Spatial</text>
+  <text x="485" y="160" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Visual navigation</text>
+
+  <rect x="590" y="95" width="150" height="90" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="665" y="135" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Bodily-Kin</text>
+  <text x="665" y="160" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Physical motor control</text>
+
+  <rect x="50" y="225" width="150" height="90" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="125" y="265" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Musical</text>
+  <text x="125" y="290" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Rhythm &amp; pitch</text>
+
+  <rect x="230" y="225" width="150" height="90" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="305" y="265" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#D9780A" text-anchor="middle">Interpersonal</text>
+  <text x="305" y="290" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Empathy &amp; social</text>
+
+  <rect x="410" y="225" width="150" height="90" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="485" y="265" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Intrapersonal</text>
+  <text x="485" y="290" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Self-knowledge</text>
+
+  <rect x="590" y="225" width="150" height="90" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="665" y="265" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Naturalistic</text>
+  <text x="665" y="290" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Ecological patterns</text>
+</svg>

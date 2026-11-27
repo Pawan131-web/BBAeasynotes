@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Data Warehouse Architecture and ETL Pipeline</text>
+
+  <!-- Left: Operational Sources -->
+  <g transform="translate(50, 90)">
+    <rect x="0" y="0" width="140" height="55" rx="6" fill="#EFF6FF" stroke="#12264F"/>
+    <text x="70" y="32" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">ERP Databases</text>
+
+    <rect x="0" y="70" width="140" height="55" rx="6" fill="#EFF6FF" stroke="#12264F"/>
+    <text x="70" y="102" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">CRM Systems</text>
+
+    <rect x="0" y="140" width="140" height="55" rx="6" fill="#EFF6FF" stroke="#12264F"/>
+    <text x="70" y="172" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">POS Terminals</text>
+
+    <rect x="0" y="210" width="140" height="55" rx="6" fill="#EFF6FF" stroke="#12264F"/>
+    <text x="70" y="242" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">External Web/APIs</text>
+  </g>
+
+  <!-- Arrow into ETL -->
+  <line x1="200" y1="220" x2="240" y2="220" stroke="#12264F" stroke-width="3"/>
+
+  <!-- ETL Engine -->
+  <rect x="250" y="120" width="120" height="200" rx="10" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+  <text x="310" y="160" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#D9780A" text-anchor="middle">ETL</text>
+  <text x="310" y="185" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">PROCESS</text>
+  <text x="310" y="220" font-family="Arial, sans-serif" font-size="12" fill="#333333" text-anchor="middle">• Extract</text>
+  <text x="310" y="250" font-family="Arial, sans-serif" font-size="12" fill="#333333" text-anchor="middle">• Transform</text>
+  <text x="310" y="280" font-family="Arial, sans-serif" font-size="12" fill="#333333" text-anchor="middle">• Load</text>
+
+  <!-- Arrow into Warehouse -->
+  <line x1="380" y1="220" x2="420" y2="220" stroke="#12264F" stroke-width="3"/>
+
+  <!-- Enterprise Data Warehouse (Center) -->
+  <rect x="430" y="100" width="150" height="240" rx="12" fill="#334155"/>
+  <text x="505" y="140" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">ENTERPRISE</text>
+  <text x="505" y="165" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">DATA</text>
+  <text x="505" y="190" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">WAREHOUSE</text>
+  <text x="505" y="235" font-family="Arial, sans-serif" font-size="12" fill="#CBD5E1" text-anchor="middle">• Subject-Oriented</text>
+  <text x="505" y="260" font-family="Arial, sans-serif" font-size="12" fill="#CBD5E1" text-anchor="middle">• Integrated</text>
+  <text x="505" y="285" font-family="Arial, sans-serif" font-size="12" fill="#CBD5E1" text-anchor="middle">• Time-Variant</text>
+  <text x="505" y="310" font-family="Arial, sans-serif" font-size="12" fill="#CBD5E1" text-anchor="middle">• Non-Volatile</text>
+
+  <!-- Arrow into Data Marts / BI -->
+  <line x1="590" y1="220" x2="630" y2="220" stroke="#12264F" stroke-width="3"/>
+
+  <!-- Right: Data Marts &amp; BI Output -->
+  <g transform="translate(640, 110)">
+    <rect x="0" y="0" width="120" height="60" rx="8" fill="#F0FDF4" stroke="#0E9F6E"/>
+    <text x="60" y="25" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Marketing</text>
+    <text x="60" y="45" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Data Mart</text>
+
+    <rect x="0" y="80" width="120" height="60" rx="8" fill="#F0FDF4" stroke="#0E9F6E"/>
+    <text x="60" y="105" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Finance</text>
+    <text x="60" y="125" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Data Mart</text>
+
+    <rect x="0" y="160" width="120" height="60" rx="8" fill="#F3E8FF" stroke="#7E22CE"/>
+    <text x="60" y="185" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7E22CE" text-anchor="middle">BI Dashboards</text>
+    <text x="60" y="205" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7E22CE" text-anchor="middle">&amp; Analytics</text>
+  </g>
+</svg>

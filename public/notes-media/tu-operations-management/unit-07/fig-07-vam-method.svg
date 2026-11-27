@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Vogel's Approximation Method (VAM) Procedure</text>
+
+  <g transform="translate(100, 90)">
+    <!-- Step 1 -->
+    <rect x="0" y="0" width="600" height="60" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="30" y="35" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#12264F">Step 1: Compute Row &amp; Column Penalties</text>
+    <text x="340" y="35" font-family="Arial, sans-serif" font-size="14" fill="#333333">Difference between the two lowest costs in each row and column</text>
+
+    <!-- Down Arrow -->
+    <line x1="300" y1="60" x2="300" y2="80" stroke="#12264F" stroke-width="2"/>
+
+    <!-- Step 2 -->
+    <rect x="0" y="80" width="600" height="60" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="30" y="115" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E">Step 2: Identify Maximum Penalty</text>
+    <text x="340" y="115" font-family="Arial, sans-serif" font-size="14" fill="#333333">Select the row or column with the highest penalty value</text>
+
+    <!-- Down Arrow -->
+    <line x1="300" y1="140" x2="300" y2="160" stroke="#12264F" stroke-width="2"/>
+
+    <!-- Step 3 -->
+    <rect x="0" y="160" width="600" height="60" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+    <text x="30" y="195" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#D9780A">Step 3: Allocate Maximum Possible Units</text>
+    <text x="340" y="195" font-family="Arial, sans-serif" font-size="14" fill="#333333">Allocate to cell with lowest cost in chosen row/col: min(Supply, Demand)</text>
+
+    <!-- Down Arrow -->
+    <line x1="300" y1="220" x2="300" y2="240" stroke="#12264F" stroke-width="2"/>
+
+    <!-- Step 4 -->
+    <rect x="0" y="240" width="600" height="60" rx="8" fill="#F3E8FF" stroke="#7E22CE" stroke-width="2"/>
+    <text x="30" y="275" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#7E22CE">Step 4: Cross Out Satisfied Row / Column &amp; Repeat</text>
+    <text x="430" y="275" font-family="Arial, sans-serif" font-size="14" fill="#333333">Recompute penalties until all supply and demand are satisfied</text>
+  </g>
+</svg>

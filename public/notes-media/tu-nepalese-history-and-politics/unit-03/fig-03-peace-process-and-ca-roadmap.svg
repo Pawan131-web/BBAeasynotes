@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#12264F" text-anchor="middle">Roadmap of the Peace Process &amp; Constituent Assembly</text>
+  
+  <!-- Flow steps -->
+  <rect x="50" y="110" width="150" height="90" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="125" y="135" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0E9F6E" text-anchor="middle">Step 1: Nov 2005</text>
+  <text x="125" y="160" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#12264F" text-anchor="middle">12-Point Agreement</text>
+  <text x="125" y="180" font-family="system-ui, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">SPA &amp; CPN (Maoist) Delhi</text>
+  
+  <rect x="235" y="110" width="150" height="90" rx="8" fill="#FEF08A" stroke="#D9780A" stroke-width="2"/>
+  <text x="310" y="135" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#D9780A" text-anchor="middle">Step 2: Nov 2006</text>
+  <text x="310" y="160" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#12264F" text-anchor="middle">CPA Signed</text>
+  <text x="310" y="180" font-family="system-ui, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Comprehensive Peace Accord</text>
+  
+  <rect x="420" y="110" width="150" height="90" rx="8" fill="#E1EFFE" stroke="#12264F" stroke-width="2"/>
+  <text x="495" y="135" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#12264F" text-anchor="middle">Step 3: 2007-2008</text>
+  <text x="495" y="160" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#12264F" text-anchor="middle">Interim &amp; CA I</text>
+  <text x="495" y="180" font-family="system-ui, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Republic proclaimed (2008)</text>
+  
+  <rect x="605" y="110" width="150" height="90" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="680" y="135" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0E9F6E" text-anchor="middle">Step 4: 2011-2012</text>
+  <text x="680" y="160" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#12264F" text-anchor="middle">Army Integration</text>
+  <text x="680" y="180" font-family="system-ui, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Maoist combatants settled</text>
+  
+  <!-- Arrow connectors -->
+  <line x1="200" y1="155" x2="235" y2="155" stroke="#12264F" stroke-width="2"/>
+  <line x1="385" y1="155" x2="420" y2="155" stroke="#12264F" stroke-width="2"/>
+  <line x1="570" y1="155" x2="605" y2="155" stroke="#12264F" stroke-width="2"/>
+  
+  <!-- Lower final steps -->
+  <rect x="180" y="270" width="200" height="100" rx="8" fill="#FDE8E8" stroke="#E02424" stroke-width="2"/>
+  <text x="280" y="300" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#E02424" text-anchor="middle">Step 5: Nov 2013</text>
+  <text x="280" y="325" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#12264F" text-anchor="middle">CA II Elections</text>
+  <text x="280" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Mandate for consensus drafting</text>
+  
+  <line x1="380" y1="320" x2="420" y2="320" stroke="#12264F" stroke-width="2"/>
+  
+  <rect x="420" y="270" width="200" height="100" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="520" y="300" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0E9F6E" text-anchor="middle">Step 6: Sep 2015</text>
+  <text x="520" y="325" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#12264F" text-anchor="middle">2015 Constitution</text>
+  <text x="520" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Promulgated by CA II</text>
+  
+  <text x="400" y="440" font-family="system-ui, sans-serif" font-size="13" fill="#6B7280" text-anchor="middle">The decade-long transition from armed conflict to institutional constitutional democracy</text>
+</svg>

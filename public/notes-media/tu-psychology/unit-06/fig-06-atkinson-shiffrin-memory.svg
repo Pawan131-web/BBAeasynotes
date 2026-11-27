@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Atkinson-Shiffrin Multi-Store Memory Model</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Sequential Encoding, Storage, and Retrieval Stages</text>
+
+  <rect x="50" y="140" width="180" height="150" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="140" y="170" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Sensory Memory</text>
+  <text x="140" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Iconic &amp; Echoic</text>
+  <text x="140" y="230" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Capacity: Large</text>
+  <text x="140" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Duration: &lt; 3 sec</text>
+
+  <line x1="230" y1="215" x2="300" y2="215" stroke="#0E9F6E" stroke-width="3"/>
+  <text x="265" y="195" font-family="system-ui, sans-serif" font-size="14" fill="#0E9F6E" text-anchor="middle">Attention</text>
+
+  <rect x="300" y="140" width="200" height="150" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="170" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Short-Term Memory</text>
+  <text x="400" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Working Memory</text>
+  <text x="400" y="230" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Capacity: 7 ± 2 items</text>
+  <text x="400" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Duration: 15-30 sec</text>
+
+  <line x1="500" y1="195" x2="570" y2="195" stroke="#D9780A" stroke-width="3"/>
+  <text x="535" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#D9780A" text-anchor="middle">Encoding</text>
+  <line x1="570" y1="235" x2="500" y2="235" stroke="#12264F" stroke-width="3"/>
+  <text x="535" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#12264F" text-anchor="middle">Retrieval</text>
+
+  <rect x="570" y="140" width="180" height="150" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="660" y="170" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#D9780A" text-anchor="middle">Long-Term Memory</text>
+  <text x="660" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Declarative &amp; Procedural</text>
+  <text x="660" y="230" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Capacity: Unlimited</text>
+  <text x="660" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Duration: Permanent</text>
+</svg>

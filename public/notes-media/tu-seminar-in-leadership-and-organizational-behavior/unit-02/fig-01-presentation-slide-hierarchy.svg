@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Executive Presentation Slide Design Hierarchy</text>
+  <text x="400" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">The 6x6 rule, visual balance, contrast ratios, and narrative lead-ins</text>
+
+  <rect x="80" y="85" width="640" height="320" rx="10" fill="#F8FAFC" stroke="#12264F" stroke-width="2"/>
+  <rect x="80" y="85" width="640" height="50" rx="10" fill="#12264F"/>
+  <text x="110" y="117" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Action Header: Transformational Leadership Reduces Turnover by 35%</text>
+
+  <rect x="110" y="150" width="280" height="230" rx="6" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="130" y="180" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">The 6x6 Design Protocol:</text>
+  <text x="130" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">• Maximum 6 bullet lines per slide</text>
+  <text x="130" y="235" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">• Maximum 6 words per bullet line</text>
+  <text x="130" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">• Minimum 24pt readable typography</text>
+  <text x="130" y="285" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">• High color contrast (Navy on white)</text>
+  <text x="130" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">• Zero full-paragraph blocks</text>
+  <text x="130" y="335" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">• Bold lead-in keywords for scannability</text>
+  <text x="130" y="360" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#0E9F6E">Outcome: Visual clarity, zero cognitive clutter</text>
+
+  <rect x="410" y="150" width="280" height="230" rx="6" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="1.5"/>
+  <text x="550" y="180" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">Visual Model Integration</text>
+
+  <rect x="440" y="205" width="220" height="40" rx="4" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="550" y="230" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#12264F">Transformational Style</text>
+
+  <line x1="550" y1="245" x2="550" y2="275" stroke="#0E9F6E" stroke-width="2"/>
+  <polygon points="550,275 545,267 555,267" fill="#0E9F6E"/>
+
+  <rect x="440" y="275" width="220" height="40" rx="4" fill="#ffffff" stroke="#CBD5E1"/>
+  <text x="550" y="300" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E">Psychological Safety (Mediator)</text>
+
+  <line x1="550" y1="315" x2="550" y2="340" stroke="#0E9F6E" stroke-width="2"/>
+  <polygon points="550,340 545,332 555,332" fill="#0E9F6E"/>
+
+  <rect x="440" y="340" width="220" height="30" rx="4" fill="#12264F"/>
+  <text x="550" y="360" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#ffffff">Reduced Turnover Intentions</text>
+</svg>

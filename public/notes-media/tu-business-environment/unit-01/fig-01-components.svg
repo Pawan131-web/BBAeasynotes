@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">Components of Business Environment</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Internal, Task/Micro, and Broad Macro Environmental Layers</text>
+  
+  <g transform="translate(60, 120)">
+    <circle cx="340" cy="140" r="140" fill="#F1F5F9" stroke="#12264F" stroke-width="2"/>
+    <circle cx="340" cy="140" r="95" fill="#E2E8F0" stroke="#0E9F6E" stroke-width="2"/>
+    <circle cx="340" cy="140" r="50" fill="#12264F"/>
+    
+    <text x="340" y="145" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Internal Env</text>
+    <text x="340" y="100" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Micro / Task (Customers, Competitors)</text>
+    <text x="340" y="45" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#12264F" text-anchor="middle">Macro / General Environment (PESTLE Forces)</text>
+  </g>
+  <rect x="180" y="400" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="425" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Concentric Layers of Business Environment</text>
+
+</svg>

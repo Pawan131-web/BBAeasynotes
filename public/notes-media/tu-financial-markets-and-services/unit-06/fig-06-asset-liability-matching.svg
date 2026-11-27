@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Asset-Liability Matching in Pension and Insurance Funds</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Immunizing Against Interest Rate and Longevity Shocks</text>
+
+  <!-- Liabilities Side -->
+  <rect x="70" y="110" width="300" height="240" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="220" y="145" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#D9780A" text-anchor="middle">Underwritten Liabilities</text>
+  <text x="220" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Actuarial policy reserves</text>
+  <text x="220" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Future death &amp; claim payouts</text>
+  <text x="220" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Annuity life benefit streams</text>
+  <text x="220" y="270" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Long duration ($D_L \approx 15-20\text{ yrs}$)</text>
+  <text x="220" y="320" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Contractual Claim Outflows</text>
+
+  <!-- Assets Side -->
+  <rect x="430" y="110" width="300" height="240" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="580" y="145" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Investment Asset Portfolio</text>
+  <text x="580" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Long-term Government Bonds</text>
+  <text x="580" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• High-grade Corporate Debentures</text>
+  <text x="580" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Blue-chip Equity Dividends</text>
+  <text x="580" y="270" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Matched duration ($D_A = D_L$)</text>
+  <text x="580" y="320" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Predictable Cash Inflows</text>
+
+  <!-- Center Balance -->
+  <polygon points="380,230 420,230 400,270" fill="#12264F"/>
+  <text x="400" y="210" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Solvency Margin</text>
+</svg>

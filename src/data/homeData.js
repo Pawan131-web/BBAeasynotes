@@ -84,11 +84,11 @@ export const BEFORE_YOU_START_FAQS = [
     id: 5,
     qNum: "Q5",
     theme: "red",
-    tag: "Quality & Verification",
-    studentQuery: "Who prepares and verifies the study materials to ensure accuracy before exams?",
-    question: "Who prepares and verifies the study materials?",
+    tag: "Content Review",
+    studentQuery: "How are the study materials reviewed before they appear on the site?",
+    question: "How are the study materials reviewed?",
     answer:
-      "Our chapter summaries and numerical solutions are contributed and verified by high-scoring BBA seniors, college toppers, and experienced university management faculty members.",
-    highlights: ["College Toppers", "High-Scoring Seniors", "Faculty Verified Solutions"],
+      "Notes and shared resources are reviewed before they are published so students can read clean, semester-aligned materials without clutter.",
+    highlights: ["Reviewed Before Publishing", "Organized by Semester", "Free to Read"],
   },
 ];

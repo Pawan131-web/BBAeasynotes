@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#12264F" text-anchor="middle">Venture Financing Lifecycle: From Seed to IPO</text>
+  
+  <path d="M 80,380 Q 220,440 320,380 T 550,200 T 720,100" fill="none" stroke="#12264F" stroke-width="4"/>
+  
+  <!-- Valley of death label -->
+  <rect x="150" y="400" width="150" height="35" rx="6" fill="#FDE8E8" stroke="#E02424" stroke-width="1"/>
+  <text x="225" y="423" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#E02424" text-anchor="middle">Valley of Death</text>
+  
+  <!-- Stage 1 -->
+  <circle cx="120" cy="380" r="8" fill="#12264F"/>
+  <rect x="60" y="290" width="120" height="70" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="120" y="312" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#12264F" text-anchor="middle">Seed / Pre-Seed</text>
+  <text x="120" y="330" font-family="system-ui, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Bootstrapping</text>
+  <text x="120" y="347" font-family="system-ui, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">Friends &amp; Family</text>
+  
+  <!-- Stage 2 -->
+  <circle cx="320" cy="380" r="8" fill="#D9780A"/>
+  <rect x="260" y="290" width="120" height="70" rx="6" fill="#FEF08A" stroke="#D9780A" stroke-width="2"/>
+  <text x="320" y="312" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#12264F" text-anchor="middle">Early Stage</text>
+  <text x="320" y="330" font-family="system-ui, sans-serif" font-size="11" fill="#78350F" text-anchor="middle">Angel Investors</text>
+  <text x="320" y="347" font-family="system-ui, sans-serif" font-size="11" fill="#78350F" text-anchor="middle">Seed VCs / Grants</text>
+  
+  <!-- Stage 3 -->
+  <circle cx="500" cy="240" r="8" fill="#0E9F6E"/>
+  <rect x="440" y="150" width="120" height="70" rx="6" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="500" y="172" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#12264F" text-anchor="middle">Growth / Expansion</text>
+  <text x="500" y="190" font-family="system-ui, sans-serif" font-size="11" fill="#03543F" text-anchor="middle">Series A, B, C</text>
+  <text x="500" y="207" font-family="system-ui, sans-serif" font-size="11" fill="#03543F" text-anchor="middle">Venture Capital</text>
+  
+  <!-- Stage 4 -->
+  <circle cx="680" cy="115" r="8" fill="#1E429F"/>
+  <rect x="620" y="90" width="120" height="70" rx="6" fill="#E1EFFE" stroke="#12264F" stroke-width="2"/>
+  <text x="680" y="112" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#12264F" text-anchor="middle">Late / Exit</text>
+  <text x="680" y="130" font-family="system-ui, sans-serif" font-size="11" fill="#1E429F" text-anchor="middle">Private Equity</text>
+  <text x="680" y="147" font-family="system-ui, sans-serif" font-size="11" fill="#1E429F" text-anchor="middle">IPO / M&amp;A Buyout</text>
+  
+  <text x="400" y="460" font-family="system-ui, sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">Matching venture maturity milestones with appropriate capital risk profiles</text>
+</svg>

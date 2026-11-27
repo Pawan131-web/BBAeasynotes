@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="36" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Overhead Apportionment Bases Matrix</text>
+  <text x="400" y="58" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Equitable Allocation Bases for Common Factory Overhead Expenditures</text>
+
+  <!-- Row 1 -->
+  <rect x="80" y="90" width="300" height="55" rx="6" fill="#EFF6FF" stroke="#12264F"/>
+  <text x="100" y="115" font-family="sans-serif" font-size="14" font-weight="bold" fill="#12264F">Factory Rent, Rates, Taxes</text>
+  <text x="100" y="135" font-family="sans-serif" font-size="12" fill="#4B5563">Basis: Floor Area (Square Feet / Meters)</text>
+
+  <rect x="420" y="90" width="300" height="55" rx="6" fill="#EFF6FF" stroke="#12264F"/>
+  <text x="440" y="115" font-family="sans-serif" font-size="14" font-weight="bold" fill="#12264F">Canteen, Welfare Expenses</text>
+  <text x="440" y="135" font-family="sans-serif" font-size="12" fill="#4B5563">Basis: Number of Employees / Workers</text>
+
+  <!-- Row 2 -->
+  <rect x="80" y="160" width="300" height="55" rx="6" fill="#FFFBEB" stroke="#D9780A"/>
+  <text x="100" y="185" font-family="sans-serif" font-size="14" font-weight="bold" fill="#D9780A">Machinery Depreciation &amp; Repairs</text>
+  <text x="100" y="205" font-family="sans-serif" font-size="12" fill="#4B5563">Basis: Capital Asset Value of Machinery</text>
+
+  <rect x="420" y="160" width="300" height="55" rx="6" fill="#FFFBEB" stroke="#D9780A"/>
+  <text x="440" y="185" font-family="sans-serif" font-size="14" font-weight="bold" fill="#D9780A">Factory Power (Electric Motive)</text>
+  <text x="440" y="205" font-family="sans-serif" font-size="12" fill="#4B5563">Basis: Horsepower (HP) * Machine Hours</text>
+
+  <!-- Row 3 -->
+  <rect x="80" y="230" width="300" height="55" rx="6" fill="#F0FDF4" stroke="#0E9F6E"/>
+  <text x="100" y="255" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">General Factory Lighting</text>
+  <text x="100" y="275" font-family="sans-serif" font-size="12" fill="#4B5563">Basis: Number of Light Points or Floor Area</text>
+
+  <rect x="420" y="230" width="300" height="55" rx="6" fill="#F0FDF4" stroke="#0E9F6E"/>
+  <text x="440" y="255" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">Material Handling &amp; Stores</text>
+  <text x="440" y="275" font-family="sans-serif" font-size="12" fill="#4B5563">Basis: Weight or Value of Material Requisitioned</text>
+
+  <!-- Summary Base -->
+  <rect x="80" y="305" width="640" height="45" rx="6" fill="#12264F"/>
+  <text x="400" y="333" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Equitable Base Principle: Apportionment must reflect actual benefit received</text>
+</svg>

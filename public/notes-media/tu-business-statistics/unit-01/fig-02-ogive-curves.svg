@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#ffffff"/>
+  <text x="400" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Cumulative Frequency Ogives (Less-Than &amp; More-Than)</text>
+  <text x="400" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">Determining the graphical Median at the point of intersection (N = 58)</text>
+
+  <!-- Grid Lines -->
+  <g stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3">
+    <line x1="120" y1="380" x2="700" y2="380"/>
+    <line x1="120" y1="330" x2="700" y2="330"/>
+    <line x1="120" y1="280" x2="700" y2="280"/>
+    <line x1="120" y1="230" x2="700" y2="230"/>
+    <line x1="120" y1="180" x2="700" y2="180"/>
+    <line x1="120" y1="130" x2="700" y2="130"/>
+    <line x1="120" y1="80" x2="700" y2="80"/>
+  </g>
+
+  <!-- Axes -->
+  <line x1="120" y1="380" x2="700" y2="380" stroke="#1E293B" stroke-width="2"/>
+  <line x1="120" y1="380" x2="120" y2="70" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Y-Axis Labels (Cumulative Frequency CF) -->
+  <text x="105" y="384" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">0</text>
+  <text x="105" y="334" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">10</text>
+  <text x="105" y="284" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">20</text>
+  <text x="105" y="234" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">30</text>
+  <text x="105" y="184" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">40</text>
+  <text x="105" y="134" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">50</text>
+  <text x="105" y="84" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">60</text>
+  <text x="65" y="225" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F" transform="rotate(-90 65 225)">Cumulative Frequency (cf)</text>
+
+  <!-- X-Axis Labels (Class Boundaries: 20, 30, 40, 50, 60, 70) -->
+  <!-- scale: 20=180, 30=270, 40=360, 50=450, 60=540, 70=630 -->
+  <text x="180" y="402" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#334155">20</text>
+  <text x="270" y="402" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#334155">30</text>
+  <text x="360" y="402" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#334155">40</text>
+  <text x="450" y="402" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#334155">50</text>
+  <text x="540" y="402" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#334155">60</text>
+  <text x="630" y="402" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#334155">70</text>
+  <text x="405" y="430" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#12264F">Weekly Sales Boundary (NPR in '000)</text>
+
+  <!-- "Less Than" Ogive Curve: (20,0)=180,380; (30,6)=270,350; (40,20)=360,280; (50,42)=450,170; (60,54)=540,110; (70,58)=630,90 -->
+  <path d="M 180 380 Q 240 365 270 350 T 360 280 T 450 170 T 540 110 T 630 90" fill="none" stroke="#0E9F6E" stroke-width="3"/>
+  <circle cx="180" cy="380" r="4" fill="#0E9F6E"/>
+  <circle cx="270" cy="350" r="4" fill="#0E9F6E"/>
+  <circle cx="360" cy="280" r="4" fill="#0E9F6E"/>
+  <circle cx="450" cy="170" r="4" fill="#0E9F6E"/>
+  <circle cx="540" cy="110" r="4" fill="#0E9F6E"/>
+  <circle cx="630" cy="90" r="4" fill="#0E9F6E"/>
+
+  <!-- "More Than" Ogive Curve: (20,58)=180,90; (30,52)=270,120; (40,38)=360,190; (50,16)=450,300; (60,4)=540,360; (70,0)=630,380 -->
+  <path d="M 180 90 Q 240 105 270 120 T 360 190 T 450 300 T 540 360 T 630 380" fill="none" stroke="#D9780A" stroke-width="3"/>
+  <circle cx="180" cy="90" r="4" fill="#D9780A"/>
+  <circle cx="270" cy="120" r="4" fill="#D9780A"/>
+  <circle cx="360" cy="190" r="4" fill="#D9780A"/>
+  <circle cx="450" cy="300" r="4" fill="#D9780A"/>
+  <circle cx="540" cy="360" r="4" fill="#D9780A"/>
+  <circle cx="630" cy="380" r="4" fill="#D9780A"/>
+
+  <!-- Intersection Point (Median): N/2 = 29 -> y = 235, x ~ 395 (NPR 44.1k) -->
+  <line x1="120" y1="235" x2="395" y2="235" stroke="#9333EA" stroke-width="2" stroke-dasharray="4,4"/>
+  <line x1="395" y1="235" x2="395" y2="380" stroke="#9333EA" stroke-width="2" stroke-dasharray="4,4"/>
+  <circle cx="395" cy="235" r="7" fill="#9333EA" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- Median Annotations -->
+  <text x="395" y="215" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#9333EA">Intersection Point (N/2 = 29)</text>
+  <rect x="345" y="445" width="100" height="26" rx="4" fill="#FAF5FF" stroke="#C084FC"/>
+  <text x="395" y="462" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#7E22CE">Median ≈ 44.1</text>
+
+  <!-- Legend -->
+  <rect x="490" y="75" width="200" height="65" rx="4" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <line x1="500" y1="92" x2="520" y2="92" stroke="#0E9F6E" stroke-width="2.5"/>
+  <circle cx="510" cy="92" r="3" fill="#0E9F6E"/>
+  <text x="530" y="96" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#065F46">Less-Than Ogive (Ascending)</text>
+
+  <line x1="500" y1="112" x2="520" y2="112" stroke="#D9780A" stroke-width="2.5"/>
+  <circle cx="510" cy="112" r="3" fill="#D9780A"/>
+  <text x="530" y="116" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#92400E">More-Than Ogive (Descending)</text>
+
+  <line x1="500" y1="130" x2="520" y2="130" stroke="#9333EA" stroke-width="2" stroke-dasharray="2,2"/>
+  <circle cx="510" cy="130" r="3" fill="#9333EA"/>
+  <text x="530" y="133" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#6B21A8">Intersection = Median ($Q_2$)</text>
+</svg>

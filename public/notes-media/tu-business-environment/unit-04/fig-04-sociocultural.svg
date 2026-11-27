@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">The Socio-Cultural Matrix of Business</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Social Structures, Demographics, and Evolving Consumer Patterns</text>
+  
+  <g transform="translate(60, 120)">
+    <rect x="0" y="0" width="150" height="230" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect x="0" y="0" width="150" height="35" rx="8" fill="#12264F"/>
+    <text x="75" y="23" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Social Structure</text>
+    <text x="12" y="65" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Ethnic diversity</text>
+    <text x="12" y="95" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Caste evolution</text>
+    <text x="12" y="125" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Rising middle class</text>
+  </g>
+  <g transform="translate(230, 120)">
+    <rect x="0" y="0" width="150" height="230" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect x="0" y="0" width="150" height="35" rx="8" fill="#0E9F6E"/>
+    <text x="75" y="23" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Demographics</text>
+    <text x="12" y="65" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Youth dividend</text>
+    <text x="12" y="95" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Urban concentration</text>
+    <text x="12" y="125" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Out-migration</text>
+  </g>
+  <g transform="translate(400, 120)">
+    <rect x="0" y="0" width="150" height="230" rx="8" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <rect x="0" y="0" width="150" height="35" rx="8" fill="#D9780A"/>
+    <text x="75" y="23" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Family &amp; Work</text>
+    <text x="12" y="65" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Nuclear households</text>
+    <text x="12" y="95" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Dual-income homes</text>
+    <text x="12" y="125" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Remote/gig roles</text>
+  </g>
+  <g transform="translate(570, 120)">
+    <rect x="0" y="0" width="150" height="230" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect x="0" y="0" width="150" height="35" rx="8" fill="#12264F"/>
+    <text x="75" y="23" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Consumer Life</text>
+    <text x="12" y="65" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Digital purchases</text>
+    <text x="12" y="95" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Brand consciousness</text>
+    <text x="12" y="125" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Experiential spending</text>
+  </g>
+  <rect x="180" y="390" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="415" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Socio-Cultural Transformation Reshaping Commercial Markets</text>
+
+</svg>

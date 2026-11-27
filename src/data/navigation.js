@@ -9,10 +9,10 @@ export const NAV_LINKS = [
 ];
 
 export const STUDY_LINKS = [
-  { label: "Syllabus", href: "/syllabus" },
-  { label: "Library", href: "/notes" },
-  { label: "Past Questions", href: "/past-questions" },
-  { label: "Model Papers", href: "/model-papers" },
+  { label: "Syllabus", href: "/resources?type=syllabus" },
+  { label: "Library", href: "/resources?type=notes" },
+  { label: "Past Questions", href: "/resources?type=past_paper" },
+  { label: "Model Papers", href: "/resources?type=model_paper" },
   { label: "Practice Tests", href: "/practice-tests" },
 ];
 

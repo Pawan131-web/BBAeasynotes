@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Decision Tree Analysis and Expected Monetary Value (EMV)</text>
+
+  <!-- Decision Node (Square) -->
+  <rect x="80" y="210" width="40" height="40" fill="#12264F"/>
+  <text x="100" y="280" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Decision Node</text>
+
+  <!-- Branch A: Build Large Plant -->
+  <line x1="120" y1="220" x2="280" y2="150" stroke="#12264F" stroke-width="2"/>
+  <text x="190" y="170" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Large Plant</text>
+
+  <!-- Chance Node 1 (Circle) -->
+  <circle cx="300" cy="150" r="18" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+
+  <!-- High Demand from Chance Node 1 -->
+  <line x1="318" y1="140" x2="480" y2="100" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="390" y="110" font-family="Arial, sans-serif" font-size="13" fill="#0E9F6E">High Demand (p=0.6)</text>
+  <rect x="490" y="80" width="140" height="40" rx="6" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="1"/>
+  <text x="560" y="105" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Payoff: +NPR 800k</text>
+
+  <!-- Low Demand from Chance Node 1 -->
+  <line x1="318" y1="160" x2="480" y2="190" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="390" y="195" font-family="Arial, sans-serif" font-size="13" fill="#0E9F6E">Low Demand (p=0.4)</text>
+  <rect x="490" y="170" width="140" height="40" rx="6" fill="#FEF2F2" stroke="#EF4444" stroke-width="1"/>
+  <text x="560" y="195" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#EF4444" text-anchor="middle">Payoff: -NPR 200k</text>
+
+  <!-- Branch B: Build Small Plant -->
+  <line x1="120" y1="240" x2="280" y2="310" stroke="#12264F" stroke-width="2"/>
+  <text x="190" y="300" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Small Plant</text>
+
+  <!-- Chance Node 2 (Circle) -->
+  <circle cx="300" cy="310" r="18" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+
+  <!-- High Demand from Chance Node 2 -->
+  <line x1="318" y1="300" x2="480" y2="270" stroke="#12264F" stroke-width="2"/>
+  <text x="390" y="275" font-family="Arial, sans-serif" font-size="13" fill="#12264F">High Demand (p=0.6)</text>
+  <rect x="490" y="250" width="140" height="40" rx="6" fill="#EFF6FF" stroke="#12264F" stroke-width="1"/>
+  <text x="560" y="275" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Payoff: +NPR 400k</text>
+
+  <!-- Low Demand from Chance Node 2 -->
+  <line x1="318" y1="320" x2="480" y2="350" stroke="#12264F" stroke-width="2"/>
+  <text x="390" y="355" font-family="Arial, sans-serif" font-size="13" fill="#12264F">Low Demand (p=0.4)</text>
+  <rect x="490" y="330" width="140" height="40" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1"/>
+  <text x="560" y="355" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#64748B" text-anchor="middle">Payoff: +NPR 150k</text>
+
+  <!-- Bottom EMV Summary -->
+  <text x="650" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E">EMV = NPR 400,000</text>
+  <text x="650" y="315" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#12264F">EMV = NPR 300,000</text>
+</svg>

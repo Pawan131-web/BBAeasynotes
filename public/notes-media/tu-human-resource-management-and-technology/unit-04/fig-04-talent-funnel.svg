@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The Talent Acquisition Funnel: Recruitment to Selection</text>
+  
+  <polygon points="120,70 680,70 560,150 240,150" fill="#12264F"/>
+  <text x="400" y="105" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold" font-family="sans-serif">Recruitment Pool (Positive Process)</text>
+  <text x="400" y="130" text-anchor="middle" fill="#ffffff" font-size="13" font-family="sans-serif">Attracting large applicant pool via internal &amp; external channels</text>
+
+  <polygon points="240,150 560,150 480,240 320,240" fill="#0E9F6E"/>
+  <text x="400" y="185" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold" font-family="sans-serif">Selection Screening (Negative Process)</text>
+  <text x="400" y="210" text-anchor="middle" fill="#ffffff" font-size="13" font-family="sans-serif">Rejecting unsuitable candidates via tests, interviews, &amp; checks</text>
+
+  <rect x="320" y="240" width="160" height="70" rx="6" fill="#D9780A"/>
+  <text x="400" y="270" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold" font-family="sans-serif">Job Offer &amp; Hire</text>
+  <text x="400" y="295" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">Best Person-Job Fit</text>
+
+  <text x="400" y="340" text-anchor="middle" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">Objective: Eliminate False Positives and Select High-Performing Talent</text>
+</svg>

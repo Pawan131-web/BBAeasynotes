@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#12264F" text-anchor="middle">Rana Autocracy: Power Structure &amp; Administrative Hierarchy</text>
+  
+  <!-- King: Figurehead -->
+  <rect x="250" y="80" width="300" height="55" rx="8" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/>
+  <text x="400" y="105" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#64748B" text-anchor="middle">Maharajadhiraja (King)</text>
+  <text x="400" y="125" font-family="system-ui, sans-serif" font-size="12" fill="#64748B" text-anchor="middle">Titular Figurehead / Confined to Palace</text>
+  
+  <!-- Prime Minister: Absolute Sovereign -->
+  <rect x="220" y="165" width="360" height="65" rx="8" fill="#E1EFFE" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="195" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#12264F" text-anchor="middle">Shree 3 Maharaj (Rana Prime Minister)</text>
+  <text x="400" y="218" font-family="system-ui, sans-serif" font-size="13" fill="#1E429F" text-anchor="middle">Supreme Executive, Legislative &amp; Military Commander</text>
+  
+  <!-- Line of Succession -->
+  <rect x="100" y="260" width="280" height="60" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="240" y="285" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0E9F6E" text-anchor="middle">Mukhtiyar / Commander-in-Chief</text>
+  <text x="240" y="307" font-family="system-ui, sans-serif" font-size="12" fill="#03543F" text-anchor="middle">Next Senior Brother in Roll of Succession</text>
+  
+  <rect x="420" y="260" width="280" height="60" rx="8" fill="#FEF08A" stroke="#D9780A" stroke-width="2"/>
+  <text x="560" y="285" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#D9780A" text-anchor="middle">Senior Commanding Generals</text>
+  <text x="560" y="307" font-family="system-ui, sans-serif" font-size="12" fill="#92400E" text-anchor="middle">Southern, Northern, Eastern, Western Commands</text>
+  
+  <!-- Administrative Organs -->
+  <rect x="80" y="350" width="200" height="60" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="180" y="375" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#12264F" text-anchor="middle">Muluki Adda</text>
+  <text x="180" y="397" font-family="system-ui, sans-serif" font-size="12" fill="#64748B" text-anchor="middle">Central Administrative Secretariat</text>
+  
+  <rect x="300" y="350" width="200" height="60" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="400" y="375" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#12264F" text-anchor="middle">Ain Khana &amp; Kotilinga</text>
+  <text x="400" y="397" font-family="system-ui, sans-serif" font-size="12" fill="#64748B" text-anchor="middle">Legal &amp; Judicial Tribunals</text>
+  
+  <rect x="520" y="350" width="200" height="60" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="620" y="375" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#12264F" text-anchor="middle">Bada Hakim</text>
+  <text x="620" y="397" font-family="system-ui, sans-serif" font-size="12" fill="#64748B" text-anchor="middle">District Governors / Tax Collectors</text>
+  
+  <line x1="400" y1="135" x2="400" y2="165" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4"/>
+  <line x1="400" y1="230" x2="400" y2="250" stroke="#12264F" stroke-width="2"/>
+  <line x1="240" y1="250" x2="560" y2="250" stroke="#12264F" stroke-width="2"/>
+  <line x1="240" y1="250" x2="240" y2="260" stroke="#12264F" stroke-width="2"/>
+  <line x1="560" y1="250" x2="560" y2="260" stroke="#12264F" stroke-width="2"/>
+  
+  <text x="400" y="445" font-family="system-ui, sans-serif" font-size="13" fill="#6B7280" text-anchor="middle">Institutional concentration of state authority within the Rana family elite (1846 - 1951)</text>
+</svg>

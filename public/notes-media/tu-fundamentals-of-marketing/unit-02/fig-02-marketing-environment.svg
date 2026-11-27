@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The Micro and Macro Marketing Environment</text>
+  
+  <rect x="250" y="75" width="300" height="70" rx="8" fill="#12264F"/>
+  <text x="400" y="105" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold" font-family="sans-serif">The Organization &amp; Strategy</text>
+  <text x="400" y="128" text-anchor="middle" fill="#ffffff" font-size="13" font-family="sans-serif">Core Mission, Culture, &amp; R&amp;D</text>
+
+  <rect x="60" y="175" width="310" height="150" rx="8" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="215" y="205" text-anchor="middle" fill="#0E9F6E" font-size="16" font-weight="bold" font-family="sans-serif">Micro-Environment (Close to Firm)</text>
+  <text x="215" y="235" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Suppliers &amp; Intermediaries</text>
+  <text x="215" y="260" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Competitors &amp; Publics</text>
+  <text x="215" y="285" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Target Customer Markets</text>
+
+  <rect x="430" y="175" width="310" height="150" rx="8" fill="#F4F8FA" stroke="#D9780A" stroke-width="2"/>
+  <text x="585" y="205" text-anchor="middle" fill="#D9780A" font-size="16" font-weight="bold" font-family="sans-serif">Macro-Environment (Broad Forces)</text>
+  <text x="585" y="235" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Demographic &amp; Economic</text>
+  <text x="585" y="260" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Natural &amp; Technological</text>
+  <text x="585" y="285" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Political, Legal &amp; Cultural</text>
+</svg>

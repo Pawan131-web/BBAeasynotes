@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#12264F" text-anchor="middle">Major Types and Classifications of E-Commerce</text>
+  
+  <rect x="60" y="90" width="310" height="150" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="215" y="120" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0E9F6E" text-anchor="middle">B2C (Business-to-Consumer)</text>
+  <text x="215" y="145" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Online businesses selling to individuals</text>
+  <text x="215" y="168" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• High transaction volume, lower unit value</text>
+  <text x="215" y="191" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Examples: Daraz, Amazon, retail online shops</text>
+  <text x="215" y="214" font-family="system-ui, sans-serif" font-size="12" fill="#03543F" text-anchor="middle">Key driver: Convenience, choice, home delivery</text>
+  
+  <rect x="430" y="90" width="310" height="150" rx="8" fill="#E1EFFE" stroke="#12264F" stroke-width="2"/>
+  <text x="585" y="120" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#12264F" text-anchor="middle">B2B (Business-to-Business)</text>
+  <text x="585" y="145" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Businesses transacting with other businesses</text>
+  <text x="585" y="168" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Dominates total global e-commerce dollar volume</text>
+  <text x="585" y="191" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Examples: Alibaba, TradeKey, electronic EDI hubs</text>
+  <text x="585" y="214" font-family="system-ui, sans-serif" font-size="12" fill="#1E429F" text-anchor="middle">Key driver: Supply chain integration &amp; wholesale pricing</text>
+  
+  <rect x="60" y="270" width="310" height="150" rx="8" fill="#FEF08A" stroke="#D9780A" stroke-width="2"/>
+  <text x="215" y="300" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#D9780A" text-anchor="middle">C2C (Consumer-to-Consumer)</text>
+  <text x="215" y="325" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Consumers selling directly to consumers</text>
+  <text x="215" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Facilitated by market creator platforms</text>
+  <text x="215" y="371" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Examples: Hamrobazar, eBay, OLX</text>
+  <text x="215" y="394" font-family="system-ui, sans-serif" font-size="12" fill="#78350F" text-anchor="middle">Key driver: Secondhand goods &amp; peer auctions</text>
+  
+  <rect x="430" y="270" width="310" height="150" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+  <text x="585" y="300" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#64748B" text-anchor="middle">M-Commerce &amp; Social Commerce</text>
+  <text x="585" y="325" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Mobile app commerce via smartphones &amp; tablets</text>
+  <text x="585" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Transactions executed within social media platforms</text>
+  <text x="585" y="371" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Examples: In-app Pathao orders, Instagram shopping</text>
+  <text x="585" y="394" font-family="system-ui, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Key driver: Ubiquitous mobile broadband &amp; digital wallets</text>
+  
+  <text x="400" y="450" font-family="system-ui, sans-serif" font-size="13" fill="#6B7280" text-anchor="middle">Classification based on transacting parties and technology platform infrastructure</text>
+</svg>

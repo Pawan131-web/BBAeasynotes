@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="36" font-family="sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Objectives of Cost and Management Accounting</text>
+  <text x="400" y="58" font-family="sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Core Operational Goals Guiding Managerial Effectiveness</text>
+
+  <rect x="100" y="90" width="280" height="120" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="120" y="120" font-family="sans-serif" font-size="15" font-weight="bold" fill="#12264F">1. Cost Ascertainment</text>
+  <text x="120" y="145" font-family="sans-serif" font-size="13" fill="#374151">Computing accurate total cost</text>
+  <text x="120" y="165" font-family="sans-serif" font-size="13" fill="#374151">and cost per unit of products,</text>
+  <text x="120" y="185" font-family="sans-serif" font-size="13" fill="#374151">jobs, processes, or contracts.</text>
+
+  <rect x="420" y="90" width="280" height="120" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="440" y="120" font-family="sans-serif" font-size="15" font-weight="bold" fill="#D9780A">2. Cost Control &amp; Reduction</text>
+  <text x="440" y="145" font-family="sans-serif" font-size="13" fill="#374151">Setting target standards, monitoring</text>
+  <text x="440" y="165" font-family="sans-serif" font-size="13" fill="#374151">actual performance, and trimming</text>
+  <text x="440" y="185" font-family="sans-serif" font-size="13" fill="#374151">waste without compromising quality.</text>
+
+  <rect x="100" y="240" width="280" height="120" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="120" y="270" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E">3. Fixing Selling Prices</text>
+  <text x="120" y="295" font-family="sans-serif" font-size="13" fill="#374151">Providing reliable cost data</text>
+  <text x="120" y="315" font-family="sans-serif" font-size="13" fill="#374151">to establish competitive market</text>
+  <text x="120" y="335" font-family="sans-serif" font-size="13" fill="#374151">prices and profit markups.</text>
+
+  <rect x="420" y="240" width="280" height="120" rx="8" fill="#FDF2F8" stroke="#DB2777" stroke-width="2"/>
+  <text x="440" y="270" font-family="sans-serif" font-size="15" font-weight="bold" fill="#DB2777">4. Decision-Making Support</text>
+  <text x="440" y="295" font-family="sans-serif" font-size="13" fill="#374151">Assisting management in make-or-buy,</text>
+  <text x="440" y="315" font-family="sans-serif" font-size="13" fill="#374151">product discontinuation, special orders,</text>
+  <text x="440" y="335" font-family="sans-serif" font-size="13" fill="#374151">and profit planning decisions.</text>
+</svg>

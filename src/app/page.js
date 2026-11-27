@@ -1,46 +1,76 @@
-import { Suspense } from "react";
-import { getUniversities } from "@/lib/api";
 import HeroSection from "@/components/home/HeroSection";
 import UniversitySection from "@/components/home/UniversitySection";
 import StudyResourcesSection from "@/components/home/StudyResourcesSection";
 import PracticeTestsSection from "@/components/home/PracticeTestsSection";
 import BbaGlanceSection from "@/components/home/BbaGlanceSection";
 import BeforeYouStartSection from "@/components/home/BeforeYouStartSection";
-import LoadingSkeleton from "@/components/LoadingSkeleton";
+import {
+  DEFAULT_TITLE,
+  DEFAULT_DESCRIPTION,
+  resolvePageMetadata,
+} from "@/lib/metadata";
+import { getSettings, getContent } from "@/lib/api";
+import { getMergedContent } from "@/lib/content";
 
-async function HeroAndUniversities() {
-  const { data, error } = await getUniversities();
-  const universities = Array.isArray(data) ? data : [];
-
-  return (
-    <>
-      <HeroSection universities={universities} universitiesError={error} />
-      <UniversitySection universities={universities} error={error} />
-    </>
-  );
+export async function generateMetadata() {
+  return resolvePageMetadata("/", {
+    absoluteTitle: DEFAULT_TITLE,
+    description: DEFAULT_DESCRIPTION,
+  });
 }
 
-function HeroAndUniversitiesFallback() {
-  return (
-    <>
-      <HeroSection universities={[]} universitiesError={null} />
-      <section className="py-7 sm:py-10 bg-white border-b border-slate-100">
-        <LoadingSkeleton variant="marquee" count={5} />
-      </section>
-    </>
-  );
-}
+const SECTION_COMPONENTS = {
+  hero: HeroSection,
+  universities: UniversitySection,
+  studyResources: StudyResourcesSection,
+  practiceTests: PracticeTestsSection,
+  bbaGlance: BbaGlanceSection,
+  beforeYouStart: BeforeYouStartSection,
+};
 
-export default function Home() {
+export default async function Home() {
+  let items = null;
+  let content = null;
+  try {
+    const [settingsRes, contentRes] = await Promise.all([
+      getSettings(),
+      getContent(),
+    ]);
+    if (Array.isArray(settingsRes?.data?.homeSections?.items) && settingsRes.data.homeSections.items.length > 0) {
+      items = [...settingsRes.data.homeSections.items].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+    }
+    content = getMergedContent(contentRes?.data || {});
+  } catch {
+    content = getMergedContent({});
+  }
+
+  if (!content) {
+    content = getMergedContent({});
+  }
+
+  if (items) {
+    return (
+      <>
+        {items.map((item) => {
+          if (item.id === "cta" || item.visible === false) return null;
+          const Comp = SECTION_COMPONENTS[item.id];
+          if (!Comp) return null;
+          const blockContent = content[item.id];
+          return <Comp key={item.id} content={blockContent} />;
+        })}
+      </>
+    );
+  }
+
+  // Fallback to static current order
   return (
     <>
-      <Suspense fallback={<HeroAndUniversitiesFallback />}>
-        <HeroAndUniversities />
-      </Suspense>
-      <StudyResourcesSection />
-      <PracticeTestsSection />
-      <BbaGlanceSection />
-      <BeforeYouStartSection />
+      <HeroSection content={content.hero} />
+      <UniversitySection />
+      <StudyResourcesSection content={content.studyResources} />
+      <PracticeTestsSection content={content.practiceTests} />
+      <BbaGlanceSection content={content.bbaGlance} />
+      <BeforeYouStartSection content={content.beforeYouStart} />
     </>
   );
 }

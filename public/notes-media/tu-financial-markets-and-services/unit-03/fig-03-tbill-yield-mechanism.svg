@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Treasury Bill Yield Calculation Dynamics</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Bank Discount Yield (BDY) vs. Bond Equivalent Yield (BEY)</text>
+
+  <!-- Formula 1: Discount Price -->
+  <rect x="70" y="120" width="310" height="220" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="225" y="155" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Bank Discount Yield (BDY)</text>
+  <text x="225" y="195" font-family="system-ui, sans-serif" font-size="15" fill="#1F2937" text-anchor="middle">Y_d = [(F - P) / F] * (360 / t)</text>
+  <text x="225" y="235" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">• Uses Face Value (F) in denominator</text>
+  <text x="225" y="265" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">• Assumes 360-day commercial year</text>
+  <text x="225" y="305" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Understates True Return</text>
+
+  <!-- Formula 2: Investment Yield -->
+  <rect x="420" y="120" width="310" height="220" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="575" y="155" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Bond Equivalent Yield (BEY)</text>
+  <text x="575" y="195" font-family="system-ui, sans-serif" font-size="15" fill="#1F2937" text-anchor="middle">Y_be = [(F - P) / P] * (365 / t)</text>
+  <text x="575" y="235" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">• Uses Purchase Price (P) in denominator</text>
+  <text x="575" y="265" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">• Assumes 365-day calendar year</text>
+  <text x="575" y="305" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">True Annualized Investment Yield</text>
+</svg>

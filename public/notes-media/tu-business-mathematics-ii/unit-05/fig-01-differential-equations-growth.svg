@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#ffffff" />
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+  <text x="400" y="55" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">Differential Equations &amp; Market Price Dynamics</text>
+  <text x="400" y="80" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#64748b">Modeling continuous price adjustment and dynamic market stability</text>
+  <g>
+    <rect x="50" y="110" width="210" height="150" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" />
+    <text x="155.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Differential Equation Basics</text>
+    <text x="62" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Relates unknown y(t) to its derivatives dy/dt</text>
+    <text x="62" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Order: Highest derivative present (First order: dy/dt)</text>
+    <text x="62" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Degree: Power of highest derivative</text>
+    <text x="62" y="210" font-family="sans-serif" font-size="11" fill="#334155">• General solution contains constant C; Particular uses IC</text>
+  </g>
+  <g>
+    <rect x="295" y="110" width="210" height="150" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+    <text x="400.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Market Dynamics Model</text>
+    <text x="307" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Demand: Qd = a - b*P; Supply: Qs = -c + d*P</text>
+    <text x="307" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Price adjustment: dP/dt = k*(Qd - Qs)</text>
+    <text x="307" y="192" font-family="sans-serif" font-size="11" fill="#334155">• dP/dt + k(b + d)*P = k(a + c)</text>
+    <text x="307" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Intertemporal equilibrium: P* = (a + c)/(b + d)</text>
+  </g>
+  <g>
+    <rect x="540" y="110" width="210" height="150" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5" />
+    <text x="645.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Dynamic Stability</text>
+    <text x="552" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Time path: P(t) = (P0 - P*)*e^(-k(b+d)t) + P*</text>
+    <text x="552" y="174" font-family="sans-serif" font-size="11" fill="#334155">• If k(b + d) > 0: e^(-k(b+d)t) -> 0 as t -> ∞</text>
+    <text x="552" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Market is dynamically stable (converges to P*)</text>
+    <text x="552" y="210" font-family="sans-serif" font-size="11" fill="#334155">• If k(b + d) &lt; 0: Divergent explosive path</text>
+  </g>
+  <g>
+    <rect x="150" y="300" width="500" height="140" rx="8" fill="#faf5ff" stroke="#a855f7" stroke-width="1.5" />
+    <text x="400.0" y="324" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Limited &amp; Unlimited Growth Models</text>
+    <text x="162" y="346" font-family="sans-serif" font-size="11" fill="#334155">• Unlimited Growth: dy/dt = r*y -> y(t) = y0 * e^(rt) (Exponential).</text>
+    <text x="162" y="364" font-family="sans-serif" font-size="11" fill="#334155">• Limited Growth: dy/dt = r*(K - y) -> y(t) = K - (K - y0)*e^(-rt) (Asymptotic to carrying capacity K).</text>
+  </g>
+</svg>

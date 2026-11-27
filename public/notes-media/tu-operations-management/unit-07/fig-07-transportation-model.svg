@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">The Transportation Logistics Network (Sources to Destinations)</text>
+
+  <!-- Supply Sources -->
+  <g transform="translate(100, 100)">
+    <circle cx="40" cy="40" r="35" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="40" y="38" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Plant 1</text>
+    <text x="40" y="55" font-family="Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle">S1=300</text>
+
+    <circle cx="40" cy="130" r="35" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="40" y="128" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Plant 2</text>
+    <text x="40" y="145" font-family="Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle">S2=400</text>
+
+    <circle cx="40" cy="220" r="35" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="40" y="218" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Plant 3</text>
+    <text x="40" y="235" font-family="Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle">S3=500</text>
+  </g>
+
+  <!-- Destination Warehouses -->
+  <g transform="translate(620, 70)">
+    <circle cx="40" cy="40" r="30" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="40" y="38" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Market A</text>
+    <text x="40" y="53" font-family="Arial, sans-serif" font-size="11" fill="#555555" text-anchor="middle">D1=250</text>
+
+    <circle cx="40" cy="120" r="30" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="40" y="118" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Market B</text>
+    <text x="40" y="133" font-family="Arial, sans-serif" font-size="11" fill="#555555" text-anchor="middle">D2=350</text>
+
+    <circle cx="40" cy="200" r="30" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="40" y="198" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Market C</text>
+    <text x="40" y="213" font-family="Arial, sans-serif" font-size="11" fill="#555555" text-anchor="middle">D3=400</text>
+
+    <circle cx="40" cy="280" r="30" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="40" y="278" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Market D</text>
+    <text x="40" y="293" font-family="Arial, sans-serif" font-size="11" fill="#555555" text-anchor="middle">D4=200</text>
+  </g>
+
+  <!-- Transportation Routes (Arrows with cost c_ij) -->
+  <line x1="175" y1="140" x2="620" y2="110" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="175" y1="140" x2="620" y2="190" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="175" y1="230" x2="620" y2="190" stroke="#0E9F6E" stroke-width="2"/>
+  <line x1="175" y1="230" x2="620" y2="270" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="175" y1="320" x2="620" y2="270" stroke="#0E9F6E" stroke-width="2"/>
+  <line x1="175" y1="320" x2="620" y2="350" stroke="#0E9F6E" stroke-width="2"/>
+
+  <!-- Centered Objective -->
+  <rect x="260" y="380" width="280" height="45" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="1.5"/>
+  <text x="400" y="408" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Minimize Total Cost = ∑ ∑ (c_ij × x_ij)</text>
+</svg>

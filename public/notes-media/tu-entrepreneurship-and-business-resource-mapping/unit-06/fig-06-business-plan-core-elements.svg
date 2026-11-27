@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#12264F" text-anchor="middle">Structural Anatomy of a Professional Business Plan</text>
+  
+  <!-- 6 core steps in plan -->
+  <rect x="60" y="90" width="200" height="150" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="160" y="118" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0E9F6E" text-anchor="middle">1. Executive Summary</text>
+  <text x="160" y="145" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Mission &amp; vision</text>
+  <text x="160" y="165" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Core value proposition</text>
+  <text x="160" y="185" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Financial requirements</text>
+  <text x="160" y="205" font-family="system-ui, sans-serif" font-size="11" fill="#03543F" text-anchor="middle">Written last; high impact</text>
+  
+  <rect x="300" y="90" width="200" height="150" rx="8" fill="#FEF08A" stroke="#D9780A" stroke-width="2"/>
+  <text x="400" y="118" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#D9780A" text-anchor="middle">2. Company &amp; Industry</text>
+  <text x="400" y="145" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Legal structure &amp; history</text>
+  <text x="400" y="165" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Market trends &amp; growth</text>
+  <text x="400" y="185" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Competitive landscape</text>
+  <text x="400" y="205" font-family="system-ui, sans-serif" font-size="11" fill="#78350F" text-anchor="middle">Market opportunity context</text>
+  
+  <rect x="540" y="90" width="200" height="150" rx="8" fill="#E1EFFE" stroke="#12264F" stroke-width="2"/>
+  <text x="640" y="118" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#12264F" text-anchor="middle">3. Marketing Strategy</text>
+  <text x="640" y="145" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• 4 Ps / 7 Ps marketing mix</text>
+  <text x="640" y="165" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Pricing &amp; positioning</text>
+  <text x="640" y="185" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Customer acquisition</text>
+  <text x="640" y="205" font-family="system-ui, sans-serif" font-size="11" fill="#1E429F" text-anchor="middle">Sales funnel &amp; channels</text>
+  
+  <!-- Lower row -->
+  <rect x="60" y="270" width="200" height="150" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+  <text x="160" y="298" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#64748B" text-anchor="middle">4. Operations &amp; Dev</text>
+  <text x="160" y="325" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Production workflow</text>
+  <text x="160" y="345" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Supply chain &amp; vendors</text>
+  <text x="160" y="365" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Facilities &amp; equipment</text>
+  <text x="160" y="385" font-family="system-ui, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Technical execution plan</text>
+  
+  <rect x="300" y="270" width="200" height="150" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="298" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0E9F6E" text-anchor="middle">5. Management Team</text>
+  <text x="400" y="325" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Organizational chart</text>
+  <text x="400" y="345" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Founder bios &amp; equity</text>
+  <text x="400" y="365" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Advisory board &amp; board</text>
+  <text x="400" y="385" font-family="system-ui, sans-serif" font-size="11" fill="#03543F" text-anchor="middle">Human capital credibility</text>
+  
+  <rect x="540" y="270" width="200" height="150" rx="8" fill="#FEF08A" stroke="#D9780A" stroke-width="2"/>
+  <text x="640" y="298" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#D9780A" text-anchor="middle">6. Financial Projections</text>
+  <text x="640" y="325" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Pro forma Income Stmt</text>
+  <text x="640" y="345" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Cash flow &amp; Balance Sheet</text>
+  <text x="640" y="365" font-family="system-ui, sans-serif" font-size="11" fill="#12264F" text-anchor="middle">• Break-even &amp; ROI analysis</text>
+  <text x="640" y="385" font-family="system-ui, sans-serif" font-size="11" fill="#78350F" text-anchor="middle">3-5 year audited forecasts</text>
+  
+  <text x="400" y="450" font-family="system-ui, sans-serif" font-size="13" fill="#6B7280" text-anchor="middle">Essential sections required to convince institutional investors and commercial lenders</text>
+</svg>

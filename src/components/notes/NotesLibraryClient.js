@@ -1,23 +1,41 @@
 "use client";
 
-import { useState, useEffect, useCallback, useMemo } from "react";
+import { useState, useEffect, useCallback, useMemo, useRef, useTransition } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { getSubjects, isValidSlug } from "@/lib/api";
 import { SUBJECT_DOMAINS } from "@/constants/domains";
+import { UNIVERSITIES } from "@/constants/universities";
 import BookSpineFilter from "@/components/notes/BookSpineFilter";
 import NotesCard from "@/components/notes/NotesCard";
 import ErrorState from "@/components/ErrorState";
 import EmptyState from "@/components/EmptyState";
 import LoadingSkeleton from "@/components/LoadingSkeleton";
+import { trackSearchEvent } from "@/components/AnalyticsTracker";
 
-const PAGE_LIMIT = 20;
+const PAGE_LIMIT = 24;
 const SEARCH_DEBOUNCE_MS = 300;
 const ALLOWED_SORTS = new Set(["recommended", "files", "title"]);
+const UNIVERSITY_ALIASES = {
+  tu: "tribhuvan-university",
+  pu: "pokhara-university",
+  ku: "kathmandu-university",
+  "pu-east": "purbanchal-university",
+  purbanchal: "purbanchal-university",
+};
 
 function parseUniversityParam(raw) {
   if (!raw || raw === "all") return "";
   const trimmed = raw.trim().toLowerCase();
-  return isValidSlug(trimmed) ? trimmed : "";
+  const normalized = UNIVERSITY_ALIASES[trimmed] || trimmed;
+  return isValidSlug(normalized) ? normalized : "";
+}
+
+function parseProgramParam(raw, university) {
+  if (university !== "pokhara-university" && university !== "pu") return "";
+  if (!raw) return "bba-general";
+  const trimmed = raw.trim().toLowerCase();
+  if (trimmed === "bba-finance" || trimmed === "finance") return "bba-finance";
+  return "bba-general";
 }
 
 function parseSemesterParam(raw) {
@@ -81,16 +99,18 @@ function buildPageNumbers(currentPage, totalPages) {
   return output;
 }
 
-export default function NotesLibraryClient({
-  universities = [],
-  universitiesError = null,
-}) {
+export default function NotesLibraryClient({ universityCounts = {} }) {
   const router = useRouter();
   const searchParams = useSearchParams();
+  const [isPending, startTransition] = useTransition();
 
   // Derive canonical filter state directly from URL query string
   const selectedUniversity = parseUniversityParam(
     searchParams.get("university") || searchParams.get("uni"),
+  );
+  const selectedProgram = parseProgramParam(
+    searchParams.get("program"),
+    selectedUniversity,
   );
   const selectedSemester = parseSemesterParam(
     searchParams.get("semester") || searchParams.get("sem"),
@@ -107,10 +127,12 @@ export default function NotesLibraryClient({
   const currentPage = parsePageParam(searchParams.get("page"));
 
   // Local input for 300ms debounced search; stays synced when URL changes (back/reset)
+  const [prevUrlSearch, setPrevUrlSearch] = useState(urlSearch);
   const [searchInput, setSearchInput] = useState(urlSearch);
-  useEffect(() => {
+  if (prevUrlSearch !== urlSearch) {
+    setPrevUrlSearch(urlSearch);
     setSearchInput(urlSearch);
-  }, [urlSearch]);
+  }
 
   // API fetch state
   const [subjects, setSubjects] = useState([]);
@@ -118,15 +140,26 @@ export default function NotesLibraryClient({
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState(null);
   const [retryTick, setRetryTick] = useState(0);
+  const lastTrackedSearchRef = useRef("");
 
   // Helper to push updated query state to URL (preserves Back button & shareable URLs)
   const pushFilters = useCallback(
     (overrides, { scroll = false } = {}) => {
+      const nextUni =
+        overrides.university !== undefined
+          ? overrides.university
+          : selectedUniversity;
+
+      const nextProgram =
+        nextUni === "pokhara-university"
+          ? overrides.program !== undefined
+            ? overrides.program
+            : selectedProgram || "bba-general"
+          : "";
+
       const next = {
-        university:
-          overrides.university !== undefined
-            ? overrides.university
-            : selectedUniversity,
+        university: nextUni,
+        program: nextProgram,
         semester:
           overrides.semester !== undefined ? overrides.semester : selectedSemester,
         domain:
@@ -138,6 +171,7 @@ export default function NotesLibraryClient({
 
       const params = new URLSearchParams();
       if (next.university) params.set("university", next.university);
+      if (next.program) params.set("program", next.program);
       if (next.semester) params.set("semester", next.semester);
       if (next.domain) params.set("domain", next.domain);
       if (next.search && next.search.trim()) {
@@ -151,9 +185,20 @@ export default function NotesLibraryClient({
       }
 
       const qs = params.toString();
-      router.push(qs ? `/notes?${qs}` : "/notes", { scroll });
+      startTransition(() => {
+        router.replace(qs ? `/notes?${qs}` : "/notes", { scroll });
+      });
     },
-    [router, selectedUniversity, selectedSemester, selectedDomain, urlSearch, sortBy],
+    [
+      router,
+      startTransition,
+      selectedUniversity,
+      selectedProgram,
+      selectedSemester,
+      selectedDomain,
+      urlSearch,
+      sortBy,
+    ],
   );
 
   // Debounce search input by 300ms before updating URL
@@ -179,6 +224,10 @@ export default function NotesLibraryClient({
       const res = await getSubjects(
         {
           university: selectedUniversity || undefined,
+          program:
+            selectedUniversity === "pokhara-university"
+              ? selectedProgram || "bba-general"
+              : undefined,
           semester: selectedSemester || undefined,
           domain: selectedDomain || undefined,
           search: urlSearch || undefined,
@@ -196,12 +245,21 @@ export default function NotesLibraryClient({
         setError(res.error);
       } else {
         const list = Array.isArray(res.data) ? res.data : [];
+        const totalCount = typeof res.meta?.total === "number" ? res.meta.total : list.length;
         setSubjects(list);
         setMeta({
           page: res.meta?.page ?? currentPage,
           limit: res.meta?.limit ?? PAGE_LIMIT,
-          total: typeof res.meta?.total === "number" ? res.meta.total : list.length,
+          total: totalCount,
         });
+
+        if (urlSearch && urlSearch.trim().length >= 3) {
+          const q = urlSearch.trim();
+          if (lastTrackedSearchRef.current !== `${q}:${totalCount}`) {
+            lastTrackedSearchRef.current = `${q}:${totalCount}`;
+            trackSearchEvent(q, totalCount);
+          }
+        }
       }
       setIsLoading(false);
     }
@@ -213,6 +271,7 @@ export default function NotesLibraryClient({
     };
   }, [
     selectedUniversity,
+    selectedProgram,
     selectedSemester,
     selectedDomain,
     urlSearch,
@@ -223,7 +282,9 @@ export default function NotesLibraryClient({
 
   const handleResetFilters = () => {
     setSearchInput("");
-    router.push("/notes", { scroll: false });
+    startTransition(() => {
+      router.replace("/notes", { scroll: false });
+    });
   };
 
   const handleRetry = () => {
@@ -248,36 +309,58 @@ export default function NotesLibraryClient({
     Boolean(selectedDomain) ||
     Boolean(urlSearch);
 
-  const activeUniversityName = useMemo(() => {
+  // Selected University object and Empty State helper for other universities
+  const selectedUniObj = useMemo(() => {
     if (!selectedUniversity) return null;
-    const found = (Array.isArray(universities) ? universities : []).find(
-      (u) => u.slug === selectedUniversity,
-    );
-    return found?.name || selectedUniversity;
-  }, [universities, selectedUniversity]);
+    return UNIVERSITIES.find((u) => u.slug === selectedUniversity) || null;
+  }, [selectedUniversity]);
+
+  const isOnlyUniFilterActive =
+    Boolean(selectedUniversity) && !selectedSemester && !selectedDomain && !urlSearch;
+  const isUniEmpty =
+    Boolean(selectedUniversity) &&
+    selectedUniversity !== "tribhuvan-university" &&
+    selectedUniversity !== "tu" &&
+    (universityCounts[selectedUniversity] === 0 || (isOnlyUniFilterActive && subjects.length === 0));
+
+  const h1Text =
+    selectedUniversity && selectedSemester
+      ? `${selectedUniObj ? selectedUniObj.name : selectedUniversity} ${selectedUniversity === "pokhara-university" ? (selectedProgram === "bba-finance" ? "BBA Finance " : "BBA General ") : ""}Semester ${selectedSemester} Notes`
+      : selectedUniversity === "pokhara-university"
+      ? `Pokhara University ${selectedProgram === "bba-finance" ? "BBA Finance" : "BBA General"} Notes Library`
+      : "BBA Notes Library";
 
   return (
     <div className="bg-[#F8FAFC] min-h-screen py-6 sm:py-8">
+      <h1 className="sr-only">{h1Text}</h1>
       <div className="w-full px-3 sm:px-5 lg:px-6 xl:px-8">
         <div className="flex flex-col lg:flex-row items-start gap-6 xl:gap-8">
-          {/* LEFT SIDEBAR: LIVE UNIVERSITIES, STATIC SEMESTERS 1-8, DOMAINS */}
+          {/* LEFT SIDEBAR: STATIC UNIVERSITIES (WITH API SUBJECT COUNTS), SEMESTERS 1-8, DOMAINS */}
           <BookSpineFilter
-            universities={universities}
-            universitiesError={universitiesError}
+            universityCounts={universityCounts}
             searchInput={searchInput}
             onSearchChange={setSearchInput}
             sortBy={sortBy}
             onSortChange={(nextSort) => pushFilters({ sort: nextSort, page: 1 })}
             totalResultsCount={error ? undefined : totalCount}
-            isLoadingResults={isLoading}
+            isLoadingResults={isLoading || isPending}
             selectedUniversity={selectedUniversity}
             onSelectUniversity={(uniSlug) =>
               pushFilters({ university: uniSlug, page: 1 })
             }
+            selectedProgram={selectedProgram}
+            onSelectProgram={(prog) =>
+              pushFilters({ program: prog, page: 1 })
+            }
             selectedSemester={selectedSemester}
             onSelectSemester={(sem) => pushFilters({ semester: sem, page: 1 })}
-            onSelectUniversityAndSemester={(uniSlug, sem) =>
-              pushFilters({ university: uniSlug, semester: sem, page: 1 })
+            onSelectUniversityAndSemester={(uniSlug, sem, prog) =>
+              pushFilters({
+                university: uniSlug,
+                semester: sem,
+                ...(prog !== undefined ? { program: prog } : {}),
+                page: 1,
+              })
             }
             selectedDomain={selectedDomain}
             onSelectDomain={(dom) => pushFilters({ domain: dom, page: 1 })}
@@ -286,82 +369,66 @@ export default function NotesLibraryClient({
 
           {/* RIGHT MAIN CONTENT AREA */}
           <div className="flex-1 w-full min-w-0">
-            {/* Library Results Header */}
-            <div className="mb-5 flex flex-wrap items-center justify-between gap-2 px-1">
-              <div>
-                <h1 className="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">
-                  Study Library
-                </h1>
-                <p className="text-xs sm:text-sm text-slate-500 mt-0.5 font-medium">
-                  {isLoading
-                    ? "Loading subjects..."
-                    : error
-                    ? "Unable to load subjects"
-                    : `${totalCount} subjects`}
-                </p>
-              </div>
-
-              {hasActiveFilters && (
-                <div className="flex flex-wrap items-center gap-1.5">
-                  {activeUniversityName && (
-                    <span className="px-2.5 py-1 rounded-full bg-white border border-slate-200 text-xs font-semibold text-slate-700">
-                      {activeUniversityName}
-                    </span>
-                  )}
-                  {selectedSemester && (
-                    <span className="px-2.5 py-1 rounded-full bg-white border border-slate-200 text-xs font-semibold text-slate-700">
-                      Semester {selectedSemester}
-                    </span>
-                  )}
-                  {selectedDomain && (
-                    <span className="px-2.5 py-1 rounded-full bg-white border border-slate-200 text-xs font-semibold text-slate-700">
-                      {selectedDomain}
-                    </span>
-                  )}
-                  {urlSearch && (
-                    <span className="px-2.5 py-1 rounded-full bg-white border border-slate-200 text-xs font-semibold text-slate-700">
-                      &ldquo;{urlSearch}&rdquo;
-                    </span>
-                  )}
-                </div>
-              )}
-            </div>
-
             {/* Loading / Error / Empty / Subject Grid */}
-            {isLoading ? (
+            {isLoading && subjects.length === 0 ? (
               <LoadingSkeleton variant="books" count={8} />
-            ) : error ? (
+            ) : error && subjects.length === 0 ? (
               <ErrorState
                 title="Could not load subjects"
                 message={error}
                 onRetry={handleRetry}
               />
             ) : subjects.length === 0 ? (
-              <EmptyState
-                title="No subjects found"
-                message={
-                  hasActiveFilters
-                    ? "No published subjects match your current filters. Try adjusting or resetting your filters."
-                    : "Published subjects will appear here once added."
-                }
-                action={
-                  hasActiveFilters ? (
+              isUniEmpty ? (
+                <EmptyState
+                  title={`Subjects for ${selectedUniObj ? selectedUniObj.name : "this university"} are not available yet. They will be added soon.`}
+                  message="Official study notes, chapter outlines, and academic resources are currently available for Tribhuvan University (TU). Subjects for other universities will be added soon."
+                  action={
                     <button
                       type="button"
-                      onClick={handleResetFilters}
+                      onClick={() => pushFilters({ university: "tribhuvan-university", page: 1 })}
                       className="px-5 py-2.5 bg-yellow text-navy font-bold text-xs rounded-xl hover:bg-[#ffc642] transition-colors shadow-xs cursor-pointer inline-flex items-center gap-1.5"
                     >
-                      <span>Show All Subjects</span>
-                      <span>↺</span>
+                      <span>View Tribhuvan University</span>
+                      <span aria-hidden="true">&rarr;</span>
                     </button>
-                  ) : null
-                }
-              />
+                  }
+                />
+              ) : (
+                <EmptyState
+                  title="No subjects found"
+                  message={
+                    hasActiveFilters
+                      ? "No published subjects match your current filters. Try adjusting or resetting your filters."
+                      : "Published subjects will appear here once added."
+                  }
+                  action={
+                    hasActiveFilters ? (
+                      <button
+                        type="button"
+                        onClick={handleResetFilters}
+                        className="px-5 py-2.5 bg-yellow text-navy font-bold text-xs rounded-xl hover:bg-[#ffc642] transition-colors shadow-xs cursor-pointer inline-flex items-center gap-1.5"
+                      >
+                        <span>Show All Subjects</span>
+                        <span>↺</span>
+                      </button>
+                    ) : null
+                  }
+                />
+              )
             ) : (
-              <>
+              <div
+                className={`transition-opacity duration-200 ${
+                  isPending || isLoading ? "opacity-60 pointer-events-none" : "opacity-100"
+                }`}
+              >
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 sm:gap-7">
-                  {subjects.map((subject) => (
-                    <NotesCard key={subject.id ?? subject.slug} subject={subject} />
+                  {subjects.map((subject, idx) => (
+                    <NotesCard
+                      key={subject.id ?? subject.slug}
+                      subject={subject}
+                      priority={idx < 3}
+                    />
                   ))}
                 </div>
 
@@ -417,7 +484,7 @@ export default function NotesLibraryClient({
                     </button>
                   </nav>
                 )}
-              </>
+              </div>
             )}
           </div>
         </div>

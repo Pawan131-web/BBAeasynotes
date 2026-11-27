@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <text x="400" y="32" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Structure of a Confidence Interval and Margin of Error</text>
+  <text x="400" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">Point estimate centered with symmetric confidence bounds: Lower Limit to Upper Limit</text>
+  
+  <!-- Bell Curve Background -->
+  <path d="M 100 280 C 220 280, 280 260, 340 180 C 370 140, 390 120, 400 120 C 410 120, 430 140, 460 180 C 520 260, 580 280, 700 280" fill="none" stroke="#CBD5E1" stroke-width="2"/>
+  
+  <!-- Shaded 95% Confidence Region -->
+  <path d="M 220 270 C 270 265, 330 200, 400 120 C 470 200, 530 265, 580 270 L 580 280 L 220 280 Z" fill="#EEF2F6" opacity="0.8"/>
+  
+  <!-- Center Line (Point Estimate) -->
+  <line x1="400" y1="110" x2="400" y2="300" stroke="#12264F" stroke-width="3" stroke-dasharray="4 4"/>
+  <circle cx="400" cy="300" r="6" fill="#12264F"/>
+  <text x="400" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#12264F">Point Estimate (x̄ or p̂)</text>
+  <text x="400" y="345" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#64748B">Sample Mean / Sample Proportion</text>
+
+  <!-- Left Bound (LCL) -->
+  <line x1="220" y1="180" x2="220" y2="300" stroke="#D9780A" stroke-width="2.5"/>
+  <circle cx="220" cy="300" r="5" fill="#D9780A"/>
+  <text x="220" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#D9780A">Lower Limit (LCL)</text>
+  <text x="220" y="345" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#64748B">x̄ - Z·(σ/√n)</text>
+
+  <!-- Right Bound (UCL) -->
+  <line x1="580" y1="180" x2="580" y2="300" stroke="#0E9F6E" stroke-width="2.5"/>
+  <circle cx="580" cy="300" r="5" fill="#0E9F6E"/>
+  <text x="580" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E">Upper Limit (UCL)</text>
+  <text x="580" y="345" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#64748B">x̄ + Z·(σ/√n)</text>
+
+  <!-- Margin of Error Arrows -->
+  <line x1="225" y1="230" x2="395" y2="230" stroke="#D9780A" stroke-width="2" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="310" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#D9780A">Margin of Error (E)</text>
+
+  <line x1="405" y1="230" x2="575" y2="230" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="490" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E">Margin of Error (E)</text>
+
+  <!-- Summary Box -->
+  <rect x="120" y="375" width="560" height="60" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="400" y="398" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Confidence Interval = Point Estimate ± Margin of Error (E)</text>
+  <text x="400" y="420" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#4B5563">Critical Z-Values: 90% = 1.645 | 95% = 1.96 | 99% = 2.576</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">Max Weber's Typology of Authority</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Comparing Traditional, Charismatic, and Rational-Legal Systems</text>
+  
+  <g transform="translate(60, 130)">
+    <rect x="0" y="0" width="200" height="260" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect x="0" y="0" width="200" height="40" rx="8" fill="#12264F"/>
+    <text x="100" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Traditional Authority</text>
+    <text x="15" y="70" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#12264F">Root: Heredity &amp; Custom</text>
+    <text x="15" y="100" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• "It has always been so"</text>
+    <text x="15" y="125" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Dynastic monarchs</text>
+    <text x="15" y="150" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Family patriarchs</text>
+    <text x="15" y="190" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#D9780A">Business Context:</text>
+    <text x="15" y="215" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Family-owned businesses</text>
+    <text x="15" y="235" font-family="system-ui, sans-serif" font-size="12" fill="#475569">where elder holds reign.</text>
+  </g>
+  <g transform="translate(300, 130)">
+    <rect x="0" y="0" width="200" height="260" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect x="0" y="0" width="200" height="40" rx="8" fill="#0E9F6E"/>
+    <text x="100" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Charismatic Authority</text>
+    <text x="15" y="70" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#0E9F6E">Root: Personal Magnetism</text>
+    <text x="15" y="100" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Exceptional qualities</text>
+    <text x="15" y="125" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Revolutionary drive</text>
+    <text x="15" y="150" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Unstable succession</text>
+    <text x="15" y="190" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#0E9F6E">Business Context:</text>
+    <text x="15" y="215" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Visionary startup founders</text>
+    <text x="15" y="235" font-family="system-ui, sans-serif" font-size="12" fill="#475569">(Steve Jobs, Elon Musk).</text>
+  </g>
+  <g transform="translate(540, 130)">
+    <rect x="0" y="0" width="200" height="260" rx="8" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <rect x="0" y="0" width="200" height="40" rx="8" fill="#D9780A"/>
+    <text x="100" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Rational-Legal Authority</text>
+    <text x="15" y="70" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#D9780A">Root: Enacted Rules &amp; Law</text>
+    <text x="15" y="100" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Position over person</text>
+    <text x="15" y="125" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Codified procedures</text>
+    <text x="15" y="150" font-family="system-ui, sans-serif" font-size="13" fill="#334155">• Meritocratic order</text>
+    <text x="15" y="190" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#12264F">Business Context:</text>
+    <text x="15" y="215" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Modern joint-stock corps,</text>
+    <text x="15" y="235" font-family="system-ui, sans-serif" font-size="12" fill="#475569">banks, civil services.</text>
+  </g>
+  <rect x="180" y="420" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="445" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Max Weber's Tripartite Typology of Legitimate Domination</text>
+
+</svg>

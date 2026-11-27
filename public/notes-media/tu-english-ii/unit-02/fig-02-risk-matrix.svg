@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#ffffff" />
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+  <text x="400" y="55" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">Risk Assessment &amp; Environmental Management Framework</text>
+  <text x="400" y="80" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#64748b">Evaluating industrial risk likelihood, operational severity, and sustainability</text>
+  <g>
+    <rect x="50" y="110" width="210" height="150" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+    <text x="155.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Hazard Identification</text>
+    <text x="62" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Physical factory hazards &amp; machinery</text>
+    <text x="62" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Chemical effluents &amp; toxic emissions</text>
+    <text x="62" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Supply chain disruption risks</text>
+    <text x="62" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Regulatory non-compliance liabilities</text>
+  </g>
+  <g>
+    <rect x="295" y="110" width="210" height="150" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+    <text x="400.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Risk Matrix Evaluation</text>
+    <text x="307" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Likelihood (1 to 5) vs Impact (1 to 5)</text>
+    <text x="307" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Low Risk (Green): Standard monitoring</text>
+    <text x="307" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Moderate Risk (Yellow): Mitigation plans</text>
+    <text x="307" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Critical Risk (Red): Immediate shutdown</text>
+  </g>
+  <g>
+    <rect x="540" y="110" width="210" height="150" rx="8" fill="#faf5ff" stroke="#9333ea" stroke-width="1.5" />
+    <text x="645.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Environmental Mitigation</text>
+    <text x="552" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Adoption of circular economy loops</text>
+    <text x="552" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Renewable energy &amp; carbon offsets</text>
+    <text x="552" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Waste minimization &amp; zero effluent</text>
+    <text x="552" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Transparent corporate ESG disclosures</text>
+  </g>
+  <g>
+    <rect x="150" y="300" width="500" height="140" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+    <text x="400.0" y="324" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Crisis Communication Standards</text>
+    <text x="162" y="346" font-family="sans-serif" font-size="11" fill="#334155">• Timely transparency: Never conceal industrial environmental failures.</text>
+    <text x="162" y="364" font-family="sans-serif" font-size="11" fill="#334155">• Empathy &amp; factual updates: Address affected communities directly.</text>
+    <text x="162" y="382" font-family="sans-serif" font-size="11" fill="#334155">• Corrective action plan: Outline concrete timelines for environmental remediation.</text>
+  </g>
+</svg>

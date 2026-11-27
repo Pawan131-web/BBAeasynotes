@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">Evolution of Marketing Management Orientations</text>
+  
+  <rect x="40" y="75" width="130" height="220" rx="6" fill="#F4F8FA" stroke="#555555" stroke-width="1.5"/>
+  <text x="105" y="105" text-anchor="middle" fill="#555555" font-size="14" font-weight="bold" font-family="sans-serif">Production</text>
+  <text x="105" y="145" text-anchor="middle" fill="#12264F" font-size="12" font-family="sans-serif">Focus on high</text>
+  <text x="105" y="165" text-anchor="middle" fill="#12264F" font-size="12" font-family="sans-serif">production &amp;</text>
+  <text x="105" y="185" text-anchor="middle" fill="#12264F" font-size="12" font-family="sans-serif">low cost</text>
+  <text x="105" y="260" text-anchor="middle" fill="#555555" font-size="11" font-weight="bold" font-family="sans-serif">Supply &lt; Demand</text>
+
+  <rect x="190" y="75" width="130" height="220" rx="6" fill="#F4F8FA" stroke="#555555" stroke-width="1.5"/>
+  <text x="255" y="105" text-anchor="middle" fill="#555555" font-size="14" font-weight="bold" font-family="sans-serif">Product</text>
+  <text x="255" y="145" text-anchor="middle" fill="#12264F" font-size="12" font-family="sans-serif">Focus on best</text>
+  <text x="255" y="165" text-anchor="middle" fill="#12264F" font-size="12" font-family="sans-serif">quality, features</text>
+  <text x="255" y="185" text-anchor="middle" fill="#12264F" font-size="12" font-family="sans-serif">&amp; performance</text>
+  <text x="255" y="260" text-anchor="middle" fill="#555555" font-size="11" font-weight="bold" font-family="sans-serif">Risk: Myopia</text>
+
+  <rect x="340" y="75" width="130" height="220" rx="6" fill="#F4F8FA" stroke="#D9780A" stroke-width="1.5"/>
+  <text x="405" y="105" text-anchor="middle" fill="#D9780A" font-size="14" font-weight="bold" font-family="sans-serif">Selling</text>
+  <text x="405" y="145" text-anchor="middle" fill="#12264F" font-size="12" font-family="sans-serif">Aggressive</text>
+  <text x="405" y="165" text-anchor="middle" fill="#12264F" font-size="12" font-family="sans-serif">promotional &amp;</text>
+  <text x="405" y="185" text-anchor="middle" fill="#12264F" font-size="12" font-family="sans-serif">selling push</text>
+  <text x="405" y="260" text-anchor="middle" fill="#D9780A" font-size="11" font-weight="bold" font-family="sans-serif">Inside-Out</text>
+
+  <rect x="490" y="75" width="130" height="220" rx="6" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="555" y="105" text-anchor="middle" fill="#0E9F6E" font-size="14" font-weight="bold" font-family="sans-serif">Marketing</text>
+  <text x="555" y="145" text-anchor="middle" fill="#12264F" font-size="12" font-family="sans-serif">Understand</text>
+  <text x="555" y="165" text-anchor="middle" fill="#12264F" font-size="12" font-family="sans-serif">target needs &amp;</text>
+  <text x="555" y="185" text-anchor="middle" fill="#12264F" font-size="12" font-family="sans-serif">deliver value</text>
+  <text x="555" y="260" text-anchor="middle" fill="#0E9F6E" font-size="11" font-weight="bold" font-family="sans-serif">Outside-In</text>
+
+  <rect x="640" y="75" width="130" height="220" rx="6" fill="#12264F"/>
+  <text x="705" y="105" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold" font-family="sans-serif">Societal</text>
+  <text x="705" y="145" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">Balance company</text>
+  <text x="705" y="165" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">profit, consumer</text>
+  <text x="705" y="185" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif">&amp; society</text>
+  <text x="705" y="260" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold" font-family="sans-serif">Sustainability</text>
+</svg>

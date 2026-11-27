@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#FFFFFF"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F">Comparative Organizational Architectures</text>
+  <rect x="30" y="70" width="350" height="320" rx="8" fill="#F8F9FA" stroke="#12264F" stroke-width="2"/>
+  <text x="205" y="100" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#12264F">Tall Structure</text>
+  <rect x="165" y="120" width="80" height="30" rx="4" fill="#12264F"/>
+  <text x="205" y="140" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Executive</text>
+  <line x1="205" y1="150" x2="205" y2="170" stroke="#12264F" stroke-width="2"/>
+  <rect x="135" y="170" width="60" height="26" rx="4" fill="#0E9F6E"/>
+  <rect x="215" y="170" width="60" height="26" rx="4" fill="#0E9F6E"/>
+  <text x="165" y="188" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">VP</text>
+  <text x="245" y="188" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">VP</text>
+  <line x1="165" y1="196" x2="165" y2="215" stroke="#12264F" stroke-width="1.5"/>
+  <line x1="245" y1="196" x2="245" y2="215" stroke="#12264F" stroke-width="1.5"/>
+  <rect x="110" y="215" width="50" height="24" rx="4" fill="#D9780A"/>
+  <rect x="170" y="215" width="50" height="24" rx="4" fill="#D9780A"/>
+  <rect x="230" y="215" width="50" height="24" rx="4" fill="#D9780A"/>
+  <rect x="290" y="215" width="50" height="24" rx="4" fill="#D9780A"/>
+  <text x="135" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Mgr</text>
+  <text x="195" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Mgr</text>
+  <text x="255" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Mgr</text>
+  <text x="315" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Mgr</text>
+  <text x="205" y="280" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#12264F">• Narrow span of management</text>
+  <text x="205" y="305" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#12264F">• Multiple hierarchical tiers</text>
+  <text x="205" y="330" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#12264F">• Slower vertical communication</text>
+  <text x="205" y="355" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#12264F">• Higher managerial overhead</text>
+  <rect x="420" y="70" width="350" height="320" rx="8" fill="#F8F9FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="595" y="100" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#0E9F6E">Flat Structure</text>
+  <rect x="555" y="120" width="80" height="30" rx="4" fill="#12264F"/>
+  <text x="595" y="140" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Executive</text>
+  <line x1="595" y1="150" x2="595" y2="185" stroke="#0E9F6E" stroke-width="2"/>
+  <line x1="455" y1="185" x2="735" y2="185" stroke="#0E9F6E" stroke-width="2"/>
+  <rect x="440" y="200" width="50" height="30" rx="4" fill="#0E9F6E"/>
+  <rect x="500" y="200" width="50" height="30" rx="4" fill="#0E9F6E"/>
+  <rect x="560" y="200" width="50" height="30" rx="4" fill="#0E9F6E"/>
+  <rect x="620" y="200" width="50" height="30" rx="4" fill="#0E9F6E"/>
+  <rect x="680" y="200" width="50" height="30" rx="4" fill="#0E9F6E"/>
+  <text x="465" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Lead</text>
+  <text x="525" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Lead</text>
+  <text x="585" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Lead</text>
+  <text x="645" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Lead</text>
+  <text x="705" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#FFFFFF">Lead</text>
+  <text x="595" y="280" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#12264F">• Wide span of management</text>
+  <text x="595" y="305" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#12264F">• Minimal administrative layers</text>
+  <text x="595" y="330" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#12264F">• Rapid decision flow &amp; autonomy</text>
+  <text x="595" y="355" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#12264F">• Risk of supervisory overload</text>
+  <text x="400" y="425" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#12264F">Figure 5.1: Structural differentiation comparing vertical layers and spans of control</text>
+</svg>

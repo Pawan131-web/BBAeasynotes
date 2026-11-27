@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Customer Relationship Management (CRM) Lifecycle</text>
+
+  <!-- Circular Loop Cycle -->
+  <g transform="translate(100, 90)">
+    <!-- Stage 1 -->
+    <rect x="0" y="20" width="170" height="110" rx="10" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="85" y="55" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">1. Acquisition</text>
+    <text x="15" y="85" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Lead generation</text>
+    <text x="15" y="110" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Target campaigns</text>
+
+    <!-- Arrow 1 to 2 -->
+    <path d="M 170 75 L 230 75" stroke="#12264F" stroke-width="3"/>
+
+    <!-- Stage 2 -->
+    <rect x="230" y="20" width="170" height="110" rx="10" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="315" y="55" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">2. Service &amp; Support</text>
+    <text x="245" y="85" font-family="Arial, sans-serif" font-size="13" fill="#333333">• 24/7 call centers</text>
+    <text x="245" y="110" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Helpdesk ticketing</text>
+
+    <!-- Arrow 2 to 3 -->
+    <path d="M 400 75 L 460 75" stroke="#12264F" stroke-width="3"/>
+
+    <!-- Stage 3 -->
+    <rect x="460" y="20" width="170" height="110" rx="10" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+    <text x="545" y="55" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#D9780A" text-anchor="middle">3. Retention</text>
+    <text x="475" y="85" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Loyalty rewards</text>
+    <text x="475" y="110" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Churn prevention</text>
+
+    <!-- Down to Stage 4 -->
+    <path d="M 545 130 L 545 190" stroke="#12264F" stroke-width="3"/>
+
+    <!-- Stage 4: Expansion / Cross-Sell -->
+    <rect x="230" y="190" width="370" height="80" rx="10" fill="#F3E8FF" stroke="#7E22CE" stroke-width="2"/>
+    <text x="415" y="225" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#7E22CE" text-anchor="middle">4. Customer Growth &amp; Maximization</text>
+    <text x="415" y="250" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">Cross-selling complementary products • Up-selling premium services</text>
+  </g>
+
+  <text x="400" y="410" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Goal: Maximize Customer Lifetime Value (CLV) and eliminate customer churn</text>
+</svg>

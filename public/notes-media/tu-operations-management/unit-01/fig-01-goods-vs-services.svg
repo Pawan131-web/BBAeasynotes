@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">The Goods vs. Services Operations Continuum</text>
+  
+  <!-- Left Side: Pure Goods -->
+  <rect x="50" y="90" width="320" height="300" rx="12" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="210" y="125" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Manufactured Goods</text>
+  <line x1="80" y1="140" x2="340" y2="140" stroke="#0E9F6E" stroke-width="1"/>
+  <text x="80" y="175" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Tangible physical output</text>
+  <text x="80" y="210" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Can be stored in inventory</text>
+  <text x="80" y="245" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Low direct customer contact</text>
+  <text x="80" y="280" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Standardized &amp; automated</text>
+  <text x="80" y="315" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Quality measured objectively</text>
+  <text x="80" y="350" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Example: Cement, Automobiles</text>
+
+  <!-- Right Side: Pure Services -->
+  <rect x="430" y="90" width="320" height="300" rx="12" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="590" y="125" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#12264F" text-anchor="middle">Service Operations</text>
+  <line x1="460" y1="140" x2="720" y2="140" stroke="#12264F" stroke-width="1"/>
+  <text x="460" y="175" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Intangible, experiential output</text>
+  <text x="460" y="210" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Perishable (cannot be inventoried)</text>
+  <text x="460" y="245" font-family="Arial, sans-serif" font-size="14" fill="#333333">• High direct customer contact</text>
+  <text x="460" y="280" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Customized &amp; labor-intensive</text>
+  <text x="460" y="315" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Quality evaluated subjectively</text>
+  <text x="460" y="350" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Example: Healthcare, Banking</text>
+
+  <!-- Center Arrow -->
+  <path d="M 375 240 L 425 240" stroke="#D9780A" stroke-width="4"/>
+  <text x="400" y="225" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">vs.</text>
+</svg>

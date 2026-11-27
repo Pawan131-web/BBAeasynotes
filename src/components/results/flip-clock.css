@@ -1,0 +1,289 @@
+/* flip-clock.css */
+/* Authentic Retro Split-Flap Mechanical Flip Clock */
+
+.flip-clock-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  user-select: none;
+}
+
+@media (min-width: 640px) {
+  .flip-clock-container {
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .flip-clock-container {
+    gap: 28px;
+  }
+}
+
+/* Individual Card Unit (Houses two digits side-by-side) */
+.flip-card-unit {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 110px;
+  height: 125px;
+  background-color: #17181d;
+  border-radius: 16px;
+  box-shadow: 
+    0 24px 50px -10px rgba(0, 0, 0, 0.95),
+    0 0 0 1px rgba(255, 255, 255, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+  perspective: 1000px;
+}
+
+@media (min-width: 640px) {
+  .flip-card-unit {
+    width: 165px;
+    height: 190px;
+    border-radius: 24px;
+    gap: 4px;
+  }
+}
+
+@media (min-width: 768px) {
+  .flip-card-unit {
+    width: 205px;
+    height: 235px;
+    border-radius: 28px;
+    gap: 6px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .flip-card-unit {
+    width: 235px;
+    height: 270px;
+    border-radius: 32px;
+    gap: 8px;
+  }
+}
+
+/* Single Digit Slot inside the card */
+.flip-digit-slot {
+  position: relative;
+  width: 48%;
+  height: 100%;
+  perspective: 1000px;
+  transform-style: preserve-3d;
+}
+
+/* Physical Half Leaf (Top or Bottom) */
+.flip-half {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 50%;
+  overflow: hidden;
+  background-color: #17181d;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.flip-half.top {
+  top: 0;
+  transform-origin: 50% 100%;
+  border-bottom: 0.5px solid rgba(0, 0, 0, 0.8);
+}
+
+.flip-half.bottom {
+  top: 50%;
+  transform-origin: 50% 0%;
+  border-top: 0.5px solid rgba(255, 255, 255, 0.04);
+}
+
+/* Internal Character Wrapper: 200% height for pixel-perfect continuous typography */
+.flip-char-wrapper {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 200%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.flip-char-wrapper.top {
+  top: 0;
+}
+
+.flip-char-wrapper.bottom {
+  top: -100%;
+}
+
+/* Stark Bold White Typography matching Pinterest video */
+.flip-char {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  font-size: 78px;
+  transform: translateY(-1px);
+}
+
+@media (min-width: 640px) {
+  .flip-char {
+    font-size: 118px;
+  }
+}
+
+@media (min-width: 768px) {
+  .flip-char {
+    font-size: 148px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .flip-char {
+    font-size: 172px;
+  }
+}
+
+/* Ambient Halves Lighting */
+.flip-half-gradient.top {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06) 0%, rgba(0, 0, 0, 0.15) 100%);
+  pointer-events: none;
+}
+
+.flip-half-gradient.bottom {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, rgba(255, 255, 255, 0.02) 100%);
+  pointer-events: none;
+}
+
+/* Mechanical Page-Drop Animations */
+.flip-fold {
+  animation: flapFoldDown 0.12s cubic-bezier(0.4, 0, 0.7, 1) forwards;
+}
+
+.flip-unfold {
+  animation: flapUnfoldDown 0.14s 0.10s cubic-bezier(0.3, 1, 0.6, 1) forwards;
+  transform: rotateX(90deg);
+}
+
+@keyframes flapFoldDown {
+  0% {
+    transform: rotateX(0deg);
+  }
+  100% {
+    transform: rotateX(-90deg);
+  }
+}
+
+@keyframes flapUnfoldDown {
+  0% {
+    transform: rotateX(90deg);
+  }
+  100% {
+    transform: rotateX(0deg);
+  }
+}
+
+/* Falling Page Shadow Gradients */
+.flip-fold-shadow {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.85) 100%);
+  opacity: 0;
+  pointer-events: none;
+  animation: foldShadowAnim 0.12s cubic-bezier(0.4, 0, 0.7, 1) forwards;
+}
+
+.flip-unfold-shadow {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.85) 0%, transparent 100%);
+  opacity: 1;
+  pointer-events: none;
+  animation: unfoldShadowAnim 0.14s 0.10s cubic-bezier(0.3, 1, 0.6, 1) forwards;
+}
+
+@keyframes foldShadowAnim {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0.85;
+  }
+}
+
+@keyframes unfoldShadowAnim {
+  0% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Center Horizontal Slit / Axle Crease across the entire card */
+.flip-card-crease {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #000000;
+  transform: translateY(-50%);
+  z-index: 40;
+  pointer-events: none;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+
+@media (min-width: 640px) {
+  .flip-card-crease {
+    height: 3px;
+  }
+}
+
+/* Outer Axle Notches on left and right edge of each card */
+.flip-card-crease::before,
+.flip-card-crease::after {
+  content: "";
+  position: absolute;
+  top: -5px;
+  width: 5px;
+  height: 12px;
+  background: #000000;
+  z-index: 45;
+}
+
+.flip-card-crease::before {
+  left: 0;
+  border-top-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+}
+
+.flip-card-crease::after {
+  right: 0;
+  border-top-left-radius: 3px;
+  border-bottom-left-radius: 3px;
+}
+
+/* Accessibility: graceful fallback when user prefers reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .flip-fold,
+  .flip-unfold,
+  .flip-fold-shadow,
+  .flip-unfold-shadow {
+    animation: none !important;
+    transform: none !important;
+    opacity: 0 !important;
+  }
+}

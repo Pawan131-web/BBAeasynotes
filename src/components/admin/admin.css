@@ -1,0 +1,256 @@
+/* src/components/admin/admin.css */
+/* Executive Design System for BBA Easy Notes Admin */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+.admin-root {
+  --admin-font: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+
+  /* Executive Brand Palette - Clean Modern SaaS with Warm Coral/Orange Accent */
+  --admin-navy: #0F172A;
+  --admin-deep-navy: #FFFFFF;
+  --admin-primary: #EA580C;
+  --admin-primary-hover: #C2410C;
+  --admin-primary-active: #9A3412;
+  --admin-primary-subtle: #FFF7ED;
+  --admin-primary-text: #FFFFFF;
+
+  --admin-gold: #F59E0B;
+  --admin-gold-hover: #D97706;
+  --admin-gold-subtle: #FEF3C7;
+  --admin-accent: #EA580C;
+  --admin-accent-hover: #C2410C;
+  --admin-accent-subtle: #FFF7ED;
+  --admin-accent-text: #EA580C;
+
+  /* Surfaces & Canvas (Crisp white on soft slate-50 background) */
+  --admin-bg-page: #F8FAFC;
+  --admin-bg-surface: #FFFFFF;
+  --admin-bg-surface-hover: #F8FAFC;
+  --admin-bg-subtle: #F1F5F9;
+  --admin-bg-muted: #E2E8F0;
+
+  /* Sidebar Specific Tokens */
+  --admin-sidebar-bg: #FFFFFF;
+  --admin-sidebar-border: #E2E8F0;
+  --admin-sidebar-text: #475569;
+  --admin-sidebar-text-hover: #0F172A;
+  --admin-sidebar-item-active-bg: #FFF7ED;
+  --admin-sidebar-item-active-text: #EA580C;
+
+  /* Borders & Dividers */
+  --admin-border: #E2E8F0;
+  --admin-border-subtle: #F1F5F9;
+  --admin-border-hover: #CBD5E1;
+
+  /* Text & Typography - Clean SaaS Hierarchy */
+  --admin-text: #0F172A;
+  --admin-text-main: #0F172A;
+  --admin-text-muted: #475569;
+  --admin-text-subtle: #64748B;
+  --admin-text-inverted: #FFFFFF;
+
+  /* Executive Semantic Accents & Soft Tints */
+  --admin-blue: #2563EB;
+  --admin-blue-tint: #EFF6FF;
+  --admin-blue-text: #2563EB;
+
+  --admin-green: #059669;
+  --admin-green-tint: #ECFDF5;
+  --admin-green-text: #059669;
+
+  --admin-orange: #EA580C;
+  --admin-orange-tint: #FFF7ED;
+  --admin-orange-text: #EA580C;
+
+  --admin-rose: #E11D48;
+  --admin-rose-tint: #FFF1F2;
+  --admin-rose-text: #E11D48;
+
+  --admin-violet: #7C3AED;
+  --admin-violet-tint: #F5F3FF;
+  --admin-violet-text: #7C3AED;
+
+  --admin-indigo: #4F46E5;
+  --admin-indigo-tint: #EEF2FF;
+  --admin-indigo-text: #4F46E5;
+
+  /* Status Colors */
+  --admin-success: #059669;
+  --admin-success-subtle: #ECFDF5;
+  --admin-warning: #D97706;
+  --admin-warning-subtle: #FFFBEB;
+  --admin-danger: #E11D48;
+  --admin-danger-subtle: #FFF1F2;
+  --admin-info: #2563EB;
+  --admin-info-subtle: #EFF6FF;
+
+  /* Radii */
+  --admin-radius-card: 16px;
+  --admin-radius-control: 12px;
+  --admin-radius-input: 12px;
+  --admin-radius-sm: 8px;
+  --admin-radius-full: 9999px;
+
+  /* Soft Light Shadows */
+  --admin-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.04), 0 1px 2px -1px rgba(15, 23, 42, 0.02);
+  --admin-shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.03);
+  --admin-shadow-md: 0 4px 12px -2px rgba(15, 23, 42, 0.05), 0 2px 6px -1px rgba(15, 23, 42, 0.02);
+  --admin-shadow-hover: 0 8px 20px -4px rgba(15, 23, 42, 0.08), 0 3px 8px -2px rgba(15, 23, 42, 0.03);
+  --admin-shadow-lg: 0 12px 28px -4px rgba(15, 23, 42, 0.09), 0 4px 10px -2px rgba(15, 23, 42, 0.03);
+
+  /* Focus Ring */
+  --admin-focus-ring: 0 0 0 2px #FFFFFF, 0 0 0 4px #EA580C;
+
+  font-family: var(--admin-font) !important;
+  background-color: var(--admin-bg-page);
+  color: var(--admin-text-main);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.admin-root,
+.admin-root button,
+.admin-root input,
+.admin-root select,
+.admin-root textarea {
+  font-family: var(--admin-font) !important;
+}
+
+/* Dark Mode Tokens */
+.admin-root[data-theme="dark"] {
+  --admin-navy: #F8FAFC;
+  --admin-deep-navy: #111827;
+  --admin-primary: #F97316;
+  --admin-primary-hover: #FB923C;
+  --admin-primary-active: #EA580C;
+  --admin-primary-subtle: rgba(249, 115, 22, 0.15);
+  --admin-primary-text: #FFFFFF;
+
+  --admin-accent: #F97316;
+  --admin-accent-hover: #FB923C;
+  --admin-accent-subtle: rgba(249, 115, 22, 0.15);
+  --admin-accent-text: #FB923C;
+
+  /* Surfaces & Backgrounds */
+  --admin-bg-page: #0B0F19;
+  --admin-bg-surface: #111827;
+  --admin-bg-surface-hover: #1F2937;
+  --admin-bg-subtle: #1E293B;
+  --admin-bg-muted: #334155;
+
+  /* Sidebar Specific Tokens (Dark Mode) */
+  --admin-sidebar-bg: #111827;
+  --admin-sidebar-border: #1E293B;
+  --admin-sidebar-text: #E2E8F0;
+  --admin-sidebar-text-hover: #FFFFFF;
+  --admin-sidebar-item-active-bg: rgba(249, 115, 22, 0.15);
+  --admin-sidebar-item-active-text: #FB923C;
+
+  /* Borders & Dividers */
+  --admin-border: #334155;
+  --admin-border-subtle: #1E293B;
+  --admin-border-hover: #475569;
+
+  /* Text & Typography - High-contrast readable dark mode tokens */
+  --admin-text: #F8FAFC;
+  --admin-text-main: #F8FAFC;
+  --admin-text-muted: #CBD5E1;
+  --admin-text-subtle: #94A3B8;
+  --admin-text-inverted: #0B0F19;
+
+  /* Semantic Metric Tints in Dark Mode */
+  --admin-blue: #3B82F6;
+  --admin-blue-tint: rgba(37, 99, 235, 0.18);
+  --admin-blue-text: #93C5FD;
+
+  --admin-green: #10B981;
+  --admin-green-tint: rgba(16, 185, 129, 0.18);
+  --admin-green-text: #A7F3D0;
+
+  --admin-orange: #F97316;
+  --admin-orange-tint: rgba(249, 115, 22, 0.18);
+  --admin-orange-text: #FDBA74;
+
+  --admin-rose: #FB7185;
+  --admin-rose-tint: rgba(251, 113, 133, 0.18);
+  --admin-rose-text: #FECDD3;
+
+  --admin-violet: #8B5CF6;
+  --admin-violet-tint: rgba(109, 74, 255, 0.18);
+  --admin-violet-text: #DDD6FE;
+
+  /* Status Colors */
+  --admin-success: #10B981;
+  --admin-success-subtle: rgba(14, 159, 110, 0.18);
+  --admin-warning: #F59E0B;
+  --admin-warning-subtle: rgba(217, 120, 10, 0.18);
+  --admin-danger: #FB7185;
+  --admin-danger-subtle: rgba(214, 51, 108, 0.18);
+  --admin-info: #3B82F6;
+  --admin-info-subtle: rgba(37, 99, 235, 0.18);
+
+  /* Shadows */
+  --admin-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --admin-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --admin-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.35), 0 2px 4px -2px rgba(0, 0, 0, 0.25);
+  --admin-shadow-hover: 0 8px 16px -4px rgba(0, 0, 0, 0.45), 0 2px 4px -2px rgba(0, 0, 0, 0.3);
+  --admin-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.45), 0 4px 6px -4px rgba(0, 0, 0, 0.35);
+  --admin-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.55), 0 8px 10px -6px rgba(0, 0, 0, 0.4);
+
+  /* Focus Ring */
+  --admin-focus-ring: 0 0 0 2px #111827, 0 0 0 4px #F97316;
+}
+
+/* Card Hover Lift Utility */
+.admin-card-hover {
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+.admin-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--admin-shadow-hover);
+}
+
+/* Shimmer Loading Animation */
+@keyframes admin-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+.admin-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(226, 232, 242, 0.5) 25%,
+    rgba(240, 244, 250, 0.9) 37%,
+    rgba(226, 232, 242, 0.5) 63%
+  );
+  background-size: 200% 100%;
+  animation: admin-shimmer 1.5s infinite;
+}
+.admin-root[data-theme="dark"] .admin-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(30, 43, 71, 0.5) 25%,
+    rgba(40, 55, 88, 0.9) 37%,
+    rgba(30, 43, 71, 0.5) 63%
+  );
+  background-size: 200% 100%;
+}
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  .admin-root *,
+  .admin-root *::before,
+  .admin-root *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+    transform: none !important;
+  }
+}

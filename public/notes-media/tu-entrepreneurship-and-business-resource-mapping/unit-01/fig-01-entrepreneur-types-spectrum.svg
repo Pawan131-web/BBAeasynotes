@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#12264F" text-anchor="middle">Typology of Entrepreneurs: Danhof &amp; Modern Classifications</text>
+  
+  <rect x="60" y="90" width="310" height="150" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="215" y="120" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0E9F6E" text-anchor="middle">Innovative Entrepreneurs</text>
+  <text x="215" y="145" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Introduce novel products or methods</text>
+  <text x="215" y="168" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Open new markets &amp; supply sources</text>
+  <text x="215" y="191" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Schumpeterian creative destruction</text>
+  <text x="215" y="214" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• High risk, transformative market payoff</text>
+  
+  <rect x="430" y="90" width="310" height="150" rx="8" fill="#E1EFFE" stroke="#12264F" stroke-width="2"/>
+  <text x="585" y="120" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#12264F" text-anchor="middle">Imitative / Adoptive Entrepreneurs</text>
+  <text x="585" y="145" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Replicate successful proven innovations</text>
+  <text x="585" y="168" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Adapt technologies to local contexts</text>
+  <text x="585" y="191" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Highly prevalent in developing economies</text>
+  <text x="585" y="214" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Lower R&amp;D cost and market trial risk</text>
+  
+  <rect x="60" y="270" width="310" height="150" rx="8" fill="#FEF08A" stroke="#D9780A" stroke-width="2"/>
+  <text x="215" y="300" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#D9780A" text-anchor="middle">Fabian Entrepreneurs</text>
+  <text x="215" y="325" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Extremely cautious and skeptical</text>
+  <text x="215" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Adopt changes only when unavoidable</text>
+  <text x="215" y="371" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Driven by tradition and habit</text>
+  <text x="215" y="394" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Moderate risk aversion, slow progress</text>
+  
+  <rect x="430" y="270" width="310" height="150" rx="8" fill="#FDE8E8" stroke="#E02424" stroke-width="2"/>
+  <text x="585" y="300" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#E02424" text-anchor="middle">Drone Entrepreneurs</text>
+  <text x="585" y="325" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Refuse to adapt or innovate</text>
+  <text x="585" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Cling stubbornly to conventional practices</text>
+  <text x="585" y="371" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Suffer obsolescence and financial losses</text>
+  <text x="585" y="394" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• High mortality rate in dynamic markets</text>
+  
+  <text x="400" y="450" font-family="system-ui, sans-serif" font-size="13" fill="#6B7280" text-anchor="middle">Clarence Danhof classification of entrepreneurial behavior and adaptability</text>
+</svg>

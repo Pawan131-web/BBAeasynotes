@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Historical Roots of Modern Psychology</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Evolution from Philosophy to Scientific Study of Behavior</text>
+
+  <!-- Box 1: Structuralism -->
+  <rect x="50" y="95" width="210" height="130" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="155" y="125" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Structuralism</text>
+  <text x="155" y="150" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Wilhelm Wundt (1879)</text>
+  <text x="155" y="172" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Method: Introspection</text>
+  <text x="155" y="195" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Focus: Basic structures of mind</text>
+
+  <!-- Box 2: Functionalism -->
+  <rect x="295" y="95" width="210" height="130" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="125" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Functionalism</text>
+  <text x="400" y="150" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">William James (1890)</text>
+  <text x="400" y="172" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Stream of Consciousness</text>
+  <text x="400" y="195" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Focus: Adaptation to environment</text>
+
+  <!-- Box 3: Psychoanalysis -->
+  <rect x="540" y="95" width="210" height="130" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="645" y="125" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#D9780A" text-anchor="middle">Psychoanalysis</text>
+  <text x="645" y="150" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Sigmund Freud (1900)</text>
+  <text x="645" y="172" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Unconscious Drives</text>
+  <text x="645" y="195" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Focus: Inner mental conflicts</text>
+
+  <!-- Box 4: Behaviorism -->
+  <rect x="170" y="260" width="210" height="130" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="275" y="290" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Behaviorism</text>
+  <text x="275" y="315" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Watson &amp; Skinner</text>
+  <text x="275" y="337" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Observable Actions Only</text>
+  <text x="275" y="360" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Focus: Stimulus-Response laws</text>
+
+  <!-- Box 5: Cognitive Revolution -->
+  <rect x="420" y="260" width="210" height="130" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="525" y="290" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Cognitive Revolution</text>
+  <text x="525" y="315" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Miller &amp; Neisser (1960s)</text>
+  <text x="525" y="337" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Information Processing</text>
+  <text x="525" y="360" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Focus: Mental problem-solving</text>
+
+  <line x1="260" y1="160" x2="295" y2="160" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="4"/>
+  <line x1="505" y1="160" x2="540" y2="160" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="4"/>
+</svg>

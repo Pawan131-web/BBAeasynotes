@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">Capital Budgeting Decision Techniques</text>
+  
+  <rect x="60" y="75" width="310" height="260" rx="8" fill="#F4F8FA" stroke="#D9780A" stroke-width="2"/>
+  <text x="215" y="110" text-anchor="middle" fill="#D9780A" font-size="16" font-weight="bold" font-family="sans-serif">Traditional / Non-DCF Methods</text>
+  
+  <rect x="80" y="130" width="270" height="70" rx="6" fill="#ffffff" stroke="#D9780A" stroke-width="1"/>
+  <text x="215" y="155" text-anchor="middle" fill="#12264F" font-size="15" font-weight="bold" font-family="sans-serif">Payback Period (PBP)</text>
+  <text x="215" y="180" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">Measures liquidity &amp; capital recovery time</text>
+
+  <rect x="80" y="220" width="270" height="85" rx="6" fill="#ffffff" stroke="#D9780A" stroke-width="1"/>
+  <text x="215" y="245" text-anchor="middle" fill="#12264F" font-size="15" font-weight="bold" font-family="sans-serif">Key Flaws of Non-DCF</text>
+  <text x="215" y="270" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Ignores Time Value of Money</text>
+  <text x="215" y="290" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Ignores cash flows beyond payback</text>
+
+  <rect x="430" y="75" width="310" height="260" rx="8" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="585" y="110" text-anchor="middle" fill="#0E9F6E" font-size="16" font-weight="bold" font-family="sans-serif">Modern / DCF Methods</text>
+
+  <rect x="450" y="130" width="270" height="50" rx="6" fill="#ffffff" stroke="#0E9F6E" stroke-width="1"/>
+  <text x="585" y="155" text-anchor="middle" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">Net Present Value (NPV)</text>
+  <text x="585" y="172" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Gold standard; measures rupee wealth created</text>
+
+  <rect x="450" y="190" width="270" height="50" rx="6" fill="#ffffff" stroke="#0E9F6E" stroke-width="1"/>
+  <text x="585" y="215" text-anchor="middle" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">Internal Rate of Return (IRR)</text>
+  <text x="585" y="232" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Discount rate where NPV = 0</text>
+
+  <rect x="450" y="250" width="270" height="50" rx="6" fill="#ffffff" stroke="#0E9F6E" stroke-width="1"/>
+  <text x="585" y="275" text-anchor="middle" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">Profitability Index (PI)</text>
+  <text x="585" y="292" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">PV of cash flows / Initial Outlay</text>
+</svg>

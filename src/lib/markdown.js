@@ -1,21 +1,28 @@
 // src/lib/markdown.js
 // Server-side Markdown helpers: AST-based TOC extraction (using the same
-// remark-parse + remark-gfm parser as react-markdown) and reading time estimate.
+// remark-parse + remark-gfm + remark-math parser as react-markdown) and reading time estimate.
 
 import { unified } from "unified";
 import remarkParse from "remark-parse";
 import remarkGfm from "remark-gfm";
+import remarkMath from "remark-math";
 import GithubSlugger from "github-slugger";
 
-const markdownParser = unified().use(remarkParse).use(remarkGfm);
+const markdownParser = unified()
+  .use(remarkParse)
+  .use(remarkGfm)
+  .use(remarkMath);
 
 /**
  * Extracts plain text from an mdast node in the same way hast-util-to-string
- * extracts text for rehype-slug (text and inlineCode values; excludes image alt).
+ * extracts text for rehype-slug (text, inlineCode, and math values; excludes image alt).
  */
 function extractHeadingText(node) {
   if (!node) return "";
   if (node.type === "text" || node.type === "inlineCode") {
+    return typeof node.value === "string" ? node.value : "";
+  }
+  if (node.type === "inlineMath" || node.type === "math") {
     return typeof node.value === "string" ? node.value : "";
   }
   if (Array.isArray(node.children)) {
@@ -53,6 +60,11 @@ export function extractMarkdownToc(markdown) {
       if ((node.depth === 2 || node.depth === 3) && text && id) {
         toc.push({ id, text, level: node.depth });
       }
+      return;
+    }
+
+    // Ignore code blocks so headings inside them are never extracted as headings
+    if (node.type === "code") {
       return;
     }
 

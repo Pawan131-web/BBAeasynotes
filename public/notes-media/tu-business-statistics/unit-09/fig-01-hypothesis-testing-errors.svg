@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <text x="400" y="32" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Statistical Hypothesis Testing Decision Matrix</text>
+  <text x="400" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">The four outcomes of statistical decision making: Type I Error (α) versus Type II Error (β)</text>
+
+  <!-- Table Headers -->
+  <rect x="240" y="80" width="260" height="40" fill="#12264F" rx="4"/>
+  <text x="370" y="105" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#ffffff">Null Hypothesis (H₀) is TRUE</text>
+
+  <rect x="510" y="80" width="250" height="40" fill="#12264F" rx="4"/>
+  <text x="635" y="105" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#ffffff">Null Hypothesis (H₀) is FALSE</text>
+
+  <!-- Left Header Column -->
+  <rect x="40" y="130" width="190" height="135" fill="#EEF2F6" rx="4"/>
+  <text x="135" y="195" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#12264F">Do Not Reject H₀</text>
+  <text x="135" y="215" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#64748B">(Accept Status Quo)</text>
+
+  <rect x="40" y="275" width="190" height="135" fill="#EEF2F6" rx="4"/>
+  <text x="135" y="340" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#12264F">Reject H₀</text>
+  <text x="135" y="360" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#64748B">(Claim Evidence Found)</text>
+
+  <!-- Cell 1: Correct Decision (Top Left) -->
+  <rect x="240" y="130" width="260" height="135" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="2" rx="4"/>
+  <text x="370" y="165" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E">Correct Decision</text>
+  <text x="370" y="190" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#065F46">Probability = 1 - α</text>
+  <text x="370" y="215" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">Confidence Level</text>
+  <text x="370" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#6B7280">(e.g., 95% certainty when α = 0.05)</text>
+
+  <!-- Cell 2: Type II Error (Top Right) -->
+  <rect x="510" y="130" width="250" height="135" fill="#FEF3C7" stroke="#D9780A" stroke-width="2" rx="4"/>
+  <text x="635" y="165" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#D9780A">Type II Error (β)</text>
+  <text x="635" y="190" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#92400E">Probability = β</text>
+  <text x="635" y="215" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">"False Negative"</text>
+  <text x="635" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#6B7280">Failing to reject a false claim</text>
+
+  <!-- Cell 3: Type I Error (Bottom Left) -->
+  <rect x="240" y="275" width="260" height="135" fill="#FEE2E2" stroke="#DC2626" stroke-width="2" rx="4"/>
+  <text x="370" y="310" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#DC2626">Type I Error (α)</text>
+  <text x="370" y="335" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#991B1B">Probability = α (Significance)</text>
+  <text x="370" y="360" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">"False Positive"</text>
+  <text x="370" y="380" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#6B7280">Rejecting a true null hypothesis</text>
+
+  <!-- Cell 4: Correct Decision / Power (Bottom Right) -->
+  <rect x="510" y="275" width="250" height="135" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="2" rx="4"/>
+  <text x="635" y="310" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E">Correct Decision</text>
+  <text x="635" y="335" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#065F46">Power of the Test = 1 - β</text>
+  <text x="635" y="360" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#374151">True Detection Ability</text>
+  <text x="635" y="380" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#6B7280">Correctly identifying an effect</text>
+
+  <!-- Bottom annotation -->
+  <text x="400" y="435" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5563">Note: For a fixed sample size n, reducing Type I error (α) inherently increases Type II error (β).</text>
+</svg>

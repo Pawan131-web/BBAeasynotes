@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The STP Strategic Framework (Segmentation, Targeting, Positioning)</text>
+  
+  <rect x="50" y="80" width="210" height="230" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="155" y="115" text-anchor="middle" fill="#12264F" font-size="16" font-weight="bold" font-family="sans-serif">1. Segmentation</text>
+  <rect x="70" y="135" width="170" height="45" rx="6" fill="#12264F"/>
+  <text x="155" y="162" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold" font-family="sans-serif">Divide Market</text>
+  <text x="155" y="210" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Geographic bases</text>
+  <text x="155" y="235" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Demographic bases</text>
+  <text x="155" y="260" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Psychographic bases</text>
+  <text x="155" y="285" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Behavioral bases</text>
+
+  <rect x="295" y="80" width="210" height="230" rx="8" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="115" text-anchor="middle" fill="#0E9F6E" font-size="16" font-weight="bold" font-family="sans-serif">2. Targeting</text>
+  <rect x="315" y="135" width="170" height="45" rx="6" fill="#0E9F6E"/>
+  <text x="400" y="162" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold" font-family="sans-serif">Select Segments</text>
+  <text x="400" y="210" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Undifferentiated</text>
+  <text x="400" y="235" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Differentiated</text>
+  <text x="400" y="260" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Concentrated (Niche)</text>
+  <text x="400" y="285" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Micro / Localized</text>
+
+  <rect x="540" y="80" width="210" height="230" rx="8" fill="#F4F8FA" stroke="#D9780A" stroke-width="2"/>
+  <text x="645" y="115" text-anchor="middle" fill="#D9780A" font-size="16" font-weight="bold" font-family="sans-serif">3. Positioning</text>
+  <rect x="560" y="135" width="170" height="45" rx="6" fill="#D9780A"/>
+  <text x="645" y="162" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold" font-family="sans-serif">Occupy Mindspace</text>
+  <text x="645" y="210" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Value proposition</text>
+  <text x="645" y="235" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Points of Difference</text>
+  <text x="645" y="260" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Perceptual mapping</text>
+  <text x="645" y="285" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Brand positioning</text>
+</svg>

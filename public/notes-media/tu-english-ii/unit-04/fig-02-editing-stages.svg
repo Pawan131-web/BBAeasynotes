@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#ffffff" />
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+  <text x="400" y="55" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">Four-Stage Editorial and Proofreading Pipeline</text>
+  <text x="400" y="80" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#64748b">From macro-structural flow to micro-mechanical perfection</text>
+  <g>
+    <rect x="50" y="110" width="210" height="150" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+    <text x="155.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">1. Developmental Edit</text>
+    <text x="62" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Examine argument validity &amp; thesis alignment</text>
+    <text x="62" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Verify completeness of major sections</text>
+    <text x="62" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Evaluate logical flow between themes</text>
+    <text x="62" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Eliminate redundant paragraphs</text>
+  </g>
+  <g>
+    <rect x="295" y="110" width="210" height="150" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+    <text x="400.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">2. Line Editing</text>
+    <text x="307" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Refine tone, register, and voice</text>
+    <text x="307" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Enhance sentence variety &amp; flow</text>
+    <text x="307" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Eliminate passive voice nominalizations</text>
+    <text x="307" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Clarify ambiguous phrases &amp; jargon</text>
+  </g>
+  <g>
+    <rect x="540" y="110" width="210" height="150" rx="8" fill="#faf5ff" stroke="#9333ea" stroke-width="1.5" />
+    <text x="645.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">3. Copyediting &amp; Proofing</text>
+    <text x="552" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Enforce grammatical agreement &amp; tenses</text>
+    <text x="552" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Punctuation: commas, colons, semicolons</text>
+    <text x="552" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Spelling, typography, and citation format</text>
+    <text x="552" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Verify numerical consistency in tables</text>
+  </g>
+  <g>
+    <rect x="150" y="300" width="500" height="140" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+    <text x="400.0" y="324" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Executive Communication Standards</text>
+    <text x="162" y="346" font-family="sans-serif" font-size="11" fill="#334155">• BLUF (Bottom Line Up Front): State primary recommendations in the opening sentence.</text>
+    <text x="162" y="364" font-family="sans-serif" font-size="11" fill="#334155">• Visual scannability: Use bullet points, bold headers, and concise callouts.</text>
+    <text x="162" y="382" font-family="sans-serif" font-size="11" fill="#334155">• Mechanical accuracy: Zero tolerance for spelling errors in executive memos.</text>
+  </g>
+</svg>

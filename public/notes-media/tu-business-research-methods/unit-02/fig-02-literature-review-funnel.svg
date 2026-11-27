@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">The Literature Review Funnel Approach</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Progressing from Broad Theoretical Context to Specific Research Gaps</text>
+
+  <!-- Level 1: Broad Domain -->
+  <polygon points="120,100 680,100 620,160 180,160" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="135" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">1. Broad Industry &amp; Theoretical Background</text>
+
+  <!-- Level 2: Sub-theme -->
+  <polygon points="180,170 620,170 560,230 240,230" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="205" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">2. Focused Empirical Studies &amp; Methodologies</text>
+
+  <!-- Level 3: Specific Studies -->
+  <polygon points="240,240 560,240 500,300 300,300" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="400" y="275" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#D9780A" text-anchor="middle">3. Critical Synthesis &amp; Contradictions</text>
+
+  <!-- Level 4: Research Gap -->
+  <rect x="300" y="310" width="200" height="70" rx="8" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+  <text x="400" y="340" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#EF4444" text-anchor="middle">4. Identified Research Gap</text>
+  <text x="400" y="365" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">&amp; Hypothesis Foundation</text>
+</svg>

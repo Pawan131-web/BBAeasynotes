@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">Break-Even Chart (Cost-Volume-Profit)</text>
+  
+  <line x1="100" y1="300" x2="720" y2="300" stroke="#12264F" stroke-width="2"/>
+  <line x1="120" y1="60" x2="120" y2="320" stroke="#12264F" stroke-width="2"/>
+
+  <text x="720" y="330" text-anchor="end" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">Sales Volume (Units - Q)</text>
+  <text x="110" y="75" text-anchor="end" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">Revenue &amp; Costs (NPR)</text>
+
+  <!-- Fixed Cost Line -->
+  <line x1="120" y1="230" x2="700" y2="230" stroke="#555555" stroke-dasharray="5,5" stroke-width="2"/>
+  <text x="705" y="235" fill="#555555" font-size="13" font-family="sans-serif">Fixed Costs (FC)</text>
+
+  <!-- Total Cost Line -->
+  <line x1="120" y1="230" x2="680" y2="90" stroke="#D9780A" stroke-width="2.5"/>
+  <text x="685" y="95" fill="#D9780A" font-size="13" font-weight="bold" font-family="sans-serif">Total Costs (TC)</text>
+
+  <!-- Total Revenue Line -->
+  <line x1="120" y1="300" x2="680" y2="70" stroke="#0E9F6E" stroke-width="2.5"/>
+  <text x="685" y="70" fill="#0E9F6E" font-size="13" font-weight="bold" font-family="sans-serif">Total Revenue (TR)</text>
+
+  <!-- Break-Even Point -->
+  <circle cx="430" cy="152" r="6" fill="#12264F"/>
+  <line x1="430" y1="152" x2="430" y2="300" stroke="#12264F" stroke-dasharray="4,4" stroke-width="1.5"/>
+  <text x="430" y="140" text-anchor="middle" fill="#12264F" font-size="14" font-weight="bold" font-family="sans-serif">BEP (TR = TC)</text>
+  <text x="430" y="320" text-anchor="middle" fill="#12264F" font-size="13" font-weight="bold" font-family="sans-serif">Q_BEP</text>
+
+  <text x="250" y="210" fill="#D9780A" font-size="14" font-weight="bold" font-family="sans-serif">Operating Loss Area</text>
+  <text x="560" y="140" fill="#0E9F6E" font-size="14" font-weight="bold" font-family="sans-serif">Operating Profit Area</text>
+</svg>

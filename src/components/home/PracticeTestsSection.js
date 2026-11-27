@@ -1,11 +1,35 @@
 "use client";
 
-export default function PracticeTestsSection() {
-  const options = [
-    { id: "A", text: "A. Mean" },
-    { id: "B", text: "B. Median" },
-    { id: "C", text: "C. Mode" },
-  ];
+export default function PracticeTestsSection({ content }) {
+  const sectionTitle = content?.title || "Practice tests";
+  const badge = content?.badge || "Coming soon";
+  const description =
+    content?.description ||
+    "Test yourself before the exam. Choose a subject and chapter, answer timed questions, and see your score with explanations.";
+  const checklist =
+    Array.isArray(content?.checklist) && content.checklist.length > 0
+      ? content.checklist
+      : [
+          "Choose university, semester and subject",
+          "Timed tests with instant results",
+          "Explanation for every answer",
+        ];
+  const buttonText = content?.buttonText || "Coming soon";
+  const mockup = content?.mockup || {};
+  const subjectLabel = mockup.subjectLabel || "Business Statistics · Sem 2";
+  const statusText = mockup.statusText || "Question 3 of 10 · 12:40";
+  const questionText =
+    mockup.questionText ||
+    "Which measure of central tendency is most affected by extreme values?";
+  const options =
+    Array.isArray(mockup.options) && mockup.options.length > 0
+      ? mockup.options
+      : [
+          { id: "A", text: "A. Mean" },
+          { id: "B", text: "B. Median" },
+          { id: "C", text: "C. Mode" },
+        ];
+  const hint = mockup.hint || "Practice tests coming soon";
 
   return (
     <section className="bg-practice-deep text-white py-12 sm:py-16">
@@ -16,31 +40,25 @@ export default function PracticeTestsSection() {
             <div className="space-y-3">
               <div className="flex items-center gap-2.5">
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight">
-                  Practice tests
+                  {sectionTitle}
                 </h2>
-                <span className="bg-yellow/20 text-yellow font-bold text-xs px-2.5 py-0.5 rounded-full uppercase tracking-wide border border-yellow/30">
-                  Coming soon
+                <span className="bg-yellow/20 text-[#fde047] font-bold text-xs px-2.5 py-0.5 rounded-full uppercase tracking-wide border border-yellow/30">
+                  {badge}
                 </span>
               </div>
               <p className="text-white/80 text-sm sm:text-base leading-relaxed max-w-xl">
-                Test yourself before the exam. Choose a subject and chapter, answer timed questions, and see your score with explanations.
+                {description}
               </p>
             </div>
 
             {/* Checklist */}
             <ul className="space-y-2.5 text-sm sm:text-base text-white/90">
-              <li className="flex items-center gap-3">
-                <span className="text-yellow font-extrabold text-base">✓</span>
-                <span>Choose university, semester and subject</span>
-              </li>
-              <li className="flex items-center gap-3">
-                <span className="text-yellow font-extrabold text-base">✓</span>
-                <span>Timed tests with instant results</span>
-              </li>
-              <li className="flex items-center gap-3">
-                <span className="text-yellow font-extrabold text-base">✓</span>
-                <span>Explanation for every answer</span>
-              </li>
+              {checklist.map((item, idx) => (
+                <li key={idx} className="flex items-center gap-3">
+                  <span className="text-yellow font-extrabold text-base">✓</span>
+                  <span>{item}</span>
+                </li>
+              ))}
             </ul>
 
             <div className="pt-2">
@@ -48,7 +66,7 @@ export default function PracticeTestsSection() {
                 className="inline-flex items-center justify-center bg-yellow/30 text-yellow/60 font-bold text-sm px-6 py-3 rounded-xl shadow-md cursor-not-allowed select-none"
                 aria-disabled="true"
               >
-                Coming soon
+                {buttonText}
               </span>
             </div>
           </div>
@@ -59,21 +77,21 @@ export default function PracticeTestsSection() {
               {/* Quiz Card Header */}
               <div className="flex items-center justify-between pb-4 border-b border-border text-xs sm:text-sm">
                 <span className="font-semibold text-text-muted">
-                  Business Statistics · Sem 2
+                  {subjectLabel}
                 </span>
                 <span className="font-medium text-practice flex items-center gap-1.5 bg-practice-light px-2.5 py-1 rounded-md">
                   <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}>
                     <circle cx="12" cy="12" r="10" />
                     <polyline points="12 6 12 12 16 14" />
                   </svg>
-                  Question 3 of 10 · 12:40
+                  {statusText}
                 </span>
               </div>
 
               {/* Question Statement */}
               <div className="py-4">
                 <p className="font-bold text-base sm:text-lg text-text-main leading-snug">
-                  Which measure of central tendency is most affected by extreme values?
+                  {questionText}
                 </p>
               </div>
 
@@ -92,7 +110,7 @@ export default function PracticeTestsSection() {
 
               {/* Coming soon overlay hint */}
               <div className="mt-4 p-3.5 rounded-xl bg-practice-light border border-practice/20 text-xs sm:text-sm text-practice leading-relaxed text-center">
-                <p className="font-semibold">Practice tests coming soon</p>
+                <p className="font-semibold">{hint}</p>
               </div>
             </div>
           </div>

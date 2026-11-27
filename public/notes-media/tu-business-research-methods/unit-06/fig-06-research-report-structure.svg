@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Structure of an Academic &amp; Business Research Report</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Standard Organization of Scientific Findings</text>
+
+  <rect x="60" y="110" width="200" height="260" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="160" y="145" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Preliminary Pages</text>
+  <text x="160" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Title &amp; Certificate</text>
+  <text x="160" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Declaration &amp; Ethics</text>
+  <text x="160" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Acknowledgments</text>
+  <text x="160" y="270" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Table of Contents</text>
+  <text x="160" y="325" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Executive Summary</text>
+
+  <rect x="300" y="110" width="200" height="260" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="145" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Main Body Chapters</text>
+  <text x="400" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• 1. Introduction</text>
+  <text x="400" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• 2. Literature Review</text>
+  <text x="400" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• 3. Methodology</text>
+  <text x="400" y="270" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• 4. Data Results</text>
+  <text x="400" y="325" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Core Empirical Heart</text>
+
+  <rect x="540" y="110" width="200" height="260" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="640" y="145" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#D9780A" text-anchor="middle">Concluding Elements</text>
+  <text x="640" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• 5. Discussion &amp; Concl.</text>
+  <text x="640" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Managerial Implications</text>
+  <text x="640" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• References (APA 7th)</text>
+  <text x="640" y="270" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Questionnaires &amp; Appx</text>
+  <text x="640" y="325" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Action &amp; Evidence</text>
+</svg>

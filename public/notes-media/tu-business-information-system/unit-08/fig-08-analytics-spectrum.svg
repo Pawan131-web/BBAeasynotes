@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">The Three Pillars of Business Analytics</text>
+
+  <!-- 3 Pillars Ascending in Complexity &amp; Value -->
+  <g transform="translate(60, 90)">
+    <!-- Descriptive -->
+    <rect x="0" y="140" width="210" height="180" rx="10" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="105" y="175" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">1. Descriptive</text>
+    <text x="105" y="195" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#D9780A" text-anchor="middle">"What happened?"</text>
+    <line x1="20" y1="210" x2="190" y2="210" stroke="#12264F" stroke-width="1"/>
+    <text x="20" y="235" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Historical reporting</text>
+    <text x="20" y="260" font-family="Arial, sans-serif" font-size="13" fill="#333333">• OLAP data cubes</text>
+    <text x="20" y="285" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Visual dashboards</text>
+    <text x="20" y="310" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Data aggregation</text>
+
+    <!-- Predictive -->
+    <rect x="235" y="70" width="210" height="250" rx="10" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="340" y="105" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">2. Predictive</text>
+    <text x="340" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#D9780A" text-anchor="middle">"What will happen?"</text>
+    <line x1="255" y1="140" x2="425" y2="140" stroke="#0E9F6E" stroke-width="1"/>
+    <text x="255" y="170" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Statistical regression</text>
+    <text x="255" y="200" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Machine learning models</text>
+    <text x="255" y="230" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Time-series forecasting</text>
+    <text x="255" y="260" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Data mining patterns</text>
+    <text x="255" y="290" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Churn prediction</text>
+
+    <!-- Prescriptive -->
+    <rect x="470" y="0" width="210" height="320" rx="10" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+    <text x="575" y="35" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#D9780A" text-anchor="middle">3. Prescriptive</text>
+    <text x="575" y="55" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">"What should we do?"</text>
+    <line x1="490" y1="70" x2="660" y2="70" stroke="#D9780A" stroke-width="1"/>
+    <text x="490" y="105" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Mathematical optimization</text>
+    <text x="490" y="135" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Linear programming</text>
+    <text x="490" y="165" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Monte Carlo simulation</text>
+    <text x="490" y="195" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Decision trees &amp; AI logic</text>
+    <text x="490" y="225" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Dynamic real-time pricing</text>
+    <text x="490" y="255" font-family="Arial, sans-serif" font-size="13" fill="#333333">• Supply network routing</text>
+  </g>
+
+  <!-- Arrow Indicating Value -->
+  <text x="400" y="420" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Higher Analytical Maturity Yields Substantially Greater Strategic Business Value</text>
+</svg>

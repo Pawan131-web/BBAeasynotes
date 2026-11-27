@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <rect width="800" height="420" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="380" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">The Five Stages of the Active Listening Process</text>
+  
+  <!-- Stage 1: Receiving -->
+  <g transform="translate(40, 100)">
+    <rect width="125" height="180" rx="8" fill="#12264F"/>
+    <text x="62" y="32" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">1. Receiving</text>
+    <circle cx="62" cy="70" r="22" fill="#1E3A8A"/>
+    <text x="62" y="76" text-anchor="middle" font-size="16" fill="#93C5FD">👂</text>
+    <text x="12" y="115" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#E2E8F0">• Physiological</text>
+    <text x="12" y="132" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#E2E8F0">• Audio intake</text>
+    <text x="12" y="149" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#E2E8F0">• Visual focus</text>
+    <text x="12" y="166" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#93C5FD">No distraction</text>
+  </g>
+  
+  <!-- Arrow 1-2 -->
+  <path d="M 170 190 L 195 190" stroke="#12264F" stroke-width="2.5" fill="none"/>
+  <polygon points="195,185 205,190 195,195" fill="#12264F"/>
+  
+  <!-- Stage 2: Interpreting -->
+  <g transform="translate(200, 100)">
+    <rect width="125" height="180" rx="8" fill="#0E9F6E"/>
+    <text x="62" y="32" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">2. Decoding</text>
+    <circle cx="62" cy="70" r="22" fill="#047857"/>
+    <text x="62" y="76" text-anchor="middle" font-size="16" fill="#A7F3D0">🧠</text>
+    <text x="12" y="115" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#FFFFFF">• Cognitive sense</text>
+    <text x="12" y="132" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#FFFFFF">• Semantic context</text>
+    <text x="12" y="149" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#FFFFFF">• Tone analysis</text>
+    <text x="12" y="166" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#D1FAE5">Empathic frame</text>
+  </g>
+  
+  <!-- Arrow 2-3 -->
+  <path d="M 330 190 L 355 190" stroke="#12264F" stroke-width="2.5" fill="none"/>
+  <polygon points="355,185 365,190 355,195" fill="#12264F"/>
+  
+  <!-- Stage 3: Remembering -->
+  <g transform="translate(360, 100)">
+    <rect width="125" height="180" rx="8" fill="#3B82F6"/>
+    <text x="62" y="32" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">3. Retaining</text>
+    <circle cx="62" cy="70" r="22" fill="#1D4ED8"/>
+    <text x="62" y="76" text-anchor="middle" font-size="16" fill="#BFDBFE">💾</text>
+    <text x="12" y="115" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#FFFFFF">• Mental storage</text>
+    <text x="12" y="132" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#FFFFFF">• Note-taking</text>
+    <text x="12" y="149" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#FFFFFF">• Key indexing</text>
+    <text x="12" y="166" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#DBEAFE">Recall anchors</text>
+  </g>
+  
+  <!-- Arrow 3-4 -->
+  <path d="M 490 190 L 515 190" stroke="#12264F" stroke-width="2.5" fill="none"/>
+  <polygon points="515,185 525,190 515,195" fill="#12264F"/>
+  
+  <!-- Stage 4: Evaluating -->
+  <g transform="translate(520, 100)">
+    <rect width="125" height="180" rx="8" fill="#D9780A"/>
+    <text x="62" y="32" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">4. Evaluating</text>
+    <circle cx="62" cy="70" r="22" fill="#B45309"/>
+    <text x="62" y="76" text-anchor="middle" font-size="16" fill="#FDE68A">⚖️</text>
+    <text x="12" y="115" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#FFFFFF">• Fact vs opinion</text>
+    <text x="12" y="132" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#FFFFFF">• Evidence test</text>
+    <text x="12" y="149" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#FFFFFF">• Logical checks</text>
+    <text x="12" y="166" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#FEF3C7">Fair judgment</text>
+  </g>
+  
+  <!-- Arrow 4-5 -->
+  <path d="M 650 190 L 675 190" stroke="#12264F" stroke-width="2.5" fill="none"/>
+  <polygon points="675,185 685,190 675,195" fill="#12264F"/>
+  
+  <!-- Stage 5: Responding -->
+  <g transform="translate(680, 100)">
+    <rect width="90" height="180" rx="8" fill="#8B5CF6"/>
+    <text x="45" y="32" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">5. Response</text>
+    <circle cx="45" cy="70" r="18" fill="#6D28D9"/>
+    <text x="45" y="75" text-anchor="middle" font-size="14" fill="#DDD6FE">💬</text>
+    <text x="8" y="115" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#FFFFFF">• Feedback</text>
+    <text x="8" y="132" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#FFFFFF">• Nod/cues</text>
+    <text x="8" y="149" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#FFFFFF">• Questions</text>
+    <text x="8" y="166" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#EDE9FE">Action</text>
+  </g>
+  
+  <!-- Bottom Feedback Loop -->
+  <path d="M 725 290 L 725 350 L 102 350 L 102 290" stroke="#0E9F6E" stroke-width="2" stroke-dasharray="6,4" fill="none"/>
+  <polygon points="98,298 102,290 106,298" fill="#0E9F6E"/>
+  <rect x="300" y="335" width="220" height="28" rx="6" fill="#D1FAE5" stroke="#0E9F6E" stroke-width="1.5"/>
+  <text x="410" y="354" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#065F46">Continuous Adaptive Listening Loop</text>
+</svg>

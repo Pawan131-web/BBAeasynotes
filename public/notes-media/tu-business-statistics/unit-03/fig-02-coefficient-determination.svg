@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#ffffff"/>
+  <text x="400" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Coefficient of Determination (r²) &amp; Probable Error (PE)</text>
+  <text x="400" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">Partitioning variance and establishing statistical significance of correlation</text>
+
+  <!-- Left Side: Total Variation Breakdown (r = 0.80 -> r^2 = 0.64) -->
+  <g transform="translate(40, 85)">
+    <rect width="330" height="360" rx="8" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="1.5"/>
+    <text x="165" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#1E40AF">Variance Partitioning (r = 0.80)</text>
+
+    <!-- Total Variation Outer Bar (height 200) -->
+    <g transform="translate(45, 50)">
+      <rect width="240" height="200" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+
+      <!-- Explained Variation: r^2 = 64% (height 128) -->
+      <rect width="240" height="128" rx="6" fill="#DBEAFE"/>
+      <rect y="118" width="240" height="10" fill="#DBEAFE"/>
+      <text x="120" y="55" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#1E40AF">Explained Variation (r² = 64%)</text>
+      <text x="120" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E3A8A">Variation in Y directly caused by</text>
+      <text x="120" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E3A8A">linear relationship with X (r² = 0.80² = 0.64)</text>
+
+      <!-- Unexplained Variation: 1 - r^2 = 36% (height 72) -->
+      <rect y="128" width="240" height="72" rx="6" fill="#FEE2E2"/>
+      <rect y="128" width="240" height="10" fill="#FEE2E2"/>
+      <text x="120" y="155" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#991B1B">Unexplained (k² = 36%)</text>
+      <text x="120" y="172" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#B91C1C">Coefficient of Non-Determination (1 - r²)</text>
+      <text x="120" y="188" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#B91C1C">Attributable to outside extraneous factors</text>
+    </g>
+
+    <rect x="25" y="275" width="280" height="55" rx="6" fill="#EFF6FF" stroke="#93C5FD"/>
+    <text x="165" y="295" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF">Coefficient of Determination:</text>
+    <text x="165" y="315" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E3A8A">r² = (0.80)² = 0.64 → 64% of variance explained</text>
+  </g>
+
+  <!-- Right Side: Probable Error Significance Decision Framework -->
+  <g transform="translate(410, 85)">
+    <rect width="350" height="360" rx="8" fill="#F8FAFC" stroke="#0E9F6E" stroke-width="1.5"/>
+    <text x="175" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#065F46">Probable Error Decision Rules: PE(r)</text>
+
+    <!-- Zone 1: Significant -->
+    <g transform="translate(20, 50)">
+      <rect width="310" height="75" rx="6" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="1.5"/>
+      <text x="20" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#065F46">Zone 1: Definitely Significant</text>
+      <text x="20" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#047857">Condition: |r| &gt; 6 × PE(r)</text>
+      <text x="20" y="64" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#065F46">The correlation is statistically genuine; not due to chance.</text>
+    </g>
+
+    <!-- Zone 2: Inconclusive -->
+    <g transform="translate(20, 135)">
+      <rect width="310" height="75" rx="6" fill="#FFFBEB" stroke="#D9780A" stroke-width="1.5"/>
+      <text x="20" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#B45309">Zone 2: Inconclusive / Weak Evidence</text>
+      <text x="20" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#92400E">Condition: PE(r) ≤ |r| ≤ 6 × PE(r)</text>
+      <text x="20" y="64" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#78350F">Evidence of correlation is weak; larger sample needed.</text>
+    </g>
+
+    <!-- Zone 3: Insignificant -->
+    <g transform="translate(20, 220)">
+      <rect width="310" height="75" rx="6" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+      <text x="20" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#991B1B">Zone 3: Definitely Insignificant</text>
+      <text x="20" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C">Condition: |r| &lt; PE(r)</text>
+      <text x="20" y="64" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#7F1D1D">No evidence of correlation; observed r is pure sampling fluke.</text>
+    </g>
+
+    <text x="175" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#334155">Formula: PE(r) = 0.6745 × (1 - r²) / √N</text>
+  </g>
+</svg>

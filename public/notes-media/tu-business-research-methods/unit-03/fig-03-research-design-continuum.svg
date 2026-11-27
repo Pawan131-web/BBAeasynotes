@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">The Continuum of Business Research Designs</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Level of Problem Structure vs. Primary Methodological Objective</text>
+
+  <!-- Exploratory -->
+  <rect x="50" y="110" width="210" height="250" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="155" y="145" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Exploratory Design</text>
+  <text x="155" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Unstructured problem</text>
+  <text x="155" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Gain preliminary insights</text>
+  <text x="155" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Qualitative focus groups</text>
+  <text x="155" y="270" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Flexible &amp; open-ended</text>
+  <text x="155" y="325" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Generates Hypotheses</text>
+
+  <!-- Descriptive -->
+  <rect x="295" y="110" width="210" height="250" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="145" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Descriptive Design</text>
+  <text x="400" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Structured problem</text>
+  <text x="400" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Who, what, when, where</text>
+  <text x="400" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Cross-sectional surveys</text>
+  <text x="400" y="270" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Market share mapping</text>
+  <text x="400" y="325" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Profiles Characteristics</text>
+
+  <!-- Causal -->
+  <rect x="540" y="110" width="210" height="250" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="645" y="145" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#D9780A" text-anchor="middle">Causal (Explanatory)</text>
+  <text x="645" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Cause-and-effect proof</text>
+  <text x="645" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Experimental control</text>
+  <text x="645" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Manipulates variables (X)</text>
+  <text x="645" y="270" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• A/B testing &amp; lab tests</text>
+  <text x="645" y="325" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Confirms Causation</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">Social Network Analysis in Corporate Strategy</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Burt's Structural Holes and Granovetter's Strength of Weak Ties</text>
+  
+  <g transform="translate(60, 110)">
+    <circle cx="140" cy="140" r="25" fill="#12264F"/>
+    <text x="140" y="145" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A</text>
+    
+    <circle cx="80" cy="80" r="20" fill="#64748B"/>
+    <circle cx="80" cy="200" r="20" fill="#64748B"/>
+    <line x1="140" y1="140" x2="80" y2="80" stroke="#94A3B8" stroke-width="2"/>
+    <line x1="140" y1="140" x2="80" y2="200" stroke="#94A3B8" stroke-width="2"/>
+    <line x1="80" y1="80" x2="80" y2="200" stroke="#94A3B8" stroke-width="2"/>
+    <text x="110" y="240" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Cluster 1 (Dense)</text>
+    
+    <circle cx="540" cy="140" r="25" fill="#12264F"/>
+    <text x="540" y="145" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">B</text>
+    
+    <circle cx="600" cy="80" r="20" fill="#64748B"/>
+    <circle cx="600" cy="200" r="20" fill="#64748B"/>
+    <line x1="540" y1="140" x2="600" y2="80" stroke="#94A3B8" stroke-width="2"/>
+    <line x1="540" y1="140" x2="600" y2="200" stroke="#94A3B8" stroke-width="2"/>
+    <line x1="600" y1="80" x2="600" y2="200" stroke="#94A3B8" stroke-width="2"/>
+    <text x="570" y="240" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#12264F" text-anchor="middle">Cluster 2 (Dense)</text>
+    
+    <line x1="140" y1="140" x2="540" y2="140" stroke="#D9780A" stroke-width="3" stroke-dasharray="6,6"/>
+    <rect x="260" y="115" width="160" height="50" rx="6" fill="#D9780A"/>
+    <text x="340" y="137" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Structural Hole Bridge</text>
+    <text x="340" y="153" font-family="system-ui, sans-serif" font-size="11" fill="#FFFFFF" text-anchor="middle">(Weak Tie: High Novelty)</text>
+  </g>
+  <rect x="180" y="390" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="415" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Granovetter's "Strength of Weak Ties" &amp; Burt's "Structural Holes"</text>
+
+</svg>

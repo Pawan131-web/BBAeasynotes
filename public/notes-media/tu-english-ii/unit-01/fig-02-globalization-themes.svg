@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#ffffff" />
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+  <text x="400" y="55" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">Thematic Intersections: Globalization, Education &amp; Medicine</text>
+  <text x="400" y="80" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#64748b">How cross-border cultural flows reshape human knowledge and bioethics</text>
+  <g>
+    <rect x="50" y="110" width="210" height="150" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+    <text x="155.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Globalization Dynamics</text>
+    <text x="62" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Cross-border economic integration</text>
+    <text x="62" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Cultural homogenization vs localization</text>
+    <text x="62" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Information technology acceleration</text>
+    <text x="62" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Transnational corporate power</text>
+  </g>
+  <g>
+    <rect x="295" y="110" width="210" height="150" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+    <text x="400.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Educational Paradigms</text>
+    <text x="307" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Shift from rote memorization to inquiry</text>
+    <text x="307" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Digital blended learning platforms</text>
+    <text x="307" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Global academic mobility &amp; degrees</text>
+    <text x="307" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Commercialization of higher education</text>
+  </g>
+  <g>
+    <rect x="540" y="110" width="210" height="150" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5" />
+    <text x="645.0" y="134" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Medical Advances &amp; Ethics</text>
+    <text x="552" y="156" font-family="sans-serif" font-size="11" fill="#334155">• Biotechnology, genomics, &amp; longevity</text>
+    <text x="552" y="174" font-family="sans-serif" font-size="11" fill="#334155">• Global pandemic disease surveillance</text>
+    <text x="552" y="192" font-family="sans-serif" font-size="11" fill="#334155">• Health equity &amp; vaccine distribution</text>
+    <text x="552" y="210" font-family="sans-serif" font-size="11" fill="#334155">• Bioethical dilemmas in genetic editing</text>
+  </g>
+  <g>
+    <rect x="150" y="300" width="500" height="140" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5" />
+    <text x="400.0" y="324" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Synthesized Academic Discourse</text>
+    <text x="162" y="346" font-family="sans-serif" font-size="11" fill="#334155">• Global economic integration demands agile, critical thinkers.</text>
+    <text x="162" y="364" font-family="sans-serif" font-size="11" fill="#334155">• Technological shifts democratize learning but amplify digital inequality.</text>
+    <text x="162" y="382" font-family="sans-serif" font-size="11" fill="#334155">• Medical innovations require global ethical governance.</text>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Expert Faculty Evaluation Rubric for Seminar</text>
+  <text x="400" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4B5563">The 100-point weighting distribution across written report and oral defense</text>
+
+  <rect x="70" y="100" width="150" height="240" rx="8" fill="#EEF2F6" stroke="#12264F" stroke-width="2"/>
+  <rect x="70" y="100" width="150" height="45" rx="8" fill="#12264F"/>
+  <text x="145" y="128" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#ffffff">30% Weight</text>
+  <text x="145" y="170" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Literature</text>
+  <text x="145" y="190" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Rigor</text>
+  <text x="145" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• 15+ peer reviewed</text>
+  <text x="145" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Thematic synthesis</text>
+  <text x="145" y="260" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Clear research gap</text>
+  <text x="145" y="280" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• APA 7th compliance</text>
+
+  <rect x="240" y="100" width="150" height="240" rx="8" fill="#ECFDF5" stroke="#0E9F6E" stroke-width="2"/>
+  <rect x="240" y="100" width="150" height="45" rx="8" fill="#0E9F6E"/>
+  <text x="315" y="128" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#ffffff">30% Weight</text>
+  <text x="315" y="170" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">Critical</text>
+  <text x="315" y="190" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E">Analysis</text>
+  <text x="315" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#065F46">• Conceptual model</text>
+  <text x="315" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#065F46">• Analytical depth</text>
+  <text x="315" y="260" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#065F46">• Logical deductions</text>
+  <text x="315" y="280" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#065F46">• Nepal context link</text>
+
+  <rect x="410" y="100" width="150" height="240" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+  <rect x="410" y="100" width="150" height="45" rx="8" fill="#D9780A"/>
+  <text x="485" y="128" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#ffffff">20% Weight</text>
+  <text x="485" y="170" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#D9780A">Oral</text>
+  <text x="485" y="190" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#D9780A">Presentation</text>
+  <text x="485" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#92400E">• Slide aesthetics</text>
+  <text x="485" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#92400E">• 6x6 design rule</text>
+  <text x="485" y="260" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#92400E">• Vocal dynamics</text>
+  <text x="485" y="280" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#92400E">• Pacing &amp; posture</text>
+
+  <rect x="580" y="100" width="150" height="240" rx="8" fill="#EEF2F6" stroke="#12264F" stroke-width="2"/>
+  <rect x="580" y="100" width="150" height="45" rx="8" fill="#12264F"/>
+  <text x="655" y="128" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#ffffff">20% Weight</text>
+  <text x="655" y="170" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Q&amp;A</text>
+  <text x="655" y="190" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Defense</text>
+  <text x="655" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Composure under fire</text>
+  <text x="655" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Evidence-based answers</text>
+  <text x="655" y="260" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Handling limitations</text>
+  <text x="655" y="280" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Scholarly humility</text>
+
+  <rect x="70" y="360" width="660" height="50" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="400" y="390" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Total Evaluation = Written Report (60%) + Oral Seminar Defense (40%) = 100%</text>
+</svg>

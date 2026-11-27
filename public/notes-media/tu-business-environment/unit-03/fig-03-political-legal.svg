@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">The Political-Legal Framework</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Legislative, Executive, and Judicial Oversight of Commercial Activity</text>
+  
+  <g transform="translate(60, 120)">
+    <rect x="0" y="0" width="210" height="250" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect x="0" y="0" width="210" height="40" rx="8" fill="#12264F"/>
+    <text x="105" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Legislative Branch</text>
+    <text x="15" y="70" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Parliament (Federal/Prov.)</text>
+    <text x="15" y="95" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Enacts statutory business acts</text>
+    <text x="15" y="120" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Passes fiscal budgets</text>
+    <text x="15" y="145" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Commercial codification</text>
+  </g>
+  <g transform="translate(295, 120)">
+    <rect x="0" y="0" width="210" height="250" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect x="0" y="0" width="210" height="40" rx="8" fill="#0E9F6E"/>
+    <text x="105" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Executive Branch</text>
+    <text x="15" y="70" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Ministries &amp; Departments</text>
+    <text x="15" y="95" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Regulators (NRB, SEBON)</text>
+    <text x="15" y="120" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Enforces compliance</text>
+    <text x="15" y="145" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Issues operating licenses</text>
+  </g>
+  <g transform="translate(530, 120)">
+    <rect x="0" y="0" width="210" height="250" rx="8" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <rect x="0" y="0" width="210" height="40" rx="8" fill="#D9780A"/>
+    <text x="105" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Judicial Branch</text>
+    <text x="15" y="70" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Supreme &amp; High Courts</text>
+    <text x="15" y="95" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Commercial dispute benches</text>
+    <text x="15" y="120" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Interprets contract law</text>
+    <text x="15" y="145" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Enforces property rights</text>
+  </g>
+  <rect x="180" y="400" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="425" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Tripartite Structure of State Governance &amp; Corporate Oversight</text>
+
+</svg>

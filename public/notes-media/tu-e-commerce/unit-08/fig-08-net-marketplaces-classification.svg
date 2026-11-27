@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#12264F" text-anchor="middle">Classification of B2B Net Marketplaces (Laudon Matrix)</text>
+  
+  <!-- 2x2 Matrix Grid -->
+  <!-- Top Left: E-Distributors -->
+  <rect x="100" y="100" width="280" height="150" rx="8" fill="#DEF7EC" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="240" y="130" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0E9F6E" text-anchor="middle">E-Distributors</text>
+  <text x="240" y="155" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Indirect inputs (MRO goods)</text>
+  <text x="240" y="178" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Spot market purchasing</text>
+  <text x="240" y="201" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Fixed catalog pricing</text>
+  <text x="240" y="224" font-family="system-ui, sans-serif" font-size="12" fill="#03543F" text-anchor="middle">Example: Grainger, industrial suppliers</text>
+  
+  <!-- Top Right: E-Procurement -->
+  <rect x="420" y="100" width="280" height="150" rx="8" fill="#FEF08A" stroke="#D9780A" stroke-width="2"/>
+  <text x="560" y="130" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#D9780A" text-anchor="middle">E-Procurement</text>
+  <text x="560" y="155" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Indirect inputs (MRO supplies)</text>
+  <text x="560" y="178" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Long-term contractual sourcing</text>
+  <text x="560" y="201" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Software &amp; buyer service fees</text>
+  <text x="560" y="224" font-family="system-ui, sans-serif" font-size="12" fill="#78350F" text-anchor="middle">Example: Ariba (SAP), Coupa</text>
+  
+  <!-- Bottom Left: Exchanges -->
+  <rect x="100" y="270" width="280" height="150" rx="8" fill="#E1EFFE" stroke="#12264F" stroke-width="2"/>
+  <text x="240" y="300" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#12264F" text-anchor="middle">Independent Exchanges</text>
+  <text x="240" y="325" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Direct production inputs (raw materials)</text>
+  <text x="240" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Spot market dynamic bidding</text>
+  <text x="240" y="371" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Independent 3rd-party marketplace</text>
+  <text x="240" y="394" font-family="system-ui, sans-serif" font-size="12" fill="#1E429F" text-anchor="middle">Example: Steel, chemical spot exchanges</text>
+  
+  <!-- Bottom Right: Industry Consortia -->
+  <rect x="420" y="270" width="280" height="150" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+  <text x="560" y="300" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#64748B" text-anchor="middle">Industry Consortia</text>
+  <text x="560" y="325" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Direct inputs for specific industry</text>
+  <text x="560" y="348" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Long-term contractual relationships</text>
+  <text x="560" y="371" font-family="system-ui, sans-serif" font-size="12" fill="#12264F" text-anchor="middle">• Owned by industry leader consortium</text>
+  <text x="560" y="394" font-family="system-ui, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Example: Covisint (Automotive), Exostar</text>
+  
+  <text x="400" y="450" font-family="system-ui, sans-serif" font-size="13" fill="#6B7280" text-anchor="middle">Classified by What is Purchased (Indirect MRO vs Direct) and How It Is Purchased (Spot vs Contract)</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Decision Making Environments and Criteria</text>
+
+  <g transform="translate(60, 90)">
+    <!-- Certainty -->
+    <rect x="0" y="0" width="210" height="300" rx="10" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+    <text x="105" y="35" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">1. Certainty</text>
+    <text x="15" y="70" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Future outcomes known</text>
+    <text x="15" y="95" font-family="Arial, sans-serif" font-size="14" fill="#333333">• 100% predictable payoff</text>
+    <text x="15" y="125" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Solution Tool:</text>
+    <text x="15" y="150" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Linear programming</text>
+    <text x="15" y="175" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Deterministic models</text>
+    <text x="15" y="200" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Standard cost analysis</text>
+
+    <!-- Risk -->
+    <rect x="235" y="0" width="210" height="300" rx="10" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+    <text x="340" y="35" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">2. Risk</text>
+    <text x="250" y="70" font-family="Arial, sans-serif" font-size="14" fill="#333333">• States of nature known</text>
+    <text x="250" y="95" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Probabilities available</text>
+    <text x="250" y="125" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Solution Tool:</text>
+    <text x="250" y="150" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Expected Monetary Value</text>
+    <text x="250" y="175" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Expected Opportunity Loss</text>
+    <text x="250" y="200" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Decision tree analysis</text>
+
+    <!-- Uncertainty -->
+    <rect x="470" y="0" width="210" height="300" rx="10" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+    <text x="575" y="35" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#D9780A" text-anchor="middle">3. Uncertainty</text>
+    <text x="485" y="70" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Probabilities unknown</text>
+    <text x="485" y="95" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Zero historical data</text>
+    <text x="485" y="125" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F">Solution Criteria:</text>
+    <text x="485" y="150" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Maximax (Optimistic)</text>
+    <text x="485" y="175" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Maximin (Pessimistic)</text>
+    <text x="485" y="200" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Minimax Regret</text>
+    <text x="485" y="225" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Laplace (Equal likelihood)</text>
+    <text x="485" y="250" font-family="Arial, sans-serif" font-size="14" fill="#333333">• Hurwicz Criterion</text>
+  </g>
+</svg>

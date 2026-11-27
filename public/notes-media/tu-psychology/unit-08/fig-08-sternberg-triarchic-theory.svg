@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Sternberg's Triarchic Theory of Intelligence</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Three Balanced Facets of Successful Real-World Intelligence</text>
+
+  <!-- Analytical -->
+  <rect x="60" y="120" width="200" height="200" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="160" y="160" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#12264F" text-anchor="middle">Analytical</text>
+  <text x="160" y="195" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Componential</text>
+  <text x="160" y="225" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Critical evaluation</text>
+  <text x="160" y="250" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Academic problem solving</text>
+  <text x="160" y="275" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Logical reasoning</text>
+
+  <!-- Creative -->
+  <rect x="300" y="120" width="200" height="200" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="160" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Creative</text>
+  <text x="400" y="195" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Experiential</text>
+  <text x="400" y="225" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Novel problem handling</text>
+  <text x="400" y="250" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Divergent thinking</text>
+  <text x="400" y="275" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Adaptive insights</text>
+
+  <!-- Practical -->
+  <rect x="540" y="120" width="200" height="200" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="640" y="160" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#D9780A" text-anchor="middle">Practical</text>
+  <text x="640" y="195" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Contextual</text>
+  <text x="640" y="225" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Street smarts &amp; tacit knowledge</text>
+  <text x="640" y="250" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Adapting to environment</text>
+  <text x="640" y="275" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Everyday problem solving</text>
+
+  <text x="400" y="365" font-family="system-ui, sans-serif" font-size="14" fill="#12264F" font-weight="bold" text-anchor="middle">Cattell complements this with Fluid Intelligence (Gf) and Crystallized Intelligence (Gc)</text>
+</svg>

@@ -12,12 +12,12 @@ const STUDY_RESOURCES_DATA = [
     headline: "Syllabus & Schemes",
     subhead: "Official University Course Outlines",
     quote:
-      "Complete semester-wise course outlines, credit hour distributions, marking schemes, and subject objectives verified for 2026 across TU, PU, KU, and PoU.",
+      "Complete semester-wise course outlines, credit hour distributions, marking schemes, and subject objectives across TU, PU, KU, and PoU.",
     badges: ["All 8 Semesters", "Official Course Outlines", "Marking Schemes"],
     image: "/real-syllabus.jpg",
     imageBadgeTitle: "Syllabus Archive",
     imageBadgeSubtitle: "4 Universities Covered",
-    href: "/syllabus",
+    href: "/resources?type=syllabus",
     cta: "Explore Syllabus",
   },
   {
@@ -27,12 +27,12 @@ const STUDY_RESOURCES_DATA = [
     headline: "Chapter Notes",
     subhead: "Handcrafted Summaries & Numericals",
     quote:
-      "Unit-by-unit concept breakdowns, formula sheets, and numerical step-by-step solutions compiled by top-ranking BBA scholars and verified by faculty.",
-    badges: ["Topper Verified", "Step-by-Step Numericals", "High-Yield Topics"],
+      "Unit-by-unit concept breakdowns, formula sheets, and numerical step-by-step solutions organized clearly for exam preparation.",
+    badges: ["Organized by semester", "Free to read"],
     image: "/real-notes.jpg",
     imageBadgeTitle: "Chapter Summaries",
     imageBadgeSubtitle: "Exam Ready Notes",
-    href: "/notes",
+    href: "/resources?type=notes",
     cta: "Read Chapter Notes",
   },
   {
@@ -40,14 +40,14 @@ const STUDY_RESOURCES_DATA = [
     title: "Past Questions",
     tag: "QUESTION BANK",
     headline: "Past Questions",
-    subhead: "10-Year Question Archive",
+    subhead: "Board Exam Question Archive",
     quote:
       "Authentic board question papers organized by semester and subject, highlighting frequently repeated questions and high-weightage topics.",
-    badges: ["10-Year Papers", "Repeated Questions", "TU & PU Solved"],
+    badges: ["Organized by semester", "Free to read"],
     image: "/real-questions.jpg",
     imageBadgeTitle: "Question Archive",
-    imageBadgeSubtitle: "10 Years of Board Exams",
-    href: "/past-questions",
+    imageBadgeSubtitle: "Past Board Exam Papers",
+    href: "/resources?type=past_paper",
     cta: "Solve Past Papers",
   },
   {
@@ -62,7 +62,7 @@ const STUDY_RESOURCES_DATA = [
     image: "/real-papers.jpg",
     imageBadgeTitle: "Model Sets",
     imageBadgeSubtitle: "Timed Mock Tests",
-    href: "/model-papers",
+    href: "/resources?type=model_paper",
     cta: "Practice Model Papers",
   },
   {
@@ -209,7 +209,12 @@ function CapsuleCard({ item, onClick, isInner }) {
   );
 }
 
-export default function StudyResourcesSection() {
+export default function StudyResourcesSection({ content }) {
+  const sectionTag = content?.tag || "Study Resources";
+  const sectionTitle = content?.title || "Real materials. Real results.";
+  const cards =
+    Array.isArray(content?.cards) && content.cards.length > 0 ? content.cards : STUDY_RESOURCES_DATA;
+
   const [activeIndex, setActiveIndex] = useState(1); // Default to Chapter Notes (index 1)
   const [prevIndex, setPrevIndex] = useState(null);
   const [slideDirection, setSlideDirection] = useState("next"); // "next" | "prev"
@@ -244,14 +249,14 @@ export default function StudyResourcesSection() {
   }, []);
 
   const handleNext = useCallback(() => {
-    const nextIdx = (activeIndexRef.current + 1) % STUDY_RESOURCES_DATA.length;
+    const nextIdx = (activeIndexRef.current + 1) % cards.length;
     goToSlide(nextIdx, "next");
-  }, [goToSlide]);
+  }, [goToSlide, cards.length]);
 
   const handlePrev = useCallback(() => {
-    const prevIdx = (activeIndexRef.current - 1 + STUDY_RESOURCES_DATA.length) % STUDY_RESOURCES_DATA.length;
+    const prevIdx = (activeIndexRef.current - 1 + cards.length) % cards.length;
     goToSlide(prevIdx, "prev");
-  }, [goToSlide]);
+  }, [goToSlide, cards.length]);
 
   // Restart 5-second countdown on manual interaction
   const restartAutoPlay = useCallback(() => {
@@ -302,7 +307,7 @@ export default function StudyResourcesSection() {
   }, [isHovered, handleNext]);
 
   // Derive flanking capsule items relative to activeIndex
-  const total = STUDY_RESOURCES_DATA.length;
+  const total = cards.length;
   const outerLeftIndex = (activeIndex - 2 + total) % total;
   const innerLeftIndex = (activeIndex - 1 + total) % total;
   const innerRightIndex = (activeIndex + 1) % total;
@@ -319,10 +324,10 @@ export default function StudyResourcesSection() {
         {/* Header (Clean Centered Title with Generous Bottom Spacing) */}
         <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-10 lg:mb-12">
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-syllabus mb-1.5">
-            Study Resources
+            {sectionTag}
           </p>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-900 tracking-tight leading-tight">
-            Real materials. Real results.
+            {sectionTitle}
           </h2>
         </div>
 
@@ -340,14 +345,14 @@ export default function StudyResourcesSection() {
 
             {/* 1. Outer Left Capsule */}
             <CapsuleCard
-              item={STUDY_RESOURCES_DATA[outerLeftIndex]}
+              item={cards[outerLeftIndex]}
               onClick={() => onManualSelect(outerLeftIndex, "prev")}
               isInner={false}
             />
 
             {/* 2. Inner Left Capsule */}
             <CapsuleCard
-              item={STUDY_RESOURCES_DATA[innerLeftIndex]}
+              item={cards[innerLeftIndex]}
               onClick={onManualPrev}
               isInner={true}
             />
@@ -372,7 +377,7 @@ export default function StudyResourcesSection() {
                         : "animate-card-slide-out-right"
                     }`}
                   >
-                    <ResourceCardContent item={STUDY_RESOURCES_DATA[prevIndex]} />
+                    <ResourceCardContent item={cards[prevIndex]} />
                   </div>
                 )}
 
@@ -387,21 +392,21 @@ export default function StudyResourcesSection() {
                       : "z-10"
                   }`}
                 >
-                  <ResourceCardContent item={STUDY_RESOURCES_DATA[activeIndex]} />
+                  <ResourceCardContent item={cards[activeIndex]} />
                 </div>
               </div>
             </div>
 
             {/* 4. Inner Right Capsule */}
             <CapsuleCard
-              item={STUDY_RESOURCES_DATA[innerRightIndex]}
+              item={cards[innerRightIndex]}
               onClick={onManualNext}
               isInner={true}
             />
 
             {/* 5. Outer Right Capsule */}
             <CapsuleCard
-              item={STUDY_RESOURCES_DATA[outerRightIndex]}
+              item={cards[outerRightIndex]}
               onClick={() => onManualSelect(outerRightIndex, "next")}
               isInner={false}
             />
@@ -423,7 +428,7 @@ export default function StudyResourcesSection() {
 
             {/* 5 Pagination Dots */}
             <div className="flex items-center gap-1.5">
-              {STUDY_RESOURCES_DATA.map((res, idx) => (
+              {cards.map((res, idx) => (
                 <button
                   key={res.id}
                   type="button"

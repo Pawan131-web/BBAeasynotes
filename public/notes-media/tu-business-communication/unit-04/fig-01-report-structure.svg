@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <rect width="800" height="440" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="400" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Structural Hierarchy of a Formal Business Report</text>
+  
+  <!-- Section 1: Prefatory Parts -->
+  <g transform="translate(50, 90)">
+    <rect width="215" height="300" rx="10" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect width="215" height="36" rx="10" fill="#12264F"/>
+    <rect y="26" width="215" height="10" fill="#12264F"/>
+    <text x="107" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">1. Prefatory Parts</text>
+    
+    <text x="18" y="65" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#374151">• Cover &amp; Title Fly</text>
+    <text x="18" y="90" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#374151">• Formal Title Page</text>
+    <text x="18" y="115" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#374151">• Letter of Transmittal</text>
+    <text x="18" y="140" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#374151">• Table of Contents (TOC)</text>
+    <text x="18" y="165" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#374151">• List of Illustrations</text>
+    <rect x="15" y="195" width="185" height="85" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="107" y="218" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#1E40AF">Executive Summary</text>
+    <text x="25" y="240" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#4B5563">• Purpose &amp; Problem</text>
+    <text x="25" y="256" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#4B5563">• Major Findings</text>
+    <text x="25" y="272" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#1E40AF">• Key Recommendations</text>
+  </g>
+  
+  <!-- Section 2: Main Body (Text of Report) -->
+  <g transform="translate(290, 90)">
+    <rect width="220" height="300" rx="10" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect width="220" height="36" rx="10" fill="#0E9F6E"/>
+    <rect y="26" width="220" height="10" fill="#0E9F6E"/>
+    <text x="110" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">2. Text of Report</text>
+    
+    <text x="18" y="65" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#065F46">A. Introduction</text>
+    <text x="28" y="85" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Problem statement, scope</text>
+    <text x="28" y="103" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Research methodology</text>
+    
+    <text x="18" y="130" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#065F46">B. Body / Findings</text>
+    <text x="28" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Quantitative analysis</text>
+    <text x="28" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Cross-tabulated tables</text>
+    <text x="28" y="186" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Factual observations</text>
+    
+    <text x="18" y="215" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#065F46">C. Terminal Section</text>
+    <text x="28" y="235" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Logical conclusions</text>
+    <text x="28" y="253" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Action recommendations</text>
+    <text x="28" y="271" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#0E9F6E">• Implementation plan</text>
+  </g>
+  
+  <!-- Section 3: Supplementary Parts -->
+  <g transform="translate(535, 90)">
+    <rect width="215" height="300" rx="10" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <rect width="215" height="36" rx="10" fill="#D9780A"/>
+    <rect y="26" width="215" height="10" fill="#D9780A"/>
+    <text x="107" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">3. Supplementary</text>
+    
+    <text x="18" y="70" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#92400E">Appendix A: Survey Tools</text>
+    <text x="28" y="90" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Questionnaire schedules</text>
+    <text x="28" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Interview transcripts</text>
+    
+    <text x="18" y="140" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#92400E">Appendix B: Raw Data</text>
+    <text x="28" y="160" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Statistical spreadsheets</text>
+    <text x="28" y="178" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Technical schematics</text>
+    
+    <text x="18" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#92400E">References / Works Cited</text>
+    <text x="28" y="230" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• APA / Harvard style</text>
+    
+    <text x="18" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#92400E">Glossary &amp; Index</text>
+    <text x="28" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">• Technical terminology</text>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Commercial Bank Balance Sheet and Off-Balance Sheet Activities</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">On-Balance Sheet Intermediation vs. Contingent Fee-Based Obligations</text>
+
+  <!-- Assets -->
+  <rect x="60" y="100" width="210" height="260" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="165" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Assets (Uses of Funds)</text>
+  <text x="165" y="170" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Cash &amp; NRB Balances</text>
+  <text x="165" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Government T-Bills &amp; Bonds</text>
+  <text x="165" y="230" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Loans &amp; Advances (Retail/Corp)</text>
+  <text x="165" y="260" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Fixed Assets &amp; Other</text>
+  <text x="165" y="320" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Generates Interest Income</text>
+
+  <!-- Liabilities &amp; Equity -->
+  <rect x="295" y="100" width="210" height="260" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">Liabilities &amp; Equity</text>
+  <text x="400" y="170" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Demand / Current Deposits</text>
+  <text x="400" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Savings &amp; Fixed Deposits</text>
+  <text x="400" y="230" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Interbank Borrowings</text>
+  <text x="400" y="260" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Tier-1 Common Equity Capital</text>
+  <text x="400" y="320" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Incurs Interest Expense</text>
+
+  <!-- Off-Balance Sheet -->
+  <rect x="530" y="100" width="220" height="260" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="640" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#D9780A" text-anchor="middle">Off-Balance Sheet</text>
+  <text x="640" y="160" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">(Contingent Commitments)</text>
+  <text x="640" y="195" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Letters of Credit (LCs)</text>
+  <text x="640" y="225" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Performance Guarantees</text>
+  <text x="640" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Loan Commitments</text>
+  <text x="640" y="285" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">• Foreign Exchange Forwards</text>
+  <text x="640" y="320" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Generates Non-Interest Fees</text>
+</svg>

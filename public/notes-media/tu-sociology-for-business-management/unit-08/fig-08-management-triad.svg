@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">The Social Coordination Triad in Management</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">Balancing Market Price, Bureaucratic Authority, and Social Trust</text>
+  
+  <g transform="translate(100, 110)">
+    <polygon points="300,30 480,260 120,260" fill="#F8FAFC" stroke="#12264F" stroke-width="2"/>
+    
+    <circle cx="300" cy="30" r="45" fill="#12264F"/>
+    <text x="300" y="35" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Price</text>
+    
+    <circle cx="120" cy="260" r="45" fill="#0E9F6E"/>
+    <text x="120" y="265" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Authority</text>
+    
+    <circle cx="480" cy="260" r="45" fill="#D9780A"/>
+    <text x="480" y="265" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Trust</text>
+    
+    <text x="300" y="170" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#1E293B" text-anchor="middle">Coordination</text>
+    <text x="300" y="190" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#1E293B" text-anchor="middle">Triad (Bradach &amp; Eccles)</text>
+  </g>
+  <rect x="180" y="390" width="440" height="40" rx="6" fill="#12264F"/>
+  <text x="400" y="415" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Economic Markets Require Balancing Market Price, Hierarchy, and Social Trust</text>
+
+</svg>

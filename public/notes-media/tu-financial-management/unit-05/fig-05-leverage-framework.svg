@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The Leverage Framework in Corporate Finance</text>
+  
+  <rect x="50" y="70" width="200" height="90" rx="8" fill="#12264F"/>
+  <text x="150" y="105" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold" font-family="sans-serif">Sales Revenue (Q)</text>
+  <text x="150" y="130" text-anchor="middle" fill="#ffffff" font-size="13" font-family="sans-serif">Top-line customer demand</text>
+
+  <path d="M 250 115 L 300 115" stroke="#0E9F6E" stroke-width="3" marker-end="url(#ar5)"/>
+
+  <rect x="300" y="70" width="200" height="90" rx="8" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="400" y="105" text-anchor="middle" fill="#0E9F6E" font-size="16" font-weight="bold" font-family="sans-serif">EBIT (Operating Profit)</text>
+  <text x="400" y="130" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">Driven by Fixed Oper Costs</text>
+
+  <path d="M 500 115 L 550 115" stroke="#D9780A" stroke-width="3" marker-end="url(#ar5)"/>
+
+  <rect x="550" y="70" width="200" height="90" rx="8" fill="#12264F"/>
+  <text x="650" y="105" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold" font-family="sans-serif">EBT / EPS</text>
+  <text x="650" y="130" text-anchor="middle" fill="#ffffff" font-size="13" font-family="sans-serif">Residual equity earnings</text>
+
+  <defs>
+    <marker id="ar5" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#12264F"/>
+    </marker>
+  </defs>
+
+  <rect x="160" y="200" width="220" height="130" rx="8" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="270" y="230" text-anchor="middle" fill="#0E9F6E" font-size="15" font-weight="bold" font-family="sans-serif">Operating Leverage (DOL)</text>
+  <text x="270" y="255" text-anchor="middle" fill="#12264F" font-size="13" font-family="sans-serif">% Δ EBIT / % Δ Sales</text>
+  <text x="270" y="280" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">Magnifies operating income</text>
+  <text x="270" y="300" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">due to fixed factory costs</text>
+
+  <rect x="420" y="200" width="220" height="130" rx="8" fill="#F4F8FA" stroke="#D9780A" stroke-width="2"/>
+  <text x="530" y="230" text-anchor="middle" fill="#D9780A" font-size="15" font-weight="bold" font-family="sans-serif">Financial Leverage (DFL)</text>
+  <text x="530" y="255" text-anchor="middle" fill="#12264F" font-size="13" font-family="sans-serif">% Δ EPS / % Δ EBIT</text>
+  <text x="530" y="280" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">Magnifies EPS volatility</text>
+  <text x="530" y="300" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">due to fixed interest debt</text>
+
+  <text x="400" y="355" text-anchor="middle" fill="#12264F" font-size="15" font-weight="bold" font-family="sans-serif">Combined Leverage (DCL) = DOL × DFL</text>
+</svg>

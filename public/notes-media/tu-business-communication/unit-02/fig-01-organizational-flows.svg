@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <rect width="800" height="440" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="760" height="400" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#12264F">Directional Flows of Organizational Communication</text>
+  
+  <!-- Executive Level (Top) -->
+  <rect x="270" y="90" width="260" height="60" rx="8" fill="#12264F" stroke="#12264F" stroke-width="1.5"/>
+  <text x="400" y="118" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">Executive Leadership / Board</text>
+  <text x="400" y="138" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#93C5FD">Strategic Policy Formulation</text>
+  
+  <!-- Middle Management Tier -->
+  <rect x="90" y="210" width="220" height="60" rx="8" fill="#0E9F6E" stroke="#0E9F6E" stroke-width="1.5"/>
+  <text x="200" y="238" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">Marketing &amp; Sales Dept.</text>
+  <text x="200" y="256" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#D1FAE5">Department Head A</text>
+  
+  <rect x="490" y="210" width="220" height="60" rx="8" fill="#0E9F6E" stroke="#0E9F6E" stroke-width="1.5"/>
+  <text x="600" y="238" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">Operations &amp; Finance</text>
+  <text x="600" y="256" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#D1FAE5">Department Head B</text>
+  
+  <!-- Operational Frontline Tier -->
+  <rect x="90" y="330" width="220" height="55" rx="8" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="200" y="355" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF">Frontline Sales Officers</text>
+  <text x="200" y="373" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">Operational Execution</text>
+  
+  <rect x="490" y="330" width="220" height="55" rx="8" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="600" y="355" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" fill="#1E40AF">Accounting &amp; Audit Staff</text>
+  <text x="600" y="373" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5563">Operational Ledger Entries</text>
+  
+  <!-- Downward Flow Arrow -->
+  <path d="M 330 150 L 220 210" stroke="#12264F" stroke-width="2.5" fill="none"/>
+  <polygon points="216,203 220,210 225,204" fill="#12264F"/>
+  <rect x="220" y="165" width="85" height="22" rx="4" fill="#E2E8F0"/>
+  <text x="262" y="180" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="bold" fill="#12264F">Downward</text>
+  
+  <!-- Upward Flow Arrow -->
+  <path d="M 230 210 L 340 150" stroke="#0E9F6E" stroke-width="2.5" fill="none"/>
+  <polygon points="340,157 342,149 335,152" fill="#0E9F6E"/>
+  <rect x="290" y="185" width="70" height="22" rx="4" fill="#D1FAE5"/>
+  <text x="325" y="200" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="bold" fill="#065F46">Upward</text>
+  
+  <!-- Horizontal / Lateral Flow Arrow -->
+  <path d="M 310 240 L 490 240" stroke="#D9780A" stroke-width="2.5" stroke-dasharray="5,4" fill="none"/>
+  <polygon points="485,236 490,240 485,244" fill="#D9780A"/>
+  <polygon points="315,236 310,240 315,244" fill="#D9780A"/>
+  <rect x="360" y="228" width="80" height="24" rx="4" fill="#FEF3C7"/>
+  <text x="400" y="244" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="bold" fill="#92400E">Horizontal</text>
+  
+  <!-- Diagonal / Cross-Functional Flow Arrow -->
+  <path d="M 310 260 L 500 330" stroke="#8B5CF6" stroke-width="2.5" stroke-dasharray="4,4" fill="none"/>
+  <polygon points="498,323 503,331 494,330" fill="#8B5CF6"/>
+  <rect x="375" y="285" width="75" height="22" rx="4" fill="#EDE9FE"/>
+  <text x="412" y="300" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="bold" fill="#5B21B6">Diagonal</text>
+  
+  <!-- Subordinate Downward/Upward -->
+  <path d="M 200 270 L 200 330" stroke="#12264F" stroke-width="2" fill="none"/>
+  <polygon points="196,325 200,330 204,325" fill="#12264F"/>
+  <path d="M 600 270 L 600 330" stroke="#12264F" stroke-width="2" fill="none"/>
+  <polygon points="596,325 600,330 604,325" fill="#12264F"/>
+</svg>

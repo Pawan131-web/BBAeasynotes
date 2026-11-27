@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="20" y="20" width="760" height="460" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="400" y="55" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#12264F" text-anchor="middle">Social Institutions Interlocking with Business</text>
+  <text x="400" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">How Five Foundational Pillars Govern Economic Markets</text>
+  
+  <g transform="translate(60, 110)">
+    <rect x="0" y="0" width="190" height="130" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect x="0" y="0" width="190" height="35" rx="8" fill="#12264F"/>
+    <text x="95" y="23" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Family Institution</text>
+    <text x="15" y="65" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Succession Planning</text>
+    <text x="15" y="90" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Trust &amp; Kinship Ties</text>
+    <text x="15" y="115" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Family Conglomerates</text>
+  </g>
+  <g transform="translate(305, 110)">
+    <rect x="0" y="0" width="190" height="130" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect x="0" y="0" width="190" height="35" rx="8" fill="#0E9F6E"/>
+    <text x="95" y="23" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Economy &amp; Work</text>
+    <text x="15" y="65" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Labor Markets</text>
+    <text x="15" y="90" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Wage Structures</text>
+    <text x="15" y="115" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Technological Shifts</text>
+  </g>
+  <g transform="translate(550, 110)">
+    <rect x="0" y="0" width="190" height="130" rx="8" fill="#FFFFFF" stroke="#D9780A" stroke-width="2"/>
+    <rect x="0" y="0" width="190" height="35" rx="8" fill="#D9780A"/>
+    <text x="95" y="23" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Polity &amp; State</text>
+    <text x="15" y="65" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Regulatory Regimes</text>
+    <text x="15" y="90" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Monopoly Control</text>
+    <text x="15" y="115" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Property Rights Law</text>
+  </g>
+  <g transform="translate(180, 270)">
+    <rect x="0" y="0" width="190" height="130" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+    <rect x="0" y="0" width="190" height="35" rx="8" fill="#0E9F6E"/>
+    <text x="95" y="23" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Religion &amp; Ethics</text>
+    <text x="15" y="65" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Protestant Work Ethic</text>
+    <text x="15" y="90" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Eastern Dharma &amp; Karma</text>
+    <text x="15" y="115" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Commercial Honesty</text>
+  </g>
+  <g transform="translate(430, 270)">
+    <rect x="0" y="0" width="190" height="130" rx="8" fill="#FFFFFF" stroke="#12264F" stroke-width="2"/>
+    <rect x="0" y="0" width="190" height="35" rx="8" fill="#12264F"/>
+    <text x="95" y="23" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Education System</text>
+    <text x="15" y="65" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Human Capital Growth</text>
+    <text x="15" y="90" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Managerial Skills</text>
+    <text x="15" y="115" font-family="system-ui, sans-serif" font-size="13" fill="#1E293B">• Cultural Socialization</text>
+  </g>
+  <rect x="180" y="420" width="440" height="35" rx="6" fill="#12264F"/>
+  <text x="400" y="443" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Interlocking Institutions Creating Commercial Business Acumen</text>
+
+</svg>

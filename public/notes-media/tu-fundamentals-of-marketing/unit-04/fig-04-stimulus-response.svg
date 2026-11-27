@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">The Stimulus-Response Model of Consumer Behavior</text>
+  
+  <rect x="50" y="80" width="200" height="230" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="150" y="115" text-anchor="middle" fill="#12264F" font-size="16" font-weight="bold" font-family="sans-serif">Marketing Stimuli</text>
+  <text x="150" y="145" text-anchor="middle" fill="#0E9F6E" font-size="13" font-weight="bold" font-family="sans-serif">The 4Ps:</text>
+  <text x="150" y="170" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Product &amp; Price</text>
+  <text x="150" y="195" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Place &amp; Promotion</text>
+  <text x="150" y="235" text-anchor="middle" fill="#D9780A" font-size="13" font-weight="bold" font-family="sans-serif">Environmental Stimuli:</text>
+  <text x="150" y="260" text-anchor="middle" fill="#555555" font-size="12" font-family="sans-serif">Economic, Tech, Culture</text>
+
+  <path d="M 250 195 L 300 195" stroke="#12264F" stroke-width="3" marker-end="url(#ar4)"/>
+
+  <rect x="300" y="80" width="200" height="230" rx="8" fill="#12264F"/>
+  <text x="400" y="115" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold" font-family="sans-serif">Buyer's Black Box</text>
+  <text x="400" y="150" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold" font-family="sans-serif">Buyer Characteristics:</text>
+  <text x="400" y="175" text-anchor="middle" fill="#F4F8FA" font-size="12" font-family="sans-serif">Cultural, Social, Personal,</text>
+  <text x="400" y="195" text-anchor="middle" fill="#F4F8FA" font-size="12" font-family="sans-serif">Psychological factors</text>
+  <text x="400" y="235" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold" font-family="sans-serif">Decision Process:</text>
+  <text x="400" y="260" text-anchor="middle" fill="#F4F8FA" font-size="12" font-family="sans-serif">Problem recognition to</text>
+  <text x="400" y="280" text-anchor="middle" fill="#F4F8FA" font-size="12" font-family="sans-serif">postpurchase behavior</text>
+
+  <path d="M 500 195 L 550 195" stroke="#12264F" stroke-width="3" marker-end="url(#ar4)"/>
+
+  <defs>
+    <marker id="ar4" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#12264F"/>
+    </marker>
+  </defs>
+
+  <rect x="550" y="80" width="200" height="230" rx="8" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="650" y="115" text-anchor="middle" fill="#0E9F6E" font-size="16" font-weight="bold" font-family="sans-serif">Buyer Responses</text>
+  <text x="650" y="150" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Product choice</text>
+  <text x="650" y="175" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Brand choice</text>
+  <text x="650" y="200" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Dealer choice</text>
+  <text x="650" y="225" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Purchase timing</text>
+  <text x="650" y="250" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Purchase amount</text>
+  <text x="650" y="275" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Brand relationship</text>
+</svg>

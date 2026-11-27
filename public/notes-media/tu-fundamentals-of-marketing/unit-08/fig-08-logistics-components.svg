@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" fill="#12264F" font-size="20" font-weight="bold" font-family="sans-serif">Core Components of Marketing Logistics (Physical Distribution)</text>
+  
+  <rect x="50" y="80" width="160" height="210" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="130" y="115" text-anchor="middle" fill="#12264F" font-size="15" font-weight="bold" font-family="sans-serif">1. Order</text>
+  <text x="130" y="135" text-anchor="middle" fill="#12264F" font-size="15" font-weight="bold" font-family="sans-serif">Processing</text>
+  <text x="130" y="175" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Order receipt</text>
+  <text x="130" y="200" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Credit checking</text>
+  <text x="130" y="225" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Invoicing &amp; billing</text>
+
+  <rect x="230" y="80" width="160" height="210" rx="8" fill="#F4F8FA" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="310" y="115" text-anchor="middle" fill="#0E9F6E" font-size="15" font-weight="bold" font-family="sans-serif">2. Warehousing</text>
+  <text x="310" y="135" text-anchor="middle" fill="#0E9F6E" font-size="15" font-weight="bold" font-family="sans-serif">&amp; Storage</text>
+  <text x="310" y="175" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Storage warehouses</text>
+  <text x="310" y="200" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Distribution centers</text>
+  <text x="310" y="225" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Cross-docking</text>
+
+  <rect x="410" y="80" width="160" height="210" rx="8" fill="#F4F8FA" stroke="#D9780A" stroke-width="2"/>
+  <text x="490" y="115" text-anchor="middle" fill="#D9780A" font-size="15" font-weight="bold" font-family="sans-serif">3. Inventory</text>
+  <text x="490" y="135" text-anchor="middle" fill="#D9780A" font-size="15" font-weight="bold" font-family="sans-serif">Management</text>
+  <text x="490" y="175" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• JIT inventory</text>
+  <text x="490" y="200" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Stockout protection</text>
+  <text x="490" y="225" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• EOQ optimization</text>
+
+  <rect x="590" y="80" width="160" height="210" rx="8" fill="#F4F8FA" stroke="#12264F" stroke-width="2"/>
+  <text x="670" y="115" text-anchor="middle" fill="#12264F" font-size="15" font-weight="bold" font-family="sans-serif">4. Transportation</text>
+  <text x="670" y="135" text-anchor="middle" fill="#12264F" font-size="15" font-weight="bold" font-family="sans-serif">&amp; Freight</text>
+  <text x="670" y="175" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Road trucking</text>
+  <text x="670" y="200" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Rail &amp; Air freight</text>
+  <text x="670" y="225" text-anchor="middle" fill="#555555" font-size="13" font-family="sans-serif">• Container shipping</text>
+</svg>

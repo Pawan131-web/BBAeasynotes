@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Securities Trading and Clearing Mechanism in Nepal</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">NEPSE Online Trading System (NOTS) and CDSC Electronic Settlement (T+2)</text>
+
+  <!-- Investor A (Buyer) -->
+  <rect x="50" y="150" width="130" height="90" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="115" y="185" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Investor (Buyer)</text>
+  <text x="115" y="210" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">TMS Order Entry</text>
+
+  <line x1="180" y1="195" x2="230" y2="195" stroke="#0E9F6E" stroke-width="2"/>
+
+  <!-- Broker -->
+  <rect x="230" y="150" width="130" height="90" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="295" y="185" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Broker Firm</text>
+  <text x="295" y="210" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Collateral Check</text>
+
+  <line x1="360" y1="195" x2="410" y2="195" stroke="#0E9F6E" stroke-width="2"/>
+
+  <!-- NEPSE -->
+  <rect x="410" y="150" width="140" height="90" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="480" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#D9780A" text-anchor="middle">NEPSE (NOTS)</text>
+  <text x="480" y="210" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Order Matching</text>
+
+  <line x1="550" y1="195" x2="600" y2="195" stroke="#0E9F6E" stroke-width="2"/>
+
+  <!-- CDSC -->
+  <rect x="600" y="150" width="150" height="90" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="675" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">CDSC &amp; Clearing</text>
+  <text x="675" y="210" font-family="system-ui, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">T+2 Settlement</text>
+
+  <text x="400" y="320" font-family="system-ui, sans-serif" font-size="14" fill="#12264F" font-weight="bold" text-anchor="middle">Securities debit from Seller's Demat and credit to Buyer's Demat alongside fund settlement via Clearing Bank</text>
+</svg>

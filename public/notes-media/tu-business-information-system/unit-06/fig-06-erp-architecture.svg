@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Enterprise Resource Planning (ERP) Core Modules</text>
+
+  <!-- Central Database Core -->
+  <circle cx="400" cy="230" r="75" fill="#334155"/>
+  <text x="400" y="220" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">CENTRALIZED</text>
+  <text x="400" y="240" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">ERP</text>
+  <text x="400" y="260" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#CBD5E1" text-anchor="middle">DATABASE</text>
+
+  <!-- Surrounding Satellite Modules -->
+  <!-- Module 1: Accounting &amp; Finance (Top) -->
+  <rect x="310" y="65" width="180" height="55" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#12264F" text-anchor="middle">Finance &amp; Accounting</text>
+  <text x="400" y="110" font-family="Arial, sans-serif" font-size="11" fill="#555555" text-anchor="middle">General ledger, cash flows</text>
+  <line x1="400" y1="120" x2="400" y2="155" stroke="#12264F" stroke-width="2"/>
+
+  <!-- Module 2: Manufacturing &amp; Production (Top Right) -->
+  <rect x="560" y="120" width="180" height="55" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="650" y="145" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Manufacturing &amp; Ops</text>
+  <text x="650" y="165" font-family="Arial, sans-serif" font-size="11" fill="#555555" text-anchor="middle">BOM, shop floor scheduling</text>
+  <line x1="560" y1="165" x2="465" y2="195" stroke="#0E9F6E" stroke-width="2"/>
+
+  <!-- Module 3: SCM &amp; Procurement (Bottom Right) -->
+  <rect x="560" y="280" width="180" height="55" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+  <text x="650" y="305" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#D9780A" text-anchor="middle">Supply Chain &amp; Purchasing</text>
+  <text x="650" y="325" font-family="Arial, sans-serif" font-size="11" fill="#555555" text-anchor="middle">Vendor orders, logistics</text>
+  <line x1="560" y1="295" x2="465" y2="265" stroke="#D9780A" stroke-width="2"/>
+
+  <!-- Module 4: Human Resources (Bottom) -->
+  <rect x="310" y="345" width="180" height="55" rx="8" fill="#F3E8FF" stroke="#7E22CE" stroke-width="2"/>
+  <text x="400" y="370" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#7E22CE" text-anchor="middle">Human Capital (HR)</text>
+  <text x="400" y="390" font-family="Arial, sans-serif" font-size="11" fill="#555555" text-anchor="middle">Payroll, performance, tax</text>
+  <line x1="400" y1="345" x2="400" y2="305" stroke="#7E22CE" stroke-width="2"/>
+
+  <!-- Module 5: Sales &amp; CRM (Left) -->
+  <rect x="60" y="200" width="180" height="55" rx="8" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+  <text x="150" y="225" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#EF4444" text-anchor="middle">Sales &amp; Customer (CRM)</text>
+  <text x="150" y="245" font-family="Arial, sans-serif" font-size="11" fill="#555555" text-anchor="middle">Pricing, quotes, invoicing</text>
+  <line x1="240" y1="230" x2="325" y2="230" stroke="#EF4444" stroke-width="2"/>
+</svg>

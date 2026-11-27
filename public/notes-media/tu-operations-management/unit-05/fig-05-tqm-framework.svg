@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">The Total Quality Management (TQM) House</text>
+
+  <!-- Roof: Customer Satisfaction -->
+  <polygon points="400,80 150,150 650,150" fill="#12264F"/>
+  <text x="400" y="125" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">CUSTOMER FOCUS &amp; SATISFACTION</text>
+
+  <!-- 3 Pillars -->
+  <!-- Pillar 1 -->
+  <rect x="170" y="165" width="130" height="170" rx="8" fill="#F0FDF4" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="235" y="200" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Continuous</text>
+  <text x="235" y="220" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0E9F6E" text-anchor="middle">Improvement</text>
+  <text x="235" y="255" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">PDCA Cycle</text>
+  <text x="235" y="280" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">Kaizen</text>
+  <text x="235" y="305" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">Six Sigma</text>
+
+  <!-- Pillar 2 -->
+  <rect x="335" y="165" width="130" height="170" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="400" y="200" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Employee</text>
+  <text x="400" y="220" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#12264F" text-anchor="middle">Empowerment</text>
+  <text x="400" y="255" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">Teamwork</text>
+  <text x="400" y="280" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">Quality Circles</text>
+  <text x="400" y="305" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">Training</text>
+
+  <!-- Pillar 3 -->
+  <rect x="500" y="165" width="130" height="170" rx="8" fill="#FEF3C7" stroke="#D9780A" stroke-width="2"/>
+  <text x="565" y="200" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#D9780A" text-anchor="middle">Fact-Based</text>
+  <text x="565" y="220" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#D9780A" text-anchor="middle">Decisions</text>
+  <text x="565" y="255" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">SPC Tools</text>
+  <text x="565" y="280" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">Pareto Analysis</text>
+  <text x="565" y="305" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">Fishbone / Cause</text>
+
+  <!-- Foundation -->
+  <rect x="150" y="350" width="500" height="50" rx="6" fill="#334155"/>
+  <text x="400" y="380" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">LEADERSHIP COMMITMENT &amp; ORGANIZATIONAL CULTURE</text>
+</svg>

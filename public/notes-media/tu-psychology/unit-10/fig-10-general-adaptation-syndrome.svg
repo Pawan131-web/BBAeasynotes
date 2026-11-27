@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="400" y="38" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#12264F" text-anchor="middle">Selye's General Adaptation Syndrome (GAS)</text>
+  <text x="400" y="65" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Triphasic Biological Response to Sustained Environmental Stress</text>
+
+  <!-- Stage 1 -->
+  <rect x="50" y="140" width="200" height="180" rx="8" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+  <text x="150" y="175" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#EF4444" text-anchor="middle">1. Alarm Reaction</text>
+  <text x="150" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Immediate shock</text>
+  <text x="150" y="235" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Fight-or-flight surge</text>
+  <text x="150" y="260" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Adrenaline &amp; Cortisol</text>
+  <text x="150" y="285" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Dips then spikes</text>
+
+  <!-- Stage 2 -->
+  <rect x="300" y="140" width="200" height="180" rx="8" fill="#FFFBEB" stroke="#D9780A" stroke-width="2"/>
+  <text x="400" y="175" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#D9780A" text-anchor="middle">2. Resistance</text>
+  <text x="400" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Sustained adaptation</text>
+  <text x="400" y="235" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Body resists stressor</text>
+  <text x="400" y="260" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">High resource drain</text>
+  <text x="400" y="285" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Apparent normality</text>
+
+  <!-- Stage 3 -->
+  <rect x="550" y="140" width="200" height="180" rx="8" fill="#EFF6FF" stroke="#12264F" stroke-width="2"/>
+  <text x="650" y="175" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#12264F" text-anchor="middle">3. Exhaustion</text>
+  <text x="650" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937" text-anchor="middle">Reserves depleted</text>
+  <text x="650" y="235" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Immune system failure</text>
+  <text x="650" y="260" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Burnout &amp; illness</text>
+  <text x="650" y="285" font-family="system-ui, sans-serif" font-size="14" fill="#4B5563" text-anchor="middle">Physical collapse</text>
+
+  <path d="M 250 230 L 300 230" stroke="#0E9F6E" stroke-width="2"/>
+  <path d="M 500 230 L 550 230" stroke="#0E9F6E" stroke-width="2"/>
+</svg>
